@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "assembly_id": "004",
+  "assembly": "sestava-004-lytkova-manzeta-s08",
+  "version": "0.1.0",
+  "scope": "both_legs",
+  "total_quantity": 28,
+  "components": [
+    {
+      "article_id": "014",
+      "name": "Vnitřní čelist bércové manžety",
+      "variant": "lytkova-prava",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../014_vnitrni-celist-bercove-manzety/varianty/lytkova-prava/model.blend"
+    },
+    {
+      "article_id": "014",
+      "name": "Vnitřní čelist bércové manžety",
+      "variant": "lytkova-leva",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../014_vnitrni-celist-bercove-manzety/varianty/lytkova-leva/model.blend"
+    },
+    {
+      "article_id": "015",
+      "name": "Vnější čelist objímky bérce",
+      "variant": "lytkova-prava",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../015_vnejsi-celist-objimky-berce/varianty/lytkova-prava/model.blend"
+    },
+    {
+      "article_id": "015",
+      "name": "Vnější čelist objímky bérce",
+      "variant": "lytkova-leva",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../015_vnejsi-celist-objimky-berce/varianty/lytkova-leva/model.blend"
+    },
+    {
+      "article_id": "016",
+      "name": "Šroub dělené objímky M4",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 4,
+      "right": 2,
+      "left": 2,
+      "model": "../../016_sroub-delene-objimky-m4/model.blend"
+    },
+    {
+      "article_id": "017",
+      "name": "Přípojný šroub destičky M4",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 4,
+      "right": 2,
+      "left": 2,
+      "model": "../../017_pripojny-sroub-desticky-m4/model.blend"
+    },
+    {
+      "article_id": "018",
+      "name": "Textilní pás bércové manžety",
+      "variant": "lytkova-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../018_textilni-pas-bercove-manzety/varianty/lytkova-prava/model.blend"
+    },
+    {
+      "article_id": "018",
+      "name": "Textilní pás bércové manžety",
+      "variant": "lytkova-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../018_textilni-pas-bercove-manzety/varianty/lytkova-leva/model.blend"
+    },
+    {
+      "article_id": "019",
+      "name": "Měkká bércová výstelka",
+      "variant": "lytkova-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../019_mekka-bercova-vystelka/varianty/lytkova-prava/model.blend"
+    },
+    {
+      "article_id": "019",
+      "name": "Měkká bércová výstelka",
+      "variant": "lytkova-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../019_mekka-bercova-vystelka/varianty/lytkova-leva/model.blend"
+    },
+    {
+      "article_id": "020",
+      "name": "Hladká vnitřní přítlačná destička",
+      "variant": "lytkova-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-prava/model.blend"
+    },
+    {
+      "article_id": "020",
+      "name": "Hladká vnitřní přítlačná destička",
+      "variant": "lytkova-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-leva/model.blend"
+    },
+    {
+      "article_id": "021",
+      "name": "Vnější přítlačná destička s přípojem",
+      "variant": "lytkova-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../021_vnejsi-pritlacna-desticka-s-pripojem/varianty/lytkova-prava/model.blend"
+    },
+    {
+      "article_id": "021",
+      "name": "Vnější přítlačná destička s přípojem",
+      "variant": "lytkova-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../021_vnejsi-pritlacna-desticka-s-pripojem/varianty/lytkova-leva/model.blend"
+    },
+    {
+      "article_id": "022",
+      "name": "Šroub přítlačných destiček M2",
+      "variant": "spolecna",
+      "version": "0.2.0",
+      "quantity": 8,
+      "right": 4,
+      "left": 4,
+      "model": "../../022_sroub-pritlacnych-desticek-m2/model.blend"
+    }
+  ],
+  "external_interfaces": [
+    "013 – holenní nosník"
+  ]
+}

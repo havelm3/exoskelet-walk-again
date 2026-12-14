@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "assembly_id": "001",
+  "assembly": "sestava-001-kotnik-s08",
+  "version": "0.1.0",
+  "scope": "both_legs",
+  "total_quantity": 22,
+  "components": [
+    {
+      "article_id": "003",
+      "name": "Kotníková vidlice",
+      "variant": "prava",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../003_kotnikova-vidlice/varianty/prava/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "003",
+      "name": "Kotníková vidlice",
+      "variant": "leva",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../003_kotnikova-vidlice/varianty/leva/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "004",
+      "name": "Výsuvná lišta s okem",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../004_vysuvna-lista-s-okem/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "005",
+      "name": "Vodicí pouzdro lišty",
+      "variant": "prava",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../005_vodici-pouzdro-listy/varianty/prava/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "005",
+      "name": "Vodicí pouzdro lišty",
+      "variant": "leva",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../005_vodici-pouzdro-listy/varianty/leva/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "006",
+      "name": "Zápustný šroub nášlapu M4",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 4,
+      "right": 2,
+      "left": 2,
+      "model": "../../006_zapustny-sroub-naslapu/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "007",
+      "name": "Osazený kotníkový čep Ø8 / M6",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../007_osazeny-kotnikovy-cep/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "008",
+      "name": "Nízká matice kotníku M6",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../008_nizka-matice-kotniku/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "009",
+      "name": "Aretační šroub lišty M5",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../009_aretacni-sroub-listy/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "010",
+      "name": "Matice aretace lišty M5",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../010_matice-aretace-listy/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "011",
+      "name": "Svěrný šroub pouzdra M4",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../011_sverny-sroub-pouzdra/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    },
+    {
+      "article_id": "012",
+      "name": "Matice svěru pouzdra M4",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../012_matice-sveru-pouzdra/model.blend",
+      "manufacturing_version": "0.1.0.1"
+    }
+  ],
+  "external_interfaces": [
+    "002 – nášlap, protikus"
+  ]
+}

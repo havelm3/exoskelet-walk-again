@@ -1,0 +1,11 @@
+# Montáž kotníkové sestavy 001 · revize 0.1.0
+
+Postup pro **odlehčenou stolní montáž**. Každá noha má 11 dílů ART003–012. U vidlice ART003 a pouzdra ART005 vyber odpovídající stranu. Nášlap ART002 a holenní nosník jsou protikusy. V Blenderu vyber **Ovládání | rozpad spojovacího materiálu** a nastav **Rozpad** na 1 pro orientaci šroubů a matic. [Blender](sestava-artiklu.blend) · [Kusovník a výkresy](README.md)
+
+1. **Ulož pouzdro na holeň.** Nasaď ART005 na konec holenního nosníku oknem ven. Připrav svěrný šroub ART011 a matici ART012. Ověř dosednutí objímky na nosníku a přístup k matici.
+2. **Nastav délku kotníku.** Zasuň lištu ART004 do pouzdra spodním okem dolů. Vyrovnej vybraný otvor s příčným upevněním pouzdra. Vlož aretační šroub ART009 z vnější strany a nasaď matici ART010 z vnitřní strany. Ověř, že šroub prochází i lištou a lišta se nemůže vysunout.
+3. **Přilož vidlici k nášlapu.** Tvarový klíč ART003 usaď do kapsy ve stojině ART002. Prověř rovné dosednutí čela a obou zápustných hlav ART006. Použij dva šrouby M4 na každou nohu, celkem čtyři. Čela hlav jsou nominálně 0,44 mm pod ústím zápustek. [Čelní detail obou vidlic](detail-art006.png). Slepé dutiny Ø4,14 × 7,5 mm v současném nášlapu mají status obálky. Pro funkční montáž je zde nutný ověřený závitový protikus nebo vložka.
+4. **Sestav čep.** Vlož oko ART004 mezi lícnice vidlice ART003. Osazený čep ART007 zasuň zvenku tak, aby hladké osazení procházelo oběma lícnicemi i okem. Z vnitřní strany nasaď nízkou matici ART008. Ověř dosednutí matice na rameno čepu a volný pohyb oka. Nominální axiální mezera je 0,15 mm a výstupek závitu za matici 0,8 mm. Skutečné dosednutí závisí i na sražení hrany matice.
+5. **Zkontroluj odlehčený pohyb.** Nejdřív bez boty a potom se zástavbovým vzorkem ověř volný pohyb v rozsahu studie −10° až +10°, boční vůli a přístup ke všem spojům. Pro další index výšky podepři nášlap, vyjmi ART009 a znovu jej zasuň skrz zvolený otvor. Pro demontáž čepu odlehči nášlap, sejmi ART008 a vytáhni ART007 zvenku.
+
+Předepsané momenty, jištění závitů a výrobní tolerance čekají na potvrzení na konkrétních dílech. Před zatěžovací zkouškou uzavři uchycení ve stojině ART002, skutečný záběr závitů, vůli dvojice oko–vidlice a způsob jištění čepu.

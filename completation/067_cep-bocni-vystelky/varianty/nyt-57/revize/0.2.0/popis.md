@@ -1,0 +1,9 @@
+# ART067 · Čep boční výstelky
+
+Varianta **nyt-57**, konstrukční revize 0.2.0, ověřeno 12. 12. 2026 ve vydané sestavě. Obálka X × Y × Z je 9,38 × 9,65 × 7,02 mm. Pozice v montáži 57.
+
+Poddajný nýt s rozšířeným dnem na straně výstelky a průchozím krčkem v Ø4,40 štítu. Vnější hlava Ø6,42 a vnitřní Ø6,30; při servisu stlačit měkkou hlavu.
+
+Poddajný polymer a omyvatelné čalounění. V místě knoflíku či dutiny navrhnout elastomer vyšší hustoty, spojený s nosnou vrstvou při výrobě. Tvrdost a spoj mezi materiály jsou otevřené. Výkres zachycuje projektové řešení. Výrobní tolerance, konečný materiál a síly předpětí jsou otevřené.
+
+[Blender](model.blend) · [Výkres](vykres.pdf) · [Umístění](umisteni.png) · [Plán zkoušky](zatezovy-test.md) · [Sestava](../../../../../sestava-006-uchyceni-trupu-s08/0.2.0/README.md) · [Měření spojů](../../../../../../cast_study/uchyceni-trupu/0.2.0/README.md).

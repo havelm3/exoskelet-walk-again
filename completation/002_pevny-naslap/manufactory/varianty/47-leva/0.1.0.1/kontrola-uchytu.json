@@ -1,0 +1,35 @@
+{
+  "varianta": "47-leva",
+  "referencni_sestavy": [
+    "0.2.0",
+    "0.6.0"
+  ],
+  "body_blender_vs_zdroj_max_mm": 0,
+  "shodne_trojuhelniky_stl": 30270,
+  "pocatek": "osa kotníku, jednotková matice samostatného dílu",
+  "mereni_vyrobni_blend_i_znovu_importovane_stl": {
+    "rovina_cela_x_mm": 6.5,
+    "prumer_hloubka_obou_dutin_mm": [
+      [
+        4.14,
+        7.5
+      ],
+      [
+        4.14,
+        7.5
+      ]
+    ],
+    "kapsa_sirka_vyska_hloubka_mm": [
+      7.4,
+      3.4,
+      2.55
+    ],
+    "delka_sirka_vyska_mm": [
+      316.0,
+      108.0,
+      53.2
+    ]
+  },
+  "sha_blend": "67F6F8BCBDAC9A97A2C282A0918DC4BC57754ADE570EF75BAFF5A922766975CF",
+  "sha_stl": "76FDE39F8D74A8B44304165AB716E2506CB23806231ED9FE54D2B0C944798554"
+}

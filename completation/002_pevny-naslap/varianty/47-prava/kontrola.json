@@ -1,0 +1,32 @@
+{
+  "pieces": 1,
+  "open_or_nonmanifold_edges": 0,
+  "volume_cm3": 61.90424,
+  "bbox_mm": [
+    [
+      -107.0,
+      -268.0,
+      -43.0
+    ],
+    [
+      1.0,
+      48.0,
+      10.2
+    ]
+  ],
+  "sizes_mm": [
+    108.0,
+    316.0,
+    53.2
+  ],
+  "faces": 14918,
+  "vertices": 15137,
+  "SLS_PA2200_g": 57.571,
+  "aluminum_at_2700_g": 167.141,
+  "stl_triangles": 30270,
+  "stl_volume_cm3": 61.90192,
+  "stl_sha256": "532D67AAC7FAD7DD482300C765ABA8E14BE0BC071A925C4EA01AD31DFF52C5FC",
+  "source_sha256": "341AFA9C721EBC456BA333220CC0F9003D81B9ABA522F265E522693D765DFFED",
+  "fit_sha256": "F82DEC745462FB323A8CA4E534352C1EA0BB4154DD08FBC8DBB6C23478885A7F",
+  "main_sha256": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92"
+}

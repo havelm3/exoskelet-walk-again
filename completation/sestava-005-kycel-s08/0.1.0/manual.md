@@ -1,0 +1,14 @@
+# Montáž pasivní kyčle 005 · 0.1.0
+
+Postup pro odlehčenou rozměrovou kontrolu na stolici. Na každé straně jsou samostatné protikusy pánevního oblouku a stehenního nosníku. Pravá strana je X+, levá X−. Rozpad v Blenderu slouží k identifikaci pozic. Před začátkem podepři oba protikusy nezávisle na kloubu.
+
+1. **Ustav nosič k pánvi.** Zvol stranový ART045. Přilož boční patku oblouku a vnitřní příložku ART046. Vyrovnej čtyři osy v rastru 14 × 10 mm. Čtyři ART047 přicházejí od vnější strany. V příložce jsou zatím hladké otvory Ø4,0 mm. Před spoléháním na tento spoj je potřeba nový protikus s doloženým plným závitem nebo vložkou. Při kontrole na stole použij samostatné podepření.
+2. **Připrav vnější víko.** Přilož ART025 k vnější přírubě nosiče. Osm šroubů ART026 M4×8 vlož od ložiska na kružnici Ø73,5 mm dříve, než ložisko omezí přístup k jejich hlavám. Při CAD sevření 3,5 mm je zasunutí do víka 4,5 mm a špička 0,5 mm pod jeho vnějším čelem.
+3. **Ustav IKO.** Usaď jednu sestavu ART023 CRBF5515ATUU. Osm šroubů ART024 M5×16 na Ø105 mm prochází osazenými otvory vnějšího kroužku do nosiče. CAD udává zasunutí 6,4 mm a rezervu ke dnu 2,6 mm. Dosedací plochy očisti a zkontroluj skutečné předpisy ložiska a hloubku plného závitu.
+4. **Připoj stehenní unášeč.** Stehenní protikus s integrálním prstem umísti mezi koncové dorazy pevného nosiče. Osm M5×12 ART024 na kružnici Ø65 mm vede přes unášeč do závitů vnitřního kroužku. Zasunutí 9,2 mm nechává k výstupu 5,8 mm. Ověř radiální ustavení a volné otáčení při podepřeném stehně.
+5. **Slož kryt dorazů.** Kyčelní komora ART034 obsahuje oba pevné konce i vratný lem. Spáru k nosiči představují dvě vnitřní ART041 a dvě vnější ART044. Na koncích A/B jsou břity ART037 a těsnění ART038, na konci B je také měkká pata ART042. Na pohyblivou stranu patří sedlo ART033 a překryv ART032. Na tělové straně jsou dvě patky ART028 s filmem ART029 pro stranovou clonu ART048 a její lem ART031. Použij dvě nízké ART030 M2,5. Model stanovuje jejich polohu, lepicí systém a zachycení měkkých částí čekají na vzorek.
+6. **Zkontroluj směr a servis.** Na odlehčeném přípravku ověř neutrální a předkloněnou koncovou polohu a při pomalém pohybu sleduj tělové krytí, mezery a otěr. CAD porovnává úhly 0–60° po 5°. Skutečný rozsah, vůle po dotažení a ochranná funkce se musí změřit na sestaveném kusu.
+
+Pro demontáž podepři stehno a pánev, sejměte čelní šrouby a clonu a uvolni příslušné lepené kryty podle budoucí technologie. Odsuň stehenní unášeč po uvolnění jeho osmi M5×12, potom vyjmi osm M5×16 a ložisko. Tím se otevře přístup k ART026 i k vnějšímu víku. Boční přípoj ART047 a příložku povol až při podepřené pánvi. Lepené filmy po rozpojení vyměň. Utahovací momenty, jištění závitů a pevnost nosných článků vyžadují výrobní specifikaci a stolní zkoušku.
+
+[Kusovník](kusovnik.md) · [Model](sestava.blend) · [Rozpad](rozpad.png) · [PDF](manual.pdf).

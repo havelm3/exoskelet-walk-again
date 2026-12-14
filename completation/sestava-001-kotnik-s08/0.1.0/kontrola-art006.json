@@ -1,0 +1,54 @@
+{
+  "006 X+ přední | Zápustný šroub nášlapu M4": {
+    "hloubka_cela_pod_ustim_mm": 0.44,
+    "prekryv_kuzelu_polomer_od_do_mm": [
+      2.18,
+      3.98
+    ],
+    "radialni_rozdil_jmenovitych_kuzelu_mm": -0.0,
+    "pocet_prime_viditelnych_bodu_zvenci": 8,
+    "stred_osy_YZ_mm": [
+      -11.183,
+      86.0
+    ]
+  },
+  "006 X+ zadní | Zápustný šroub nášlapu M4": {
+    "hloubka_cela_pod_ustim_mm": 0.44,
+    "prekryv_kuzelu_polomer_od_do_mm": [
+      2.18,
+      3.98
+    ],
+    "radialni_rozdil_jmenovitych_kuzelu_mm": -0.0,
+    "pocet_prime_viditelnych_bodu_zvenci": 8,
+    "stred_osy_YZ_mm": [
+      0.817,
+      86.0
+    ]
+  },
+  "006 X− přední | Zápustný šroub nášlapu M4": {
+    "hloubka_cela_pod_ustim_mm": 0.44,
+    "prekryv_kuzelu_polomer_od_do_mm": [
+      2.18,
+      3.98
+    ],
+    "radialni_rozdil_jmenovitych_kuzelu_mm": -0.0,
+    "pocet_prime_viditelnych_bodu_zvenci": 8,
+    "stred_osy_YZ_mm": [
+      -11.183,
+      86.0
+    ]
+  },
+  "006 X− zadní | Zápustný šroub nášlapu M4": {
+    "hloubka_cela_pod_ustim_mm": 0.44,
+    "prekryv_kuzelu_polomer_od_do_mm": [
+      2.18,
+      3.98
+    ],
+    "radialni_rozdil_jmenovitych_kuzelu_mm": -0.0,
+    "pocet_prime_viditelnych_bodu_zvenci": 8,
+    "stred_osy_YZ_mm": [
+      0.817,
+      86.0
+    ]
+  }
+}

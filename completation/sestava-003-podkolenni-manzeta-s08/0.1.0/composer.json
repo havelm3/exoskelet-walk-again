@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "assembly_id": "003",
+  "assembly": "sestava-003-podkolenni-manzeta-s08",
+  "version": "0.1.0",
+  "scope": "both_legs",
+  "total_quantity": 28,
+  "components": [
+    {
+      "article_id": "014",
+      "name": "Vnitřní čelist bércové manžety",
+      "variant": "podkolenni-prava",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../014_vnitrni-celist-bercove-manzety/varianty/podkolenni-prava/model.blend"
+    },
+    {
+      "article_id": "014",
+      "name": "Vnitřní čelist bércové manžety",
+      "variant": "podkolenni-leva",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../014_vnitrni-celist-bercove-manzety/varianty/podkolenni-leva/model.blend"
+    },
+    {
+      "article_id": "015",
+      "name": "Vnější čelist objímky bérce",
+      "variant": "podkolenni-prava",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../015_vnejsi-celist-objimky-berce/varianty/podkolenni-prava/model.blend"
+    },
+    {
+      "article_id": "015",
+      "name": "Vnější čelist objímky bérce",
+      "variant": "podkolenni-leva",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../015_vnejsi-celist-objimky-berce/varianty/podkolenni-leva/model.blend"
+    },
+    {
+      "article_id": "016",
+      "name": "Šroub dělené objímky M4",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 4,
+      "right": 2,
+      "left": 2,
+      "model": "../../016_sroub-delene-objimky-m4/model.blend"
+    },
+    {
+      "article_id": "017",
+      "name": "Přípojný šroub destičky M4",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 4,
+      "right": 2,
+      "left": 2,
+      "model": "../../017_pripojny-sroub-desticky-m4/model.blend"
+    },
+    {
+      "article_id": "018",
+      "name": "Textilní pás bércové manžety",
+      "variant": "podkolenni-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../018_textilni-pas-bercove-manzety/varianty/podkolenni-prava/model.blend"
+    },
+    {
+      "article_id": "018",
+      "name": "Textilní pás bércové manžety",
+      "variant": "podkolenni-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../018_textilni-pas-bercove-manzety/varianty/podkolenni-leva/model.blend"
+    },
+    {
+      "article_id": "019",
+      "name": "Měkká bércová výstelka",
+      "variant": "podkolenni-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../019_mekka-bercova-vystelka/varianty/podkolenni-prava/model.blend"
+    },
+    {
+      "article_id": "019",
+      "name": "Měkká bércová výstelka",
+      "variant": "podkolenni-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../019_mekka-bercova-vystelka/varianty/podkolenni-leva/model.blend"
+    },
+    {
+      "article_id": "020",
+      "name": "Hladká vnitřní přítlačná destička",
+      "variant": "podkolenni-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-prava/model.blend"
+    },
+    {
+      "article_id": "020",
+      "name": "Hladká vnitřní přítlačná destička",
+      "variant": "podkolenni-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-leva/model.blend"
+    },
+    {
+      "article_id": "021",
+      "name": "Vnější přítlačná destička s přípojem",
+      "variant": "podkolenni-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../021_vnejsi-pritlacna-desticka-s-pripojem/varianty/podkolenni-prava/model.blend"
+    },
+    {
+      "article_id": "021",
+      "name": "Vnější přítlačná destička s přípojem",
+      "variant": "podkolenni-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../021_vnejsi-pritlacna-desticka-s-pripojem/varianty/podkolenni-leva/model.blend"
+    },
+    {
+      "article_id": "022",
+      "name": "Šroub přítlačných destiček M2",
+      "variant": "spolecna",
+      "version": "0.2.0",
+      "quantity": 8,
+      "right": 4,
+      "left": 4,
+      "model": "../../022_sroub-pritlacnych-desticek-m2/model.blend"
+    }
+  ],
+  "external_interfaces": [
+    "013 – holenní nosník"
+  ]
+}

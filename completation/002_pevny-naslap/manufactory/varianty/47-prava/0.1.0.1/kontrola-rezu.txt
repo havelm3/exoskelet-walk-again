@@ -1,0 +1,22 @@
+PrusaSlicer 2.9.4 | geometrická kontrola FFF, alternativní PETG, profil virtuálního stroje.
+Artikl 002 / 47-prava / 0.1.0.1
+Počet značek LAYER_CHANGE v G-code včetně samostatných rovin podpěr: 341
+[002-47-prava-0.1.0.1-mm.stl]
+size_x = 108.000008
+size_y = 316.000000
+size_z = 53.200001
+min_x = -107.000008
+min_y = -268.000000
+min_z = -43.000000
+max_x = 1.000000
+max_y = 48.000000
+max_z = 10.200001
+number_of_facets = 30270
+manifold = yes
+number_of_parts =  1
+volume = 61901.882812
+; filament used [mm] = 24480.83
+; filament used [cm3] = 58.88
+; filament used [g] = 74.78
+; estimated printing time (normal mode) = 6h 46m 55s
+XY extrusion mass estimate: net part 59.40 g, supports 15.31 g, all printed paths 74.78 g.

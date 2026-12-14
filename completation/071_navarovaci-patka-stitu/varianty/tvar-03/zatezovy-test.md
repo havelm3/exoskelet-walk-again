@@ -1,0 +1,5 @@
+# Zkouška ART071 · tvar-03
+
+Plán pro zkušební přípravek bez člověka. Připravit skutečné protikusy 056, 068, 072; změřit vstupní rozměry a materiál. Navržený svar k desce. Hladké jádro pro M4; předepisuje se ověření závitu a jeho vytržení. Při zátěži zaznamenat relativní posun, uvolnění a trvalé poškození; po více montážních cyklech opakovat rozměrovou kontrolu. Síly, rezervu, počet cyklů a přijímací meze musí určit návrh zatížení celé sestavy. Fyzická zkouška dosud neproběhla.
+
+[Podklad](popis.md).

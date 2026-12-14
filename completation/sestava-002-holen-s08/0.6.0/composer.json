@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "assembly_id": "002",
+  "assembly": "sestava-002-holen-s08",
+  "version": "0.6.0",
+  "scope": "both_legs",
+  "total_quantity": 90,
+  "components": [
+    {
+      "article_id": "013",
+      "name": "Holenní nosník s kolenním unášečem",
+      "variant": "prava",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../013_holenni-nosnik-s-kolennim-unasecem/varianty/prava/model.blend"
+    },
+    {
+      "article_id": "013",
+      "name": "Holenní nosník s kolenním unášečem",
+      "variant": "leva",
+      "version": "0.1.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../013_holenni-nosnik-s-kolennim-unasecem/varianty/leva/model.blend"
+    },
+    {
+      "article_id": "023",
+      "name": "Zkřížené ložisko IKO CRBF5515ATUU",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../023_zkrizene-lozisko-iko-crbf5515atuu/model.blend"
+    },
+    {
+      "article_id": "024",
+      "name": "Upevnění kroužku a unášeče M5",
+      "variant": "vnitrni-m5x12",
+      "version": "0.2.0",
+      "quantity": 16,
+      "right": 8,
+      "left": 8,
+      "model": "../../024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend"
+    },
+    {
+      "article_id": "024",
+      "name": "Upevnění kroužku a unášeče M5",
+      "variant": "vnejsi-m5x16",
+      "version": "0.2.0",
+      "quantity": 16,
+      "right": 8,
+      "left": 8,
+      "model": "../../024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend"
+    },
+    {
+      "article_id": "025",
+      "name": "Vnější víko pasivního kolena",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../025_vnejsi-viko-pasivniho-kolena/model.blend"
+    },
+    {
+      "article_id": "026",
+      "name": "Upevnění vnějšího pasivního víka M4",
+      "variant": "spolecna",
+      "version": "0.2.0",
+      "quantity": 16,
+      "right": 8,
+      "left": 8,
+      "model": "../../026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend"
+    },
+    {
+      "article_id": "027",
+      "name": "Vnitřní clona kolenního dorazu",
+      "variant": "prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../027_vnitrni-clona-kolenniho-dorazu/varianty/prava/model.blend"
+    },
+    {
+      "article_id": "027",
+      "name": "Vnitřní clona kolenního dorazu",
+      "variant": "leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../027_vnitrni-clona-kolenniho-dorazu/varianty/leva/model.blend"
+    },
+    {
+      "article_id": "028",
+      "name": "Kotevní patka vnitřní clony",
+      "variant": "kycel-svornik-m4",
+      "version": "0.2.0",
+      "quantity": 4,
+      "right": 2,
+      "left": 2,
+      "model": "../../028_kotevni-patka-vnitrni-clony/varianty/kycel-svornik-m4/revize/0.2.0/model.blend"
+    },
+    {
+      "article_id": "030",
+      "name": "Šroub kotevní patky clony M2,5",
+      "variant": "spolecna",
+      "version": "0.2.0",
+      "quantity": 4,
+      "right": 2,
+      "left": 2,
+      "model": "../../030_sroub-kotevni-patky-clony-m2-5/model.blend"
+    },
+    {
+      "article_id": "031",
+      "name": "Měkký lem čelní clony",
+      "variant": "spolecna",
+      "version": "0.2.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../031_mekky-lem-celni-clony/model.blend"
+    },
+    {
+      "article_id": "032",
+      "name": "Rotující překryv kolena",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../032_rotujici-prekryv-kolena/model.blend"
+    },
+    {
+      "article_id": "033",
+      "name": "Lepené prstencové sedlo překryvu",
+      "variant": "spolecna",
+      "version": "0.2.0",
+      "quantity": 2,
+      "right": 1,
+      "left": 1,
+      "model": "../../033_lepene-prstencove-sedlo-prekryvu/model.blend"
+    },
+    {
+      "article_id": "034",
+      "name": "Zadní kapsa dorazu",
+      "variant": "prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../034_zadni-kapsa-dorazu/varianty/prava/model.blend"
+    },
+    {
+      "article_id": "034",
+      "name": "Zadní kapsa dorazu",
+      "variant": "leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../034_zadni-kapsa-dorazu/varianty/leva/model.blend"
+    },
+    {
+      "article_id": "037",
+      "name": "Stírací břit přepážky",
+      "variant": "konec-a-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../037_stiraci-brit-prepazky/varianty/konec-a-prava/model.blend"
+    },
+    {
+      "article_id": "037",
+      "name": "Stírací břit přepážky",
+      "variant": "konec-b-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../037_stiraci-brit-prepazky/varianty/konec-b-prava/model.blend"
+    },
+    {
+      "article_id": "037",
+      "name": "Stírací břit přepážky",
+      "variant": "konec-a-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../037_stiraci-brit-prepazky/varianty/konec-a-leva/model.blend"
+    },
+    {
+      "article_id": "037",
+      "name": "Stírací břit přepážky",
+      "variant": "konec-b-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../037_stiraci-brit-prepazky/varianty/konec-b-leva/model.blend"
+    },
+    {
+      "article_id": "038",
+      "name": "Těsnění přepážky",
+      "variant": "konec-a-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../038_tesneni-prepazky/varianty/konec-a-prava/model.blend"
+    },
+    {
+      "article_id": "038",
+      "name": "Těsnění přepážky",
+      "variant": "konec-b-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../038_tesneni-prepazky/varianty/konec-b-prava/model.blend"
+    },
+    {
+      "article_id": "038",
+      "name": "Těsnění přepážky",
+      "variant": "konec-a-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../038_tesneni-prepazky/varianty/konec-a-leva/model.blend"
+    },
+    {
+      "article_id": "038",
+      "name": "Těsnění přepážky",
+      "variant": "konec-b-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../038_tesneni-prepazky/varianty/konec-b-leva/model.blend"
+    },
+    {
+      "article_id": "041",
+      "name": "Vnitřní film zadní kapsy",
+      "variant": "konec-a-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../041_vnitrni-film-zadni-kapsy/varianty/konec-a-prava/model.blend"
+    },
+    {
+      "article_id": "041",
+      "name": "Vnitřní film zadní kapsy",
+      "variant": "konec-b-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../041_vnitrni-film-zadni-kapsy/varianty/konec-b-prava/model.blend"
+    },
+    {
+      "article_id": "041",
+      "name": "Vnitřní film zadní kapsy",
+      "variant": "konec-a-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../041_vnitrni-film-zadni-kapsy/varianty/konec-a-leva/model.blend"
+    },
+    {
+      "article_id": "041",
+      "name": "Vnitřní film zadní kapsy",
+      "variant": "konec-b-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../041_vnitrni-film-zadni-kapsy/varianty/konec-b-leva/model.blend"
+    },
+    {
+      "article_id": "042",
+      "name": "Měkká pata zadní kapsy",
+      "variant": "prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../042_mekka-pata-zadni-kapsy/varianty/prava/model.blend"
+    },
+    {
+      "article_id": "042",
+      "name": "Měkká pata zadní kapsy",
+      "variant": "leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../042_mekka-pata-zadni-kapsy/varianty/leva/model.blend"
+    },
+    {
+      "article_id": "044",
+      "name": "Film vnější patky",
+      "variant": "konec-a-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../044_film-vnejsi-patky/varianty/konec-a-prava/model.blend"
+    },
+    {
+      "article_id": "044",
+      "name": "Film vnější patky",
+      "variant": "konec-b-prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 1,
+      "left": 0,
+      "model": "../../044_film-vnejsi-patky/varianty/konec-b-prava/model.blend"
+    },
+    {
+      "article_id": "044",
+      "name": "Film vnější patky",
+      "variant": "konec-a-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../044_film-vnejsi-patky/varianty/konec-a-leva/model.blend"
+    },
+    {
+      "article_id": "044",
+      "name": "Film vnější patky",
+      "variant": "konec-b-leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "right": 0,
+      "left": 1,
+      "model": "../../044_film-vnejsi-patky/varianty/konec-b-leva/model.blend"
+    }
+  ],
+  "external_interfaces": [
+    {
+      "assembly": "001",
+      "version": "0.1.0",
+      "articles": [
+        "005",
+        "011",
+        "012"
+      ],
+      "model": "../../sestava-001-kotnik-s08/0.1.0/sestava-artiklu.blend"
+    },
+    {
+      "interface": "REF-STEHNO-KOLENO",
+      "variant": "prava",
+      "version": "0.2.0",
+      "quantity": 1,
+      "model": "rozhrani/stehno/prava/0.2.0/model.blend"
+    },
+    {
+      "interface": "REF-STEHNO-KOLENO",
+      "variant": "leva",
+      "version": "0.2.0",
+      "quantity": 1,
+      "model": "rozhrani/stehno/leva/0.2.0/model.blend"
+    }
+  ]
+}

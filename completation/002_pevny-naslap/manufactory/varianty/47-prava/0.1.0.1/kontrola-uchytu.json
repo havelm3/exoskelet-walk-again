@@ -1,0 +1,35 @@
+{
+  "varianta": "47-prava",
+  "referencni_sestavy": [
+    "0.2.0",
+    "0.6.0"
+  ],
+  "body_blender_vs_zdroj_max_mm": 0,
+  "shodne_trojuhelniky_stl": 30270,
+  "pocatek": "osa kotníku, jednotková matice samostatného dílu",
+  "mereni_vyrobni_blend_i_znovu_importovane_stl": {
+    "rovina_cela_x_mm": -6.5,
+    "prumer_hloubka_obou_dutin_mm": [
+      [
+        4.14,
+        7.5
+      ],
+      [
+        4.14,
+        7.5
+      ]
+    ],
+    "kapsa_sirka_vyska_hloubka_mm": [
+      7.4,
+      3.4,
+      2.55
+    ],
+    "delka_sirka_vyska_mm": [
+      316.0,
+      108.0,
+      53.2
+    ]
+  },
+  "sha_blend": "04496184313424FB559BEECA99AE7406A1802C040BFDF23108561FE2C724D354",
+  "sha_stl": "532D67AAC7FAD7DD482300C765ABA8E14BE0BC071A925C4EA01AD31DFF52C5FC"
+}
