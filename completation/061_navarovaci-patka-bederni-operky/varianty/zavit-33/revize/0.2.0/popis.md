@@ -6,4 +6,4 @@ Slepý pravý M4 × 0,70 do hloubky 6 mm od čela. U dolních dvou patek jsou v 
 
 Obrobitelný kov pro zatíženou čelist či patku. Materiál a tolerance závitu podle zkoušky závitu a nosného spoje. Výkres zachycuje projektové řešení. Výrobní tolerance, konečný materiál a síly předpětí jsou otevřené.
 
-[Blender](model.blend) · [Výkres](vykres.pdf) · [Umístění](umisteni.png) · [Plán zkoušky](zatezovy-test.md) · [Sestava](../../../../../sestava-006-uchyceni-trupu-s08/0.2.0/README.md) · [Měření spojů](../../../../../../cast_study/uchyceni-trupu/0.2.0/README.md).
+[Blender](model.blend) · [Výkres](vykres.pdf) · [Umístění](umisteni.png) · [Plán zkoušky](zatezovy-test.md) · [Sestava](../../../../../sestava-006-uchyceni-trupu-s08/0.2.0/README.md) · [Měření spojů](../../../../../../case_study/uchyceni-trupu/0.2.0/README.md).

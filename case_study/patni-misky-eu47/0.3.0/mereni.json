@@ -1,0 +1,475 @@
+{
+  "source_sha256": {
+    "patni-misky-eu47.blend": "341AFA9C721EBC456BA333220CC0F9003D81B9ABA522F265E522693D765DFFED",
+    "osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+    "Nike_Air_Max_95_Sneakers.stl": "C4C535362DA87F1D7E7FCAEE8FD3EC187A416D3A015EBAE402D97B3A502A8476"
+  },
+  "sides": {
+    "X+": {
+      "interval_sizing": {
+        "-38.0": {
+          "outer_x": -5.164,
+          "inner_x": -28.738,
+          "wall_x_mm": 23.575
+        },
+        "-25.5": {
+          "outer_x": -3.219,
+          "inner_x": -20.559,
+          "wall_x_mm": 17.34
+        },
+        "4.0": {
+          "outer_x": -4.337,
+          "inner_x": -27.406,
+          "wall_x_mm": 23.069
+        },
+        "20.0": {
+          "outer_x": -9.212,
+          "inner_x": -22.385,
+          "wall_x_mm": 13.172
+        }
+      },
+      "component_to_intact_shoe": {
+        "stojina A": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 0.843,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "stojina B": {
+          "triangle_pairs_crossing": 249,
+          "vertex_surface_mm": 0.007,
+          "inside_vertices_in_sample": 5,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 0.077,
+          "deepest_sample_local_xyz_mm": [
+            -4.849999904632568,
+            -31.93000030517578,
+            -26.81999969482422
+          ]
+        },
+        "společná závitová příruba": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 1.995,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 402,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "vnější nosná vidlice": {
+          "triangle_pairs_crossing": 241,
+          "vertex_surface_mm": 0.007,
+          "inside_vertices_in_sample": 20,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 3.146,
+          "deepest_sample_local_xyz_mm": [
+            -8.5,
+            -12.0,
+            -27.0
+          ]
+        },
+        "společná nosná miska": {
+          "triangle_pairs_crossing": 852,
+          "vertex_surface_mm": 0.0,
+          "inside_vertices_in_sample": 642,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 44.912,
+          "deepest_sample_local_xyz_mm": [
+            -53.65999984741211,
+            -157.50999450683594,
+            -43.0
+          ]
+        },
+        "0.2.0 pevná patní miska s boční stojinou": {
+          "triangle_pairs_crossing": 982,
+          "vertex_surface_mm": 0.0,
+          "inside_vertices_in_sample": 647,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 35.53,
+          "deepest_sample_local_xyz_mm": [
+            -42.209999084472656,
+            -176.77000427246094,
+            -43.0
+          ]
+        },
+        "0.2.0 kotníková vidlice": {
+          "triangle_pairs_crossing": 724,
+          "vertex_surface_mm": 0.002,
+          "inside_vertices_in_sample": 212,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 4.982,
+          "deepest_sample_local_xyz_mm": [
+            -8.699999809265137,
+            -29.479999542236328,
+            -0.8299999833106995
+          ]
+        },
+        "0.2.0 zápustný šroub M4 přední": {
+          "triangle_pairs_crossing": 142,
+          "vertex_surface_mm": 0.004,
+          "inside_vertices_in_sample": 128,
+          "vertices_sampled": 268,
+          "max_sampled_depth_mm": 9.348,
+          "deepest_sample_local_xyz_mm": [
+            -13.199999809265137,
+            -32.349998474121094,
+            2.25
+          ]
+        },
+        "0.2.0 zápustný šroub M4 zadní": {
+          "triangle_pairs_crossing": 139,
+          "vertex_surface_mm": 0.101,
+          "inside_vertices_in_sample": 128,
+          "vertices_sampled": 268,
+          "max_sampled_depth_mm": 8.431,
+          "deepest_sample_local_xyz_mm": [
+            -13.199999809265137,
+            -21.1299991607666,
+            2.619999885559082
+          ]
+        }
+      },
+      "after_side_opening": {
+        "stojina B": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 0.843,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "společná závitová příruba": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 1.995,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 402,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "vnější nosná vidlice": {
+          "triangle_pairs_crossing": 241,
+          "vertex_surface_mm": 0.007,
+          "inside_vertices_in_sample": 20,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 3.146,
+          "deepest_sample_local_xyz_mm": [
+            -8.5,
+            -12.0,
+            -27.0
+          ]
+        }
+      },
+      "traces": {
+        "A intact": {
+          "centreline_mm": 145.028,
+          "centreline_inside_stl_mm": 0.0,
+          "first_last_inside_xz_mm": []
+        },
+        "B intact": {
+          "centreline_mm": 84.58,
+          "centreline_inside_stl_mm": 17.376,
+          "first_last_inside_xz_mm": [
+            [
+              -20.56,
+              -25.5
+            ],
+            [
+              -3.21,
+              -25.27
+            ]
+          ]
+        },
+        "B with opening": {
+          "centreline_mm": 84.58,
+          "centreline_inside_stl_mm": 0.0,
+          "first_last_inside_xz_mm": []
+        }
+      },
+      "mesh_nonmanifold": {
+        "úplné STL": 0,
+        "STL s průchodem": 0,
+        "stojina A": 0,
+        "stojina B": 0,
+        "společná závitová příruba": 0,
+        "vnější nosná vidlice": 0,
+        "společná nosná miska": 0
+      },
+      "local_collar_highest_vertex_z": 65.977,
+      "stojina A_bounds": [
+        [
+          -46.5,
+          -38.0,
+          -41.79999923706055
+        ],
+        [
+          3.0999999046325684,
+          -20.0,
+          38.5
+        ]
+      ],
+      "stojina B_bounds": [
+        [
+          -46.5,
+          -32.0,
+          -41.79999923706055
+        ],
+        [
+          3.0999999046325684,
+          -20.0,
+          -5.5
+        ]
+      ],
+      "sampled_rail_housing_intersections": {
+        "0 / -10": [],
+        "0 / 0": [],
+        "0 / 10": [],
+        "1 / -10": [],
+        "1 / 0": [],
+        "1 / 10": [],
+        "2 / -10": [],
+        "2 / 0": [],
+        "2 / 10": [],
+        "3 / -10": [],
+        "3 / 0": [],
+        "3 / 10": [],
+        "4 / -10": [],
+        "4 / 0": [],
+        "4 / 10": []
+      }
+    },
+    "X−": {
+      "interval_sizing": {
+        "-38.0": {
+          "outer_x": -5.039,
+          "inner_x": -28.516,
+          "wall_x_mm": 23.477
+        },
+        "-25.5": {
+          "outer_x": -3.188,
+          "inner_x": -20.461,
+          "wall_x_mm": 17.273
+        },
+        "4.0": {
+          "outer_x": -4.256,
+          "inner_x": -27.259,
+          "wall_x_mm": 23.003
+        },
+        "20.0": {
+          "outer_x": -9.135,
+          "inner_x": -22.212,
+          "wall_x_mm": 13.077
+        }
+      },
+      "component_to_intact_shoe": {
+        "stojina A": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 0.954,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "stojina B": {
+          "triangle_pairs_crossing": 250,
+          "vertex_surface_mm": 0.01,
+          "inside_vertices_in_sample": 6,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 0.217,
+          "deepest_sample_local_xyz_mm": [
+            -4.849999904632568,
+            -31.93000030517578,
+            -26.81999969482422
+          ]
+        },
+        "společná závitová příruba": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 1.96,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 402,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "vnější nosná vidlice": {
+          "triangle_pairs_crossing": 261,
+          "vertex_surface_mm": 0.0,
+          "inside_vertices_in_sample": 22,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 3.233,
+          "deepest_sample_local_xyz_mm": [
+            -8.5,
+            -12.0,
+            -27.0
+          ]
+        },
+        "společná nosná miska": {
+          "triangle_pairs_crossing": 843,
+          "vertex_surface_mm": 0.0,
+          "inside_vertices_in_sample": 644,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 44.884,
+          "deepest_sample_local_xyz_mm": [
+            -53.65999984741211,
+            -157.50999450683594,
+            -43.0
+          ]
+        },
+        "0.2.0 pevná patní miska s boční stojinou": {
+          "triangle_pairs_crossing": 987,
+          "vertex_surface_mm": 0.0,
+          "inside_vertices_in_sample": 647,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 35.633,
+          "deepest_sample_local_xyz_mm": [
+            -42.209999084472656,
+            -176.77000427246094,
+            -43.0
+          ]
+        },
+        "0.2.0 kotníková vidlice": {
+          "triangle_pairs_crossing": 731,
+          "vertex_surface_mm": 0.0,
+          "inside_vertices_in_sample": 215,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 5.053,
+          "deepest_sample_local_xyz_mm": [
+            -8.699999809265137,
+            -29.5,
+            -2.299999952316284
+          ]
+        },
+        "0.2.0 zápustný šroub M4 přední": {
+          "triangle_pairs_crossing": 139,
+          "vertex_surface_mm": 0.367,
+          "inside_vertices_in_sample": 128,
+          "vertices_sampled": 268,
+          "max_sampled_depth_mm": 9.391,
+          "deepest_sample_local_xyz_mm": [
+            -13.199999809265137,
+            -32.52000045776367,
+            2.299999952316284
+          ]
+        },
+        "0.2.0 zápustný šroub M4 zadní": {
+          "triangle_pairs_crossing": 140,
+          "vertex_surface_mm": 0.123,
+          "inside_vertices_in_sample": 128,
+          "vertices_sampled": 268,
+          "max_sampled_depth_mm": 8.528,
+          "deepest_sample_local_xyz_mm": [
+            -13.199999809265137,
+            -21.260000228881836,
+            2.740000009536743
+          ]
+        }
+      },
+      "after_side_opening": {
+        "stojina B": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 0.954,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "společná závitová příruba": {
+          "triangle_pairs_crossing": 0,
+          "vertex_surface_mm": 1.96,
+          "inside_vertices_in_sample": 0,
+          "vertices_sampled": 402,
+          "max_sampled_depth_mm": 0,
+          "deepest_sample_local_xyz_mm": null
+        },
+        "vnější nosná vidlice": {
+          "triangle_pairs_crossing": 261,
+          "vertex_surface_mm": 0.0,
+          "inside_vertices_in_sample": 22,
+          "vertices_sampled": 750,
+          "max_sampled_depth_mm": 3.233,
+          "deepest_sample_local_xyz_mm": [
+            -8.5,
+            -12.0,
+            -27.0
+          ]
+        }
+      },
+      "traces": {
+        "A intact": {
+          "centreline_mm": 145.028,
+          "centreline_inside_stl_mm": 0.0,
+          "first_last_inside_xz_mm": []
+        },
+        "B intact": {
+          "centreline_mm": 84.58,
+          "centreline_inside_stl_mm": 17.295,
+          "first_last_inside_xz_mm": [
+            [
+              -20.46,
+              -25.5
+            ],
+            [
+              -3.19,
+              -25.26
+            ]
+          ]
+        },
+        "B with opening": {
+          "centreline_mm": 84.58,
+          "centreline_inside_stl_mm": 0.0,
+          "first_last_inside_xz_mm": []
+        }
+      },
+      "mesh_nonmanifold": {
+        "úplné STL": 0,
+        "STL s průchodem": 0,
+        "stojina A": 0,
+        "stojina B": 0,
+        "společná závitová příruba": 0,
+        "vnější nosná vidlice": 0,
+        "společná nosná miska": 0
+      },
+      "local_collar_highest_vertex_z": 65.896,
+      "stojina A_bounds": [
+        [
+          -46.5,
+          -38.0,
+          -41.79999923706055
+        ],
+        [
+          3.0999999046325684,
+          -20.0,
+          38.5
+        ]
+      ],
+      "stojina B_bounds": [
+        [
+          -46.5,
+          -32.0,
+          -41.79999923706055
+        ],
+        [
+          3.0999999046325684,
+          -20.0,
+          -5.5
+        ]
+      ],
+      "sampled_rail_housing_intersections": {
+        "0 / -10": [],
+        "0 / 0": [],
+        "0 / 10": [],
+        "1 / -10": [],
+        "1 / 0": [],
+        "1 / 10": [],
+        "2 / -10": [],
+        "2 / 0": [],
+        "2 / 10": [],
+        "3 / -10": [],
+        "3 / 0": [],
+        "3 / 10": [],
+        "4 / -10": [],
+        "4 / 0": [],
+        "4 / 10": []
+      }
+    }
+  }
+}

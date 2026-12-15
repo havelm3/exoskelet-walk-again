@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "article_id": "998",
+  "compatible_with": [],
+  "dependencies": [
+    {
+      "version": "0.2.0",
+      "variant": null,
+      "article_id": "995",
+      "target_variant": null,
+      "min_version": "0.3.0",
+      "before_version": "0.4.0",
+      "required": false,
+      "interface": "Uchycení motoru",
+      "evidence": "Ilustrační záznam",
+      "when": {
+        "provedeni": "pohanene"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "variant": null,
+      "article_id": "996",
+      "target_variant": null,
+      "min_version": "0.3.0",
+      "before_version": "0.4.0",
+      "required": true,
+      "interface": "Uchycení výstelky",
+      "evidence": "Ilustrační záznam",
+      "when": {
+        "manzeta": "polstrovana",
+        "vlhke_prostredi": true
+      }
+    },
+    {
+      "version": "0.2.0",
+      "variant": null,
+      "article_id": "997",
+      "target_variant": null,
+      "min_version": "0.3.0",
+      "before_version": "0.4.0",
+      "required": false,
+      "interface": "Uchycení krytu",
+      "evidence": "Ilustrační záznam"
+    }
+  ]
+}

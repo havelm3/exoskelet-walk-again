@@ -1,0 +1,461 @@
+{
+  "main_sha256": "fc02590c1718942b1a1f0edf4ca1b76bdfc56373fd4b540e9644aa4b32f0cf92",
+  "left_objects_sha256": [
+    411,
+    "846e4e6a5d324e2429f7bc4d0add2c6bae1fc9f17a9d3ddad10a190b7b8ef0d1"
+  ],
+  "mesh_bad_edges_components": {
+    "47 | nosná deska s patní policí": [
+      0,
+      1
+    ],
+    "47 | podešev účelové boty": [
+      0,
+      1
+    ],
+    "47 | protikus s tvarovanou zásuvkou": [
+      0,
+      1
+    ],
+    "47 | kotva zásuvky M3 -72": [
+      0,
+      1
+    ],
+    "47 | kotva zásuvky M3 -36": [
+      0,
+      1
+    ],
+    "47 | pevná vložená patka s jazýčkem": [
+      0,
+      1
+    ],
+    "47 | tvarovaná TPU vložka s kapsou": [
+      0,
+      1
+    ],
+    "47 | výsuvný šroubový čep M3": [
+      0,
+      1
+    ],
+    "47 | pružný nosič šestnácti zón": [
+      0,
+      1
+    ],
+    "47 | zóna 01 pata vzadu": [
+      0,
+      1
+    ],
+    "47 | zóna 02 pata vzadu": [
+      0,
+      1
+    ],
+    "47 | zóna 03 pata vzadu": [
+      0,
+      1
+    ],
+    "47 | zóna 04 pata vpředu": [
+      0,
+      1
+    ],
+    "47 | zóna 05 pata vpředu": [
+      0,
+      1
+    ],
+    "47 | zóna 06 pata vpředu": [
+      0,
+      1
+    ],
+    "47 | zóna 07 klenba": [
+      0,
+      1
+    ],
+    "47 | zóna 08 klenba": [
+      0,
+      1
+    ],
+    "47 | zóna 09 přednoží": [
+      0,
+      1
+    ],
+    "47 | zóna 10 přednoží": [
+      0,
+      1
+    ],
+    "47 | zóna 11 přednoží": [
+      0,
+      1
+    ],
+    "47 | zóna 12 přednoží": [
+      0,
+      1
+    ],
+    "47 | zóna 13 přednoží": [
+      0,
+      1
+    ],
+    "47 | zóna 14 prsty": [
+      0,
+      1
+    ],
+    "47 | zóna 15 prsty": [
+      0,
+      1
+    ],
+    "47 | zóna 16 prsty": [
+      0,
+      1
+    ],
+    "47 | FPC od nosiče do ZIF": [
+      0,
+      1
+    ],
+    "47 | ochranný kanál FPC a odlehčení": [
+      0,
+      1
+    ],
+    "47 | snímatelné víko kanálu FPC": [
+      0,
+      1
+    ],
+    "47 | šroub odlehčení M2 -14": [
+      0,
+      1
+    ],
+    "47 | šroub odlehčení M2 -18.7": [
+      0,
+      1
+    ],
+    "47 | pružné sevření pevná": [
+      0,
+      1
+    ],
+    "47 | pružné sevření snímatelná": [
+      0,
+      1
+    ],
+    "47 | kotva stojiny M2,5 42.7": [
+      0,
+      1
+    ],
+    "47 | kotva stojiny M2,5 49.5": [
+      0,
+      1
+    ]
+  },
+  "bounds_mm": {
+    "47 | nosná deska s patní policí": [
+      [
+        -113.999,
+        7.998
+      ],
+      [
+        -275.0,
+        66.0
+      ],
+      [
+        -52.0,
+        -47.0
+      ]
+    ],
+    "47 | podešev účelové boty": [
+      [
+        -110.199,
+        4.198
+      ],
+      [
+        -271.2,
+        49.8
+      ],
+      [
+        -47.0,
+        -23.022
+      ]
+    ],
+    "47 | tvarovaná TPU vložka s kapsou": [
+      [
+        -107.0,
+        1.0
+      ],
+      [
+        -268.0,
+        48.0
+      ],
+      [
+        -39.18,
+        -29.859
+      ]
+    ],
+    "47 | pevná vložená patka s jazýčkem": [
+      [
+        -66.0,
+        -42.0
+      ],
+      [
+        22.0,
+        63.0
+      ],
+      [
+        -39.05,
+        -29.4
+      ]
+    ],
+    "47 | protikus s tvarovanou zásuvkou": [
+      [
+        -77.0,
+        -31.0
+      ],
+      [
+        50.5,
+        65.0
+      ],
+      [
+        -47.0,
+        -28.3
+      ]
+    ],
+    "47 | pružný nosič šestnácti zón": [
+      [
+        -105.399,
+        -0.602
+      ],
+      [
+        -266.4,
+        46.4
+      ],
+      [
+        -39.82,
+        -39.52
+      ]
+    ],
+    "47 | výsuvný šroubový čep M3": [
+      [
+        -65.8,
+        -39.2
+      ],
+      [
+        54.25,
+        59.75
+      ],
+      [
+        -37.35,
+        -31.85
+      ]
+    ]
+  },
+  "problem_meshes": {},
+  "assembly_mm": {
+    "47 | pevná vložená patka s jazýčkem / 47 | protikus s tvarovanou zásuvkou": 0.4,
+    "47 | pevná vložená patka s jazýčkem / 47 | výsuvný šroubový čep M3": 0.2,
+    "47 | tvarovaná TPU vložka s kapsou / 47 | protikus s tvarovanou zásuvkou": 3.1176,
+    "47 | FPC od nosiče do ZIF / 47 | ochranný kanál FPC a odlehčení": 0.3795,
+    "47 | FPC od nosiče do ZIF / 47 | snímatelné víko kanálu FPC": 0.3795,
+    "47 | pružný nosič šestnácti zón / 47 | protikus s tvarovanou zásuvkou": 4.7056,
+    "47 | tvarovaná TPU vložka s kapsou / 47 | výsuvný šroubový čep M3": 7.5838,
+    "47 | pevná vložená patka s jazýčkem / 47 | pružný nosič šestnácti zón": 0.92,
+    "47 | FPC od nosiče do ZIF / 47 | pevná vložená patka s jazýčkem": 0.73,
+    "47 | FPC od nosiče do ZIF / 47 | protikus s tvarovanou zásuvkou": 10.5,
+    "47 | ochranný kanál FPC a odlehčení / 47 | tvarovaná TPU vložka s kapsou": 1.2,
+    "47 | snímatelné víko kanálu FPC / 47 | tvarovaná TPU vložka s kapsou": 1.2,
+    "47 | podešev účelové boty / 47 | protikus s tvarovanou zásuvkou": 0.7,
+    "47 | podešev účelové boty / 47 | FPC od nosiče do ZIF": 0.15
+  },
+  "min_zone_clearance_hardware_mm": 3.0556,
+  "zone_pair_gap_estimate_mm": 1.3798,
+  "overlap_hardware_xy_channels": [],
+  "pose_count": 25,
+  "poses": [
+    [
+      0,
+      -10.0
+    ],
+    [
+      0,
+      -5.0
+    ],
+    [
+      0,
+      0.0
+    ],
+    [
+      0,
+      5.0
+    ],
+    [
+      0,
+      10.0
+    ],
+    [
+      1,
+      -10.0
+    ],
+    [
+      1,
+      -5.0
+    ],
+    [
+      1,
+      0.0
+    ],
+    [
+      1,
+      5.0
+    ],
+    [
+      1,
+      10.0
+    ],
+    [
+      2,
+      -10.0
+    ],
+    [
+      2,
+      -5.0
+    ],
+    [
+      2,
+      0.0
+    ],
+    [
+      2,
+      5.0
+    ],
+    [
+      2,
+      10.0
+    ],
+    [
+      3,
+      -10.0
+    ],
+    [
+      3,
+      -5.0
+    ],
+    [
+      3,
+      0.0
+    ],
+    [
+      3,
+      5.0
+    ],
+    [
+      3,
+      10.0
+    ],
+    [
+      4,
+      -10.0
+    ],
+    [
+      4,
+      -5.0
+    ],
+    [
+      4,
+      0.0
+    ],
+    [
+      4,
+      5.0
+    ],
+    [
+      4,
+      10.0
+    ]
+  ],
+  "ankle_estimated_clearance_mm": 18.625,
+  "ankle_pair": [
+    0,
+    -10,
+    "47 | podešev účelové boty",
+    "Výsuvná lišta | 5 děr a oko kotníku"
+  ],
+  "dynamic_loop_clearance_mm": 28.15,
+  "foot_signal_clearance_mm": 16.304,
+  "signal_01_02_endpoint_gap_mm": 0.0,
+  "service_samples": [
+    {
+      "e": 0,
+      "key_guide": 0.4,
+      "flex_channel": 0.379,
+      "flex_shoe": 0.15,
+      "key_shoe": 1.22,
+      "pin_shift_mm": 0.0,
+      "key_lift_mm": 0.0
+    },
+    {
+      "e": 0.12,
+      "key_guide": 0.4,
+      "flex_channel": 0.379,
+      "flex_shoe": 0.15,
+      "key_shoe": 1.22,
+      "pin_shift_mm": 14.6,
+      "key_lift_mm": 0.0
+    },
+    {
+      "e": 0.25,
+      "key_guide": 0.4,
+      "flex_channel": 0.379,
+      "flex_shoe": 0.15,
+      "key_shoe": 1.22,
+      "pin_shift_mm": 30.4,
+      "key_lift_mm": 0.0
+    },
+    {
+      "e": 0.34,
+      "key_guide": 0.4,
+      "flex_channel": 0.379,
+      "flex_shoe": 0.15,
+      "key_shoe": 1.22,
+      "pin_shift_mm": 34.0,
+      "key_lift_mm": 0.0
+    },
+    {
+      "e": 0.45,
+      "key_guide": 12.631,
+      "flex_channel": 0.379,
+      "flex_shoe": 0.15,
+      "key_shoe": 10.579,
+      "pin_shift_mm": 34.0,
+      "key_lift_mm": 23.4
+    },
+    {
+      "e": 0.6,
+      "key_guide": 44.502,
+      "flex_channel": 0.379,
+      "flex_shoe": 0.15,
+      "key_shoe": 40.311,
+      "pin_shift_mm": 34.0,
+      "key_lift_mm": 55.3
+    },
+    {
+      "e": 0.74,
+      "key_guide": 74.251,
+      "flex_channel": 0.379,
+      "flex_shoe": 0.15,
+      "key_shoe": 69.77,
+      "pin_shift_mm": 34.0,
+      "key_lift_mm": 85.0
+    },
+    {
+      "e": 0.85,
+      "key_guide": 74.251,
+      "flex_channel": 1.468,
+      "flex_shoe": 2.658,
+      "key_shoe": 69.77,
+      "pin_shift_mm": 34.0,
+      "key_lift_mm": 85.0
+    },
+    {
+      "e": 1.0,
+      "key_guide": 74.251,
+      "flex_channel": 16.769,
+      "flex_shoe": 25.487,
+      "key_shoe": 69.77,
+      "pin_shift_mm": 34.0,
+      "key_lift_mm": 85.0
+    }
+  ]
+}

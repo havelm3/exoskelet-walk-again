@@ -1,0 +1,466 @@
+{
+  "source_sha256": {
+    "bota-a-bocni-uchyceni.blend": "53C18CF71B87AA22AB027BF0718F702376826B51DE51F54B5BF542998041103D",
+    "osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92"
+  },
+  "sides": {
+    "X+": {
+      "manifold_components": {
+        "Přímo X+ | miska se stojinou a okem": [
+          1,
+          0
+        ],
+        "Přímo X+ | měkká stélka": [
+          1,
+          0
+        ],
+        "Přímo X+ | přírubové kluzné pouzdro": [
+          1,
+          0
+        ],
+        "Přímo X+ | zapuštěná závitová vložka": [
+          1,
+          0
+        ],
+        "Přímo X+ | vyjímatelný osazený čep": [
+          1,
+          0
+        ],
+        "Výsuvná lišta | 5 děr a oko kotníku": [
+          1,
+          0
+        ]
+      },
+      "shoe_mesh_unchanged": true,
+      "shoe_check": {
+        "rameno a původní osa": {
+          "pairs": 0,
+          "vertex_gap_mm": 2.029,
+          "sample_inside": 0
+        },
+        "pouzdro": {
+          "pairs": 0,
+          "vertex_gap_mm": 9.68,
+          "sample_inside": 0
+        },
+        "vložka lišty": {
+          "pairs": 0,
+          "vertex_gap_mm": 3.583,
+          "sample_inside": 0
+        },
+        "čep": {
+          "pairs": 0,
+          "vertex_gap_mm": 5.237,
+          "sample_inside": 0
+        }
+      },
+      "motion_intersections": [],
+      "service_intersections": [],
+      "old_plate_surface_max_deviation_mm": 0.0,
+      "unchanged_plate_shoe_triangle_pairs": 852,
+      "liner_to_rib_mm": 1.8,
+      "radial_samples_mm": {
+        "eye_inside": [
+          5.0,
+          5.0
+        ],
+        "bush_inside": [
+          4.05,
+          4.05
+        ],
+        "rail_inside": [
+          4.0956,
+          4.1
+        ]
+      },
+      "shaft_x_extents": [
+        -2.8,
+        12.75
+      ],
+      "bushing_x_extents": [
+        3.67,
+        9.57
+      ],
+      "insert_x_extents": [
+        -3.39,
+        3.5
+      ],
+      "end_float_nominal_mm": 0.35,
+      "thread_tip_recess_mm": 0.59,
+      "journal_diameter_mm": 8.0,
+      "measured_motion": {
+        "tested_poses": 105,
+        "max_axis_origin_mm": 2e-05,
+        "max_axis_direction_deg": 0.0,
+        "max_pose_error_deg": 0.0
+      },
+      "service_positions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.05,
+          3.269,
+          0.0
+        ],
+        [
+          0.1,
+          6.538,
+          0.0
+        ],
+        [
+          0.15,
+          9.808,
+          0.0
+        ],
+        [
+          0.2,
+          13.077,
+          0.0
+        ],
+        [
+          0.25,
+          16.346,
+          0.0
+        ],
+        [
+          0.26,
+          17.0,
+          0.0
+        ],
+        [
+          0.3,
+          19.615,
+          0.0
+        ],
+        [
+          0.35,
+          22.885,
+          0.0
+        ],
+        [
+          0.4,
+          26.154,
+          0.0
+        ],
+        [
+          0.45,
+          29.423,
+          0.0
+        ],
+        [
+          0.5,
+          32.692,
+          0.0
+        ],
+        [
+          0.51,
+          33.346,
+          0.0
+        ],
+        [
+          0.52,
+          34.0,
+          0.0
+        ],
+        [
+          0.55,
+          34.0,
+          0.0
+        ],
+        [
+          0.57,
+          34.0,
+          0.0
+        ],
+        [
+          0.58,
+          34.0,
+          0.0
+        ],
+        [
+          0.59,
+          34.0,
+          -1.095
+        ],
+        [
+          0.6,
+          34.0,
+          -2.19
+        ],
+        [
+          0.65,
+          34.0,
+          -7.667
+        ],
+        [
+          0.7,
+          34.0,
+          -13.143
+        ],
+        [
+          0.75,
+          34.0,
+          -18.619
+        ],
+        [
+          0.8,
+          34.0,
+          -24.095
+        ],
+        [
+          0.85,
+          34.0,
+          -29.571
+        ],
+        [
+          0.9,
+          34.0,
+          -35.048
+        ],
+        [
+          0.95,
+          34.0,
+          -40.524
+        ],
+        [
+          1.0,
+          34.0,
+          -46.0
+        ]
+      ],
+      "service_final_pin_mm": 34.0
+    },
+    "X−": {
+      "manifold_components": {
+        "Přímo X− | miska se stojinou a okem": [
+          1,
+          0
+        ],
+        "Přímo X− | měkká stélka": [
+          1,
+          0
+        ],
+        "Přímo X− | přírubové kluzné pouzdro": [
+          1,
+          0
+        ],
+        "Přímo X− | zapuštěná závitová vložka": [
+          1,
+          0
+        ],
+        "Přímo X− | vyjímatelný osazený čep": [
+          1,
+          0
+        ],
+        "FIT X− | Výsuvná lišta | 5 děr a oko kotníku": [
+          1,
+          0
+        ]
+      },
+      "shoe_mesh_unchanged": true,
+      "shoe_check": {
+        "rameno a původní osa": {
+          "pairs": 0,
+          "vertex_gap_mm": 2.139,
+          "sample_inside": 0
+        },
+        "pouzdro": {
+          "pairs": 0,
+          "vertex_gap_mm": 9.644,
+          "sample_inside": 0
+        },
+        "vložka lišty": {
+          "pairs": 0,
+          "vertex_gap_mm": 3.464,
+          "sample_inside": 0
+        },
+        "čep": {
+          "pairs": 0,
+          "vertex_gap_mm": 5.126,
+          "sample_inside": 0
+        }
+      },
+      "motion_intersections": [],
+      "service_intersections": [],
+      "old_plate_surface_max_deviation_mm": 0.0,
+      "unchanged_plate_shoe_triangle_pairs": 843,
+      "liner_to_rib_mm": 1.8,
+      "radial_samples_mm": {
+        "eye_inside": [
+          5.0,
+          5.0
+        ],
+        "bush_inside": [
+          4.05,
+          4.05
+        ],
+        "rail_inside": [
+          4.0956,
+          4.1
+        ]
+      },
+      "shaft_x_extents": [
+        -2.8,
+        12.75
+      ],
+      "bushing_x_extents": [
+        3.67,
+        9.57
+      ],
+      "insert_x_extents": [
+        -3.39,
+        3.5
+      ],
+      "end_float_nominal_mm": 0.35,
+      "thread_tip_recess_mm": 0.59,
+      "journal_diameter_mm": 8.0,
+      "measured_motion": {
+        "tested_poses": 105,
+        "max_axis_origin_mm": 2e-05,
+        "max_axis_direction_deg": 0.0,
+        "max_pose_error_deg": 0.0
+      },
+      "service_positions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.05,
+          3.269,
+          0.0
+        ],
+        [
+          0.1,
+          6.538,
+          0.0
+        ],
+        [
+          0.15,
+          9.808,
+          0.0
+        ],
+        [
+          0.2,
+          13.077,
+          0.0
+        ],
+        [
+          0.25,
+          16.346,
+          0.0
+        ],
+        [
+          0.26,
+          17.0,
+          0.0
+        ],
+        [
+          0.3,
+          19.615,
+          0.0
+        ],
+        [
+          0.35,
+          22.885,
+          0.0
+        ],
+        [
+          0.4,
+          26.154,
+          0.0
+        ],
+        [
+          0.45,
+          29.423,
+          0.0
+        ],
+        [
+          0.5,
+          32.692,
+          0.0
+        ],
+        [
+          0.51,
+          33.346,
+          0.0
+        ],
+        [
+          0.52,
+          34.0,
+          0.0
+        ],
+        [
+          0.55,
+          34.0,
+          0.0
+        ],
+        [
+          0.57,
+          34.0,
+          0.0
+        ],
+        [
+          0.58,
+          34.0,
+          0.0
+        ],
+        [
+          0.59,
+          34.0,
+          -1.095
+        ],
+        [
+          0.6,
+          34.0,
+          -2.19
+        ],
+        [
+          0.65,
+          34.0,
+          -7.667
+        ],
+        [
+          0.7,
+          34.0,
+          -13.143
+        ],
+        [
+          0.75,
+          34.0,
+          -18.619
+        ],
+        [
+          0.8,
+          34.0,
+          -24.095
+        ],
+        [
+          0.85,
+          34.0,
+          -29.571
+        ],
+        [
+          0.9,
+          34.0,
+          -35.048
+        ],
+        [
+          0.95,
+          34.0,
+          -40.524
+        ],
+        [
+          1.0,
+          34.0,
+          -46.0
+        ]
+      ],
+      "service_final_pin_mm": 34.0
+    }
+  }
+}

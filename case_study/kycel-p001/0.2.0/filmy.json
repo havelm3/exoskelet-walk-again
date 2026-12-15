@@ -1,0 +1,72 @@
+[
+  {
+    "obj": "Kyčel P | vnitřní film zadní kapsy A",
+    "prenos_odchylka_min_mm": -3.175017519279178e-05,
+    "prenos_odchylka_max_mm": 9.526127101510721e-05,
+    "srovnane_body": 18,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel P | vnitřní film zadní kapsy B",
+    "prenos_odchylka_min_mm": -7.40921869694032e-05,
+    "prenos_odchylka_max_mm": 4.3383856549425925e-05,
+    "srovnane_body": 18,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel P | film zadní kapsy A",
+    "prenos_odchylka_min_mm": -9.715064050996686e-05,
+    "prenos_odchylka_max_mm": 3.171580596404142e-05,
+    "srovnane_body": 22,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel P | film zadní kapsy B",
+    "prenos_odchylka_min_mm": -4.6101011105147385e-05,
+    "prenos_odchylka_max_mm": 5.740167550846045e-05,
+    "srovnane_body": 22,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel P | lepené sedlo překryvu",
+    "prenos_odchylka_min_mm": 1.52587890625e-05,
+    "prenos_odchylka_max_mm": 1.52587890625e-05,
+    "srovnane_body": 320,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel L | vnitřní film zadní kapsy A",
+    "prenos_odchylka_min_mm": -3.202446792428008e-05,
+    "prenos_odchylka_max_mm": 9.437074294826498e-05,
+    "srovnane_body": 18,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel L | vnitřní film zadní kapsy B",
+    "prenos_odchylka_min_mm": -8.023094876168369e-05,
+    "prenos_odchylka_max_mm": 4.029437239814655e-05,
+    "srovnane_body": 18,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel L | film zadní kapsy A",
+    "prenos_odchylka_min_mm": -6.321901017762928e-05,
+    "prenos_odchylka_max_mm": 3.052498147346668e-05,
+    "srovnane_body": 22,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel L | film zadní kapsy B",
+    "prenos_odchylka_min_mm": -4.1761854212388475e-05,
+    "prenos_odchylka_max_mm": 7.930615042212636e-05,
+    "srovnane_body": 22,
+    "zmena_tvaru": false
+  },
+  {
+    "obj": "Kyčel L | lepené sedlo překryvu",
+    "prenos_odchylka_min_mm": 1.52587890625e-05,
+    "prenos_odchylka_max_mm": 1.52587890625e-05,
+    "srovnane_body": 320,
+    "zmena_tvaru": false
+  }
+]

@@ -1,6 +1,6 @@
 # ART041 · Vnitřní film zadní kapsy
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Vnitřní lepicí plochy u konců A/B, přibližně 51 mm² každá. Volnou radiální plochu přizpůsobuje model čelisti.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Vnitřní lepicí plochy u konců A/B, přibližně 51 mm² každá. Volnou radiální plochu přizpůsobuje model čelisti.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

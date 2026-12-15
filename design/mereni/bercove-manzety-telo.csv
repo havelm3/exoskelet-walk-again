@@ -1,0 +1,134 @@
+﻿scénář;stanice;vrstva;nejmenší vzorek mm;vrcholy pod povrchem;vrcholy celkem;křížení
+původní stoj;podkolenní;textil;-12.336;549;776;1
+původní stoj;podkolenní;hladká;-4.073;182;729;1
+původní stoj;podkolenní;nosná;3.591;0;1551;0
+původní stoj;podkolenní;výstelka;-17.481;294;294;0
+původní stoj;lýtková;textil;-14.468;699;776;1
+původní stoj;lýtková;hladká;-7.789;401;729;1
+původní stoj;lýtková;nosná;-0.182;24;1558;1
+oba obvody +20;podkolenní;výstelka s měkkým lemem;-0.362;1446;7602;1
+oba obvody +20;podkolenní;textilní nosný pás;3.623;0;4026;0
+oba obvody +20;podkolenní;hladká přítlačná destička;3.726;0;948;0
+oba obvody +20;podkolenní;vnější destička s nosným přípojem;5.261;0;2463;0
+oba obvody +20;lýtková;výstelka s měkkým lemem;-0.366;1651;7602;1
+oba obvody +20;lýtková;textilní nosný pás;1.662;0;4026;0
+oba obvody +20;lýtková;hladká přítlačná destička;3.781;0;947;0
+oba obvody +20;lýtková;vnější destička s nosným přípojem;3.259;0;2454;0
+oba obvody +20, tenčí výstelka;podkolenní;výstelka s měkkým lemem;0.638;0;7602;0
+oba obvody +20, tenčí výstelka;lýtková;výstelka s měkkým lemem;0.368;0;7602;0
+bérec +10;podkolenní;výstelka s měkkým lemem;-0.357;86;7602;1
+bérec +10;podkolenní;textilní nosný pás;3.543;0;4026;0
+bérec +10;podkolenní;hladká přítlačná destička;3.757;0;948;0
+bérec +10;podkolenní;vnější destička s nosným přípojem;6.048;0;2463;0
+bérec +10;lýtková;výstelka s měkkým lemem;3.433;0;7602;0
+bérec +10;lýtková;textilní nosný pás;5.419;0;4026;0
+bérec +10;lýtková;hladká přítlačná destička;7.56;0;947;0
+bérec +10;lýtková;vnější destička s nosným přípojem;7.074;0;2454;0
+pohyb 55°/64°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 55°/64°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 55°/64°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 55°/64°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 55°/64°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 55°/64°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 55°/64°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 55°/64°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 55°/64°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 55°/64°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 55°/64°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 55°/64°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 47.75°/56°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 47.75°/56°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 47.75°/56°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 47.75°/56°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 47.75°/56°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 47.75°/56°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 47.75°/56°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 47.75°/56°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 47.75°/56°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 47.75°/56°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 47.75°/56°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 47.75°/56°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 40.5°/48°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 40.5°/48°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 40.5°/48°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 40.5°/48°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 40.5°/48°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 40.5°/48°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 40.5°/48°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 40.5°/48°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 40.5°/48°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 40.5°/48°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 40.5°/48°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 40.5°/48°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 33.25°/40°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 33.25°/40°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 33.25°/40°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 33.25°/40°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 33.25°/40°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 33.25°/40°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 33.25°/40°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 33.25°/40°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 33.25°/40°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 33.25°/40°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 33.25°/40°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 33.25°/40°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 26°/32°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 26°/32°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 26°/32°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 26°/32°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 26°/32°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 26°/32°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 26°/32°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 26°/32°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 26°/32°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 26°/32°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 26°/32°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 26°/32°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 19.5°/24°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 19.5°/24°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 19.5°/24°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 19.5°/24°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 19.5°/24°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 19.5°/24°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 19.5°/24°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 19.5°/24°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 19.5°/24°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 19.5°/24°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 19.5°/24°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 19.5°/24°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 13°/16°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 13°/16°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 13°/16°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 13°/16°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 13°/16°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 13°/16°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 13°/16°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 13°/16°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 13°/16°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 13°/16°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 13°/16°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 13°/16°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 6.5°/8°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 6.5°/8°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 6.5°/8°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 6.5°/8°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 6.5°/8°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 6.5°/8°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 6.5°/8°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 6.5°/8°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 6.5°/8°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 6.5°/8°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 6.5°/8°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 6.5°/8°;lýtková;přípojné M4;10.114;0;408;0
+pohyb 0°/0°;podkolenní;výstelka s měkkým lemem;2.797;0;7602;0
+pohyb 0°/0°;podkolenní;textilní nosný pás;6.788;0;4026;0
+pohyb 0°/0°;podkolenní;hladká přítlačná destička;6.87;0;948;0
+pohyb 0°/0°;podkolenní;vnější destička s nosným přípojem;8.391;0;2463;0
+pohyb 0°/0°;podkolenní;čelist s jazýčkem;23.127;0;579;0
+pohyb 0°/0°;podkolenní;přípojné M4;24.679;0;408;0
+pohyb 0°/0°;lýtková;výstelka s měkkým lemem;2.8;0;7602;0
+pohyb 0°/0°;lýtková;textilní nosný pás;4.8;0;4026;0
+pohyb 0°/0°;lýtková;hladká přítlačná destička;6.879;0;947;0
+pohyb 0°/0°;lýtková;vnější destička s nosným přípojem;6.395;0;2454;0
+pohyb 0°/0°;lýtková;čelist s jazýčkem;8.99;0;449;0
+pohyb 0°/0°;lýtková;přípojné M4;10.114;0;408;0

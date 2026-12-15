@@ -1,6 +1,6 @@
 # Zkouška · ART010 · Matice aretace lišty M5 · společná pro obě nohy
 
-Plán pro vzorek 0.1.0; zkouška ani výpočet únosnosti zatím neproběhly. Zdroj konfigurace je [zdrojová studie 0.8.0](../../cast_study/patni-misky-eu47/0.8.0/README.md). Osoba P001 má 116 kg; skutečná síla v daném spoji závisí na fázi kroku, dynamice a rozložení sil mezi chodidlo a skelet.
+Plán pro vzorek 0.1.0; zkouška ani výpočet únosnosti zatím neproběhly. Zdroj konfigurace je [zdrojová studie 0.8.0](../../case_study/patni-misky-eu47/0.8.0/README.md). Osoba P001 má 116 kg; skutečná síla v daném spoji závisí na fázi kroku, dynamice a rozložení sil mezi chodidlo a skelet.
 
 1. Na stolici bez člověka změřit počáteční rozměry, vůli, skutečné usazení a stav povrchů. Zaznamenat materiál, povrch a případné předpětí.
 2. Zkontrolovat záběr M5, schopnost opětovné montáže a odolnost proti povolení při cyklech.

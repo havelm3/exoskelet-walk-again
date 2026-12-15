@@ -1,6 +1,6 @@
 # ART018 · Textilní pás bércové manžety
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Materiál obepíná nohu. Volný konec přechází do oboustranného kontaktního textilu a překrývá protikonec 36,5–36,7. Mezi deskami drží sevření a kolík Ø3 v otvoru Ø3,5. Dvě další díry Ø4,5 patří výstelce.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Materiál obepíná nohu. Volný konec přechází do oboustranného kontaktního textilu a překrývá protikonec 36,5–36,7. Mezi deskami drží sevření a kolík Ø3 v otvoru Ø3,5. Dvě další díry Ø4,5 patří výstelce.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

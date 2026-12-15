@@ -1,0 +1,742 @@
+{
+ "ART016 X+ | šroub dělené objímky +1": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   7.075
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.875,
+  "zasunuti_mm": 5.425,
+  "material_v_ose": [],
+  "material_na_stene": [
+   7.875,
+   17.475
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART016 X+ | šroub dělené objímky -1": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   7.075
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.875,
+  "zasunuti_mm": 5.425,
+  "material_v_ose": [],
+  "material_na_stene": [
+   7.875,
+   17.475
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART016 X+ | šroub dělené objímky +1.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   6.709
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.566,
+  "zasunuti_mm": 5.734,
+  "material_v_ose": [
+   19.408,
+   28.143
+  ],
+  "material_na_stene": [
+   7.566,
+   17.17,
+   21.197,
+   30.882
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.299
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 6.108
+ },
+ "ART016 X+ | šroub dělené objímky -1.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   6.709
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.566,
+  "zasunuti_mm": 5.734,
+  "material_v_ose": [],
+  "material_na_stene": [
+   7.566,
+   17.166
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.299
+  ]
+ },
+ "ART017 X+ | přípoj M4 +8": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   5.04
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.816,
+  "zasunuti_mm": 7.184,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.816,
+   13.814
+  ],
+  "jadro_prumer_mm": [
+   3.284,
+   3.296
+  ]
+ },
+ "ART017 X+ | přípoj M4 -8": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   4.631
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.806,
+  "zasunuti_mm": 7.194,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.806,
+   13.806
+  ],
+  "jadro_prumer_mm": [
+   3.284,
+   3.296
+  ]
+ },
+ "ART017 X+ | přípoj M4 +8.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   5.976
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.988,
+  "zasunuti_mm": 7.012,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.988,
+   13.988
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART017 X+ | přípoj M4 -8.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   5.976
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.988,
+  "zasunuti_mm": 7.012,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.988,
+   13.988
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART022 X+ | šroub M2 -39 -15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.899
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.801
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X+ | šroub M2 -39 15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.91
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.814
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X+ | šroub M2 -56 -15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.931
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.829
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X+ | šroub M2 -56 15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.902
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.812
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X+ | šroub M2 -39 -15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.916
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.813
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X+ | šroub M2 -39 15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.906
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.806
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X+ | šroub M2 -56 -15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.92
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.823
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X+ | šroub M2 -56 15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.909
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.816
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART030 X+ | zapuštěná hlava": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.11
+  ],
+  "delka_pod_hlavou_mm": 3.2,
+  "vstup_do_jadra_mm": 1.1,
+  "zasunuti_mm": 2.1,
+  "material_v_ose": [
+   4.0,
+   4.25
+  ],
+  "material_na_stene": [
+   1.1,
+   4.25
+  ],
+  "jadro_prumer_mm": [
+   2.096,
+   2.096
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 0.8
+ },
+ "ART030 X+ | zapuštěná hlava.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.11
+  ],
+  "delka_pod_hlavou_mm": 3.2,
+  "vstup_do_jadra_mm": 1.1,
+  "zasunuti_mm": 2.1,
+  "material_v_ose": [
+   4.0,
+   4.25
+  ],
+  "material_na_stene": [
+   1.1,
+   4.25
+  ],
+  "jadro_prumer_mm": [
+   2.096,
+   2.096
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 0.8
+ },
+ "ART016 X− | šroub dělené objímky +1": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   7.075
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.875,
+  "zasunuti_mm": 5.425,
+  "material_v_ose": [],
+  "material_na_stene": [
+   7.875,
+   17.475
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART016 X− | šroub dělené objímky -1": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   7.075
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.875,
+  "zasunuti_mm": 5.425,
+  "material_v_ose": [],
+  "material_na_stene": [
+   7.875,
+   17.475
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART016 X− | šroub dělené objímky +1.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   7.032
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.774,
+  "zasunuti_mm": 5.526,
+  "material_v_ose": [
+   19.422,
+   27.982
+  ],
+  "material_na_stene": [
+   7.774,
+   17.38,
+   17.62,
+   25.438
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.299
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 6.122
+ },
+ "ART016 X− | šroub dělené objímky -1.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   7.032
+  ],
+  "delka_pod_hlavou_mm": 13.3,
+  "vstup_do_jadra_mm": 7.774,
+  "zasunuti_mm": 5.526,
+  "material_v_ose": [],
+  "material_na_stene": [
+   7.774,
+   17.374
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.299
+  ]
+ },
+ "ART017 X− | přípoj M4 +8": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   5.976
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.988,
+  "zasunuti_mm": 7.012,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.988,
+   13.988
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART017 X− | přípoj M4 -8": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   5.976
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.988,
+  "zasunuti_mm": 7.012,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.988,
+   13.988
+  ],
+  "jadro_prumer_mm": [
+   3.296,
+   3.298
+  ]
+ },
+ "ART017 X− | přípoj M4 +8.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   5.976
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.988,
+  "zasunuti_mm": 7.012,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.988,
+   13.988
+  ],
+  "jadro_prumer_mm": [
+   3.284,
+   3.296
+  ]
+ },
+ "ART017 X− | přípoj M4 -8.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   5.976
+  ],
+  "delka_pod_hlavou_mm": 13.0,
+  "vstup_do_jadra_mm": 5.988,
+  "zasunuti_mm": 7.012,
+  "material_v_ose": [],
+  "material_na_stene": [
+   5.988,
+   13.988
+  ],
+  "jadro_prumer_mm": [
+   3.284,
+   3.296
+  ]
+ },
+ "ART022 X− | šroub M2 -39 -15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.904
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.801
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X− | šroub M2 -39 15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.897
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.8
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X− | šroub M2 -56 -15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.88
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.8
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X− | šroub M2 -56 15.3": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.918
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.821
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X− | šroub M2 -39 -15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.894
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.8
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X− | šroub M2 -39 15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.9
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.801
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X− | šroub M2 -56 -15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.888
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.804
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART022 X− | šroub M2 -56 15.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   -0.0,
+   1.9
+  ],
+  "delka_pod_hlavou_mm": 4.0,
+  "vstup_do_jadra_mm": 2.5,
+  "zasunuti_mm": 1.5,
+  "material_v_ose": [
+   5.21,
+   5.8
+  ],
+  "material_na_stene": [
+   2.5,
+   5.811
+  ],
+  "jadro_prumer_mm": [
+   1.592,
+   1.598
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 1.21
+ },
+ "ART030 X− | zapuštěná hlava": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.11
+  ],
+  "delka_pod_hlavou_mm": 3.2,
+  "vstup_do_jadra_mm": 1.1,
+  "zasunuti_mm": 2.1,
+  "material_v_ose": [
+   4.0,
+   4.25
+  ],
+  "material_na_stene": [
+   1.1,
+   4.25
+  ],
+  "jadro_prumer_mm": [
+   2.096,
+   2.096
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 0.8
+ },
+ "ART030 X− | zapuštěná hlava.001": {
+  "hlava_dosed_dle_paprsku_mm": [
+   0.0,
+   1.11
+  ],
+  "delka_pod_hlavou_mm": 3.2,
+  "vstup_do_jadra_mm": 1.1,
+  "zasunuti_mm": 2.1,
+  "material_v_ose": [
+   4.0,
+   4.25
+  ],
+  "material_na_stene": [
+   1.1,
+   4.25
+  ],
+  "jadro_prumer_mm": [
+   2.096,
+   2.096
+  ],
+  "rezerva_k_prvnimu_materialu_za_spickou_mm": 0.8
+ }
+}

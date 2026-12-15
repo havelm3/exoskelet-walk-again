@@ -1,0 +1,237 @@
+{
+  "protected_source_hashes": {
+    "osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+    "studie-naslapu-eu47.blend": "D1EB0C5D16E3CC749DED2DE91A85110AF1B4ED33A6C1D454AF896AA5915006D8",
+    "studie-naslapu-eu47-bocni.blend": "99545A74556074EA6F439F5BD8FD0FCB8B7D175AF6776128BFF0EB03011CFA57",
+    "studie-patni-misky-eu47.blend": "DC9261B4104B195ECA6BA1A630516E31586D717B140F9D2484B8CFFA1F42612B"
+  },
+  "retained_electrical_signatures": 183,
+  "topology": {
+    "pevná patní miska s boční stojinou": [
+      1,
+      0
+    ],
+    "vyjímatelná měkká stélka": [
+      1,
+      0
+    ],
+    "kotníková vidlice": [
+      1,
+      0
+    ],
+    "límec vnější": [
+      1,
+      0
+    ],
+    "límec vnitřní": [
+      1,
+      0
+    ],
+    "řez podlahou boty": [
+      1,
+      0
+    ],
+    "zápustný šroub M4 přední": [
+      1,
+      0
+    ],
+    "zápustný šroub M4 zadní": [
+      1,
+      0
+    ]
+  },
+  "before": {
+    "mating_contact_area_mm2": 290.273,
+    "section_y_minus32_z_minus4_gap_mm": 1.814,
+    "axial_screw_total_mm": 15.15,
+    "tip_to_bore_bottom_mm": 0.35,
+    "tip_beyond_mating_plane_mm": 5.85,
+    "bore_bottom_to_back_wall_mm": 1.0,
+    "head_above_plate_mm": 3.8,
+    "fork_foremost_y_mm": -46.0
+  },
+  "after": {
+    "mating_contact_area_mm2": 308.316,
+    "section_y_minus32_z_minus4_gap_mm": 0.0,
+    "axial_screw_total_mm": 11.98,
+    "tip_to_bore_bottom_mm": 0.8,
+    "tip_beyond_mating_plane_mm": 6.7,
+    "bore_bottom_to_back_wall_mm": 1.75,
+    "head_above_plate_mm": -0.22,
+    "fork_foremost_y_mm": -37.9
+  },
+  "key_depth_mm": 2.2,
+  "pocket_depth_mm": 2.55,
+  "screw_seat_x_error_mm": {
+    "C47 X+ | zápustný šroub M4 přední": 0.0,
+    "C47 X+ | zápustný šroub M4 zadní": 0.0
+  },
+  "assembly_mm": {
+    "cup_to_outer_collar": 2.664,
+    "cup_to_inner_collar": 2.624,
+    "liner_to_cup": 0.0,
+    "liner_to_outer": 6.855,
+    "liner_to_inner": 3.817,
+    "cup_to_floor": 0.0,
+    "cup_to_fork": 0.0
+  },
+  "outboard_collar_lower_bound_mm": 1.657,
+  "inboard_collar_lower_bound_mm": 1.092,
+  "liner_bedding_mm": {
+    "bottom_vertices": 4935,
+    "max_distance_to_shell": 1.7059845049516298e-05,
+    "min_thickness_z": 2.7999954223632812,
+    "max_thickness_z": 5.493438720703125
+  },
+  "service_samples": [
+    [
+      0,
+      {
+        "soft_rigid": 0.0,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 0.07,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.125,
+      {
+        "soft_rigid": 0.0,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 4.809,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.25,
+      {
+        "soft_rigid": 0.0,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 16.303,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.35,
+      {
+        "soft_rigid": 3.076,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 16.303,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.55,
+      {
+        "soft_rigid": 7.776,
+        "soft_outer": 23.02,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 16.303,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.72,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 16.303,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.735,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 0.199,
+        "bolt_rigid": 17.16,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.75,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 0.199,
+        "bolt_rigid": 18.017,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.759,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 0.201,
+        "bolt_rigid": 18.531,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.77,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 0.687,
+        "bolt_rigid": 19.159,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.79,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 1.811,
+        "bolt_rigid": 20.302,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.81,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 2.95,
+        "bolt_rigid": 21.445,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      0.85,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 5.229,
+        "bolt_rigid": 23.729,
+        "rigid_outer": 2.664
+      }
+    ],
+    [
+      1.0,
+      {
+        "soft_rigid": 27.983,
+        "soft_outer": 48.789,
+        "rigid_fork": 13.8,
+        "bolt_rigid": 32.688,
+        "rigid_outer": 2.664
+      }
+    ]
+  ],
+  "bilateral_max_transform_error": 8.940696716308594e-08,
+  "continuous_shank_clearance_lower_bound_mm": {
+    "C47 X+ | pevná patní miska s boční stojinou": 0.731,
+    "C47 X+ | vyjímatelná měkká stélka": 17.648,
+    "C47 X+ | zápustný šroub M4 přední": 9.705,
+    "C47 X+ | zápustný šroub M4 zadní": 1.469,
+    "C47 X+ | kotníková vidlice": 0.5
+  },
+  "observation": "Trojúhelníkové AABB, intervalové krytí −10 až +10°, pět poloh a ověřené zrcadlení. Vidlice a čep tvoří zamýšlený rotační spoj."
+}

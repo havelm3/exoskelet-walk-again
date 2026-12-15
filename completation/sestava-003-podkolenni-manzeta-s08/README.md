@@ -2,7 +2,7 @@
 
 [Strojově čitelný kusovník](0.1.0/composer.json)
 
-[Montážní Blender 0.1.0](0.1.0/sestava.blend) · [Rozpad](0.1.0/rozpad.png) · [Matice upevnění](../../cast_study/holen-p001/0.5.0/matice.md) · [Rozdělení a ověření](../../cast_study/holen-p001/0.5.0/README.md).
+[Montážní Blender 0.1.0](0.1.0/sestava.blend) · [Rozpad](0.1.0/rozpad.png) · [Matice upevnění](../../case_study/holen-p001/0.5.0/matice.md) · [Rozdělení a ověření](../../case_study/holen-p001/0.5.0/README.md).
 
 **28 fyzických kusů pro obě nohy, 14 na každé straně.** Pravá X+ a levá X− jsou samostatné kolekce. Vybraný ovladač má vlastnosti `Rozpad` (0–1) a `Koleno °` (0–90). Výchozí poloha obou je nula.
 
@@ -34,4 +34,4 @@ Dva M4 ART016 svírají čelisti. Dva M4 ART017 spojují připojovací ucho ART0
 
 Dílčí součet známých kusových hmotností z původního katalogu je **188,1 g**. Počet kusů s dosud neznámou hmotností je **4**. Převzaté ceny a podmínky dodavatele jsou datované 11. 12. 2026. Úplná cena zakázkových dílů čeká na poptávku.
 
-Osm kusů kandidáta ART022 pro dvojici manžet odpovídá 2,82 Kč včetně DPH při rozpočítání balení 500 ks za 176 Kč. Cena kompletních manžet zůstává otevřená. [Výchozí soupis a nabídka M2](../../cast_study/holen-p001/0.4.0/kusovnik.md).
+Osm kusů kandidáta ART022 pro dvojici manžet odpovídá 2,82 Kč včetně DPH při rozpočítání balení 500 ks za 176 Kč. Cena kompletních manžet zůstává otevřená. [Výchozí soupis a nabídka M2](../../case_study/holen-p001/0.4.0/kusovnik.md).

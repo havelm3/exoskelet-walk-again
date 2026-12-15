@@ -1,0 +1,224 @@
+{
+  "physical_total": 104,
+  "meshes": 174,
+  "nove_varianty": 7,
+  "polohy": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "porovnane_dvojice": 13390,
+  "blizke_dvojice": 1604,
+  "kontakty": [
+    [
+      "X+",
+      0,
+      "A | napojení na tuhou pánevní výztuhu",
+      "A | stehenní nosník mezi oběma klouby"
+    ],
+    [
+      "X−",
+      0,
+      "FIT X− | A | napojení na tuhou pánevní výztuhu",
+      "FIT X− | A | stehenní nosník mezi oběma klouby"
+    ],
+    [
+      "X+",
+      60,
+      "A | napojení na tuhou pánevní výztuhu",
+      "A | stehenní nosník mezi oběma klouby"
+    ],
+    [
+      "X−",
+      60,
+      "FIT X− | A | napojení na tuhou pánevní výztuhu",
+      "FIT X− | A | stehenní nosník mezi oběma klouby"
+    ]
+  ],
+  "mezera_stran_x_min_mm": 452.0,
+  "rezy_lemem": [
+    [
+      "X+",
+      30,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X+",
+      39,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X+",
+      50,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X+",
+      62,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X+",
+      73,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X+",
+      86,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X−",
+      30,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X−",
+      39,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X−",
+      50,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X−",
+      62,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X−",
+      73,
+      [
+        15.1,
+        21.5
+      ]
+    ],
+    [
+      "X−",
+      86,
+      [
+        15.1,
+        21.5
+      ]
+    ]
+  ],
+  "pomocne_spoje": [
+    {
+      "sroub": "FIT X+ | M4 dřík 25-923",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "FIT X+ | M4 dřík 25-933",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "FIT X+ | M4 dřík 39-923",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "FIT X+ | M4 dřík 39-933",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "Kyčel P | zapuštěná hlava",
+      "protikus": "patka 028",
+      "zasunuti_mm": 2.1,
+      "rezerva_do_dna_nebo_vystupu_mm": 0.8
+    },
+    {
+      "sroub": "Kyčel P | zapuštěná hlava.001",
+      "protikus": "patka 028",
+      "zasunuti_mm": 2.1,
+      "rezerva_do_dna_nebo_vystupu_mm": 0.8
+    },
+    {
+      "sroub": "FIT X− | M4 dřík 25-923",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "FIT X− | M4 dřík 25-933",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "FIT X− | M4 dřík 39-923",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "FIT X− | M4 dřík 39-933",
+      "protikus": "příložka 046",
+      "zasunuti_mm": 3.5,
+      "rezerva_do_dna_nebo_vystupu_mm": -0.0
+    },
+    {
+      "sroub": "Kyčel L | zapuštěná hlava",
+      "protikus": "patka 028",
+      "zasunuti_mm": 2.1,
+      "rezerva_do_dna_nebo_vystupu_mm": 0.8
+    },
+    {
+      "sroub": "Kyčel L | zapuštěná hlava.001",
+      "protikus": "patka 028",
+      "zasunuti_mm": 2.1,
+      "rezerva_do_dna_nebo_vystupu_mm": 0.8
+    }
+  ],
+  "p001_sha256": "707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE",
+  "hlavni_sha256": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+  "sestava_sha256": "666D4C44EC36D8D3CD0250A4BD8E9E19B06147A79CE9973DEE1366D1857875EB"
+}

@@ -1,0 +1,754 @@
+{
+  "cases": [
+    {
+      "side": "X+",
+      "bolt": "ART030 X+ | zapuštěná hlava",
+      "standoff": "ART028 X+ | patka závitové vložky",
+      "head_seat_mm": 0.0,
+      "face_seat_mm": -0.0,
+      "shoulder_seat_mm": -0.0,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 5.0,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2375,
+      "threads": [
+        {
+          "male": "ART030 X+ | zapuštěná hlava",
+          "female": "ART028 X+ | patka závitové vložky",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0335,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03778
+            ],
+            [
+              0.1125,
+              0.03683
+            ],
+            [
+              0.225,
+              0.03466
+            ],
+            [
+              0.45,
+              0.03922
+            ],
+            [
+              0.58,
+              0.03503
+            ],
+            [
+              0.70818,
+              0.03627
+            ],
+            [
+              0.83636,
+              0.03828
+            ],
+            [
+              0.96455,
+              0.0366
+            ],
+            [
+              1.09273,
+              0.03995
+            ],
+            [
+              1.22091,
+              0.04086
+            ],
+            [
+              1.34909,
+              0.03518
+            ],
+            [
+              1.47727,
+              0.03899
+            ],
+            [
+              1.60545,
+              0.03803
+            ],
+            [
+              1.73364,
+              0.04224
+            ],
+            [
+              1.86182,
+              0.13796
+            ],
+            [
+              1.99,
+              0.26607
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "ART028 X+ | patka závitové vložky",
+          "female": "X+ | referenční řez nosičem pevných dorazů",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.3639,
+          "unscrew": [
+            [
+              0.0875,
+              0.06148
+            ],
+            [
+              0.175,
+              0.06399
+            ],
+            [
+              0.35,
+              0.05891
+            ],
+            [
+              0.7,
+              0.06482
+            ],
+            [
+              0.83,
+              0.06366
+            ],
+            [
+              1.2,
+              0.06222
+            ],
+            [
+              1.57,
+              0.05879
+            ],
+            [
+              1.94,
+              0.06016
+            ],
+            [
+              2.31,
+              0.0616
+            ],
+            [
+              2.68,
+              0.05749
+            ],
+            [
+              3.05,
+              0.05645
+            ],
+            [
+              3.42,
+              0.06088
+            ],
+            [
+              3.79,
+              0.06317
+            ],
+            [
+              4.16,
+              0.06202
+            ],
+            [
+              4.53,
+              0.12062
+            ],
+            [
+              4.9,
+              0.48954
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    },
+    {
+      "side": "X+",
+      "bolt": "ART030 X+ | zapuštěná hlava.001",
+      "standoff": "ART028 X+ | patka závitové vložky.001",
+      "head_seat_mm": 0.0,
+      "face_seat_mm": -0.0,
+      "shoulder_seat_mm": -0.0,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 5.0,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2371,
+      "threads": [
+        {
+          "male": "ART030 X+ | zapuštěná hlava.001",
+          "female": "ART028 X+ | patka závitové vložky.001",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0335,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03784
+            ],
+            [
+              0.1125,
+              0.03692
+            ],
+            [
+              0.225,
+              0.03463
+            ],
+            [
+              0.45,
+              0.03926
+            ],
+            [
+              0.58,
+              0.03506
+            ],
+            [
+              0.70818,
+              0.03623
+            ],
+            [
+              0.83636,
+              0.03828
+            ],
+            [
+              0.96455,
+              0.0366
+            ],
+            [
+              1.09273,
+              0.03995
+            ],
+            [
+              1.22091,
+              0.04091
+            ],
+            [
+              1.34909,
+              0.03518
+            ],
+            [
+              1.47727,
+              0.03896
+            ],
+            [
+              1.60545,
+              0.03801
+            ],
+            [
+              1.73364,
+              0.04226
+            ],
+            [
+              1.86182,
+              0.138
+            ],
+            [
+              1.99,
+              0.26607
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "ART028 X+ | patka závitové vložky.001",
+          "female": "X+ | referenční řez nosičem pevných dorazů",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.364,
+          "unscrew": [
+            [
+              0.0875,
+              0.06145
+            ],
+            [
+              0.175,
+              0.06402
+            ],
+            [
+              0.35,
+              0.05891
+            ],
+            [
+              0.7,
+              0.06484
+            ],
+            [
+              0.83,
+              0.06368
+            ],
+            [
+              1.2,
+              0.0622
+            ],
+            [
+              1.57,
+              0.05876
+            ],
+            [
+              1.94,
+              0.06026
+            ],
+            [
+              2.31,
+              0.06162
+            ],
+            [
+              2.68,
+              0.05746
+            ],
+            [
+              3.05,
+              0.05642
+            ],
+            [
+              3.42,
+              0.06087
+            ],
+            [
+              3.79,
+              0.06318
+            ],
+            [
+              4.16,
+              0.06207
+            ],
+            [
+              4.53,
+              0.12059
+            ],
+            [
+              4.9,
+              0.48954
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    },
+    {
+      "side": "X−",
+      "bolt": "ART030 X− | zapuštěná hlava",
+      "standoff": "ART028 X− | patka závitové vložky",
+      "head_seat_mm": 0.0,
+      "face_seat_mm": -0.0,
+      "shoulder_seat_mm": -0.0,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 5.0,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2367,
+      "threads": [
+        {
+          "male": "ART030 X− | zapuštěná hlava",
+          "female": "ART028 X− | patka závitové vložky",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0335,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03777
+            ],
+            [
+              0.1125,
+              0.03689
+            ],
+            [
+              0.225,
+              0.03466
+            ],
+            [
+              0.45,
+              0.03921
+            ],
+            [
+              0.58,
+              0.03503
+            ],
+            [
+              0.70818,
+              0.03626
+            ],
+            [
+              0.83636,
+              0.03828
+            ],
+            [
+              0.96455,
+              0.0366
+            ],
+            [
+              1.09273,
+              0.03995
+            ],
+            [
+              1.22091,
+              0.04086
+            ],
+            [
+              1.34909,
+              0.03518
+            ],
+            [
+              1.47727,
+              0.03899
+            ],
+            [
+              1.60545,
+              0.03803
+            ],
+            [
+              1.73364,
+              0.04224
+            ],
+            [
+              1.86182,
+              0.13796
+            ],
+            [
+              1.99,
+              0.26607
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "ART028 X− | patka závitové vložky",
+          "female": "X− | referenční řez nosičem pevných dorazů",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.364,
+          "unscrew": [
+            [
+              0.0875,
+              0.06148
+            ],
+            [
+              0.175,
+              0.06398
+            ],
+            [
+              0.35,
+              0.05889
+            ],
+            [
+              0.7,
+              0.06482
+            ],
+            [
+              0.83,
+              0.06365
+            ],
+            [
+              1.2,
+              0.06222
+            ],
+            [
+              1.57,
+              0.05879
+            ],
+            [
+              1.94,
+              0.06016
+            ],
+            [
+              2.31,
+              0.06166
+            ],
+            [
+              2.68,
+              0.05748
+            ],
+            [
+              3.05,
+              0.05645
+            ],
+            [
+              3.42,
+              0.06088
+            ],
+            [
+              3.79,
+              0.06318
+            ],
+            [
+              4.16,
+              0.06201
+            ],
+            [
+              4.53,
+              0.12065
+            ],
+            [
+              4.9,
+              0.48954
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    },
+    {
+      "side": "X−",
+      "bolt": "ART030 X− | zapuštěná hlava.001",
+      "standoff": "ART028 X− | patka závitové vložky.001",
+      "head_seat_mm": 0.0,
+      "face_seat_mm": -0.0,
+      "shoulder_seat_mm": -0.0,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 5.0,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2675,
+      "threads": [
+        {
+          "male": "ART030 X− | zapuštěná hlava.001",
+          "female": "ART028 X− | patka závitové vložky.001",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0335,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03784
+            ],
+            [
+              0.1125,
+              0.03692
+            ],
+            [
+              0.225,
+              0.03463
+            ],
+            [
+              0.45,
+              0.03926
+            ],
+            [
+              0.58,
+              0.03506
+            ],
+            [
+              0.70818,
+              0.03623
+            ],
+            [
+              0.83636,
+              0.03828
+            ],
+            [
+              0.96455,
+              0.0366
+            ],
+            [
+              1.09273,
+              0.03994
+            ],
+            [
+              1.22091,
+              0.04091
+            ],
+            [
+              1.34909,
+              0.03518
+            ],
+            [
+              1.47727,
+              0.03896
+            ],
+            [
+              1.60545,
+              0.03802
+            ],
+            [
+              1.73364,
+              0.04226
+            ],
+            [
+              1.86182,
+              0.138
+            ],
+            [
+              1.99,
+              0.26607
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "ART028 X− | patka závitové vložky.001",
+          "female": "X− | referenční řez nosičem pevných dorazů",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.3639,
+          "unscrew": [
+            [
+              0.0875,
+              0.06145
+            ],
+            [
+              0.175,
+              0.06401
+            ],
+            [
+              0.35,
+              0.0589
+            ],
+            [
+              0.7,
+              0.06485
+            ],
+            [
+              0.83,
+              0.06366
+            ],
+            [
+              1.2,
+              0.0622
+            ],
+            [
+              1.57,
+              0.05876
+            ],
+            [
+              1.94,
+              0.06026
+            ],
+            [
+              2.31,
+              0.06162
+            ],
+            [
+              2.68,
+              0.05746
+            ],
+            [
+              3.05,
+              0.05642
+            ],
+            [
+              3.42,
+              0.06087
+            ],
+            [
+              3.79,
+              0.06318
+            ],
+            [
+              4.16,
+              0.06206
+            ],
+            [
+              4.53,
+              0.12062
+            ],
+            [
+              4.9,
+              0.48954
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    }
+  ],
+  "wrench": [
+    {
+      "pad": "ART028 X+ | patka závitové vložky",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    },
+    {
+      "pad": "ART028 X+ | patka závitové vložky.001",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    },
+    {
+      "pad": "ART028 X− | patka závitové vložky",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    },
+    {
+      "pad": "ART028 X− | patka závitové vložky.001",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    }
+  ],
+  "angles": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90
+  ],
+  "pairs_tested": 19912,
+  "contacts": [
+    [
+      0,
+      "X+",
+      "ART013 X+ | nosná holenní kost",
+      "X+ | referenční řez nosičem pevných dorazů"
+    ],
+    [
+      0,
+      "X−",
+      "ART013 X− | nosná holenní kost",
+      "X− | referenční řez nosičem pevných dorazů"
+    ],
+    [
+      90,
+      "X+",
+      "ART013 X+ | nosná holenní kost",
+      "X+ | referenční řez nosičem pevných dorazů"
+    ],
+    [
+      90,
+      "X−",
+      "ART013 X− | nosná holenní kost",
+      "X− | referenční řez nosičem pevných dorazů"
+    ]
+  ],
+  "old_sha": "689C76465E03DEE9C64A7BEAB7D42335B55937D93084CB9CD421410D74D2BA6B",
+  "new_sha": "4712E8874487EF471A0ECE806740076B070A2A9C35B2D78ADC7D4791ED0A5333",
+  "main_sha": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+  "personal_sha": "707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE"
+}

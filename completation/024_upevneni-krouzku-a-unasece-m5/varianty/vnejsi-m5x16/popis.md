@@ -2,7 +2,7 @@
 
 Varianta **vnejsi-m5x16**, konstrukce **0.2.0**, 11. 12. 2026. Účel: vnější kroužek IKO → pevný nosič. Osm shodných kusů na koleno, šestnáct této délky na obě nohy.
 
-[Blender – celý šroub](model.blend) · [Kótovaný výkres s řezem uložení](vykres.pdf) · [Umístění](umisteni.png) · [Plán kontroly vzorku](zatezovy-test.md) · [úplnou studii](../../../../cast_study/holen-p001/0.2.0/README.md).
+[Blender – celý šroub](model.blend) · [Kótovaný výkres s řezem uložení](vykres.pdf) · [Umístění](umisteni.png) · [Plán kontroly vzorku](zatezovy-test.md) · [úplnou studii](../../../../case_study/holen-p001/0.2.0/README.md).
 
 Válcová hlava ISO 4762, Ø8,5 × 5 mm, šestihran 4 mm s hloubkou 2,5 mm. Podhlavová délka 16 mm, celková 21 mm. Pravotočivý M5 × 0,8 je zobrazený na jednom souvislém dílu včetně hlavy. Poloměr pod hlavou, přechod a zakončení závitu jsou ilustrativní. Návrhová ocel 12.9; konečný povrch, stav mazání a předpětí se určí s nosičem a vybraným skutečným ložiskem.
 

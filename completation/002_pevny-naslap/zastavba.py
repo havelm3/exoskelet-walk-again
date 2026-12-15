@@ -5,7 +5,7 @@ import bpy
 from mathutils import Vector
 OUT=Path(__file__).resolve().parent
 TMP=Path(os.environ["EXO_002_QA"]);TMP.mkdir(exist_ok=True,parents=True)
-fit=OUT.parents[1]/"cast_study/patni-misky-eu47/0.6.0/pruchod-oznacenou-stenou.blend"
+fit=OUT.parents[1]/"case_study/patni-misky-eu47/0.6.0/pruchod-oznacenou-stenou.blend"
 bpy.ops.wm.open_mainfile(filepath=str(fit));s=bpy.context.scene
 for side,tag,sign in (("X+","47-prava",1),("X−","47-leva",-1)):
     stage=bpy.data.scenes.new("Zástavba "+side);stage.world=bpy.data.worlds.new("Podklad")

@@ -6,4 +6,4 @@ Samostatná deska 3,50 × 28 × 20 mm. Čtyři souosé průchody Ø4,00 na rastr
 
 Rozměry obálky jsou 3,50 × 28,00 × 20,00 mm. Předpokládaný materiál je Ocel, konstrukční předpoklad. Modelový odhad hmotnosti činí 14,01 g při hustotě 7,85 g/cm³. Obrábět příložku po ověření prostoru pro skutečné závity M4.
 
-[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../sestava-005-kycel-s08/0.1.0/README.md) · [Zdrojová studie](../../cast_study/kycel-p001/0.1.0/README.md).
+[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../sestava-005-kycel-s08/0.1.0/README.md) · [Zdrojová studie](../../case_study/kycel-p001/0.1.0/README.md).

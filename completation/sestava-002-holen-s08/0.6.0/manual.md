@@ -24,4 +24,4 @@ Z tělové strany zavést obě shodné 028 do REF. M4×0,70, hlavice AF6. Rameno
 
 Clonu 027 s lemem 031 přiložit na obě patky, zašroubovat oba původní 030. Pro servis uvolnit 030, stáhnout 027/031 směrem k tělu a až poté vyšroubovat patky. Po sestavení na nezatíženém přípravku ověřit rozsah a světlosti.
 
-[PDF](manual.pdf) · [Matice všech vazeb](../../../cast_study/holen-p001/0.6.0/matice.md).
+[PDF](manual.pdf) · [Matice všech vazeb](../../../case_study/holen-p001/0.6.0/matice.md).

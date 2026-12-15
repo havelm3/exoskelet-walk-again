@@ -98,7 +98,7 @@ for i,item in CAT.items():
     put(folder/'README.md',f"# ART{i} · {item[1]}\n\n{msg}\n\n{txt}\n\n"+link(folder,HERE/'README.md','Montážní přehled a společná ověření'))
 put(HERE/'README.md',f"""# Kotník od nášlapu k holeni · ART003–012
 
-[Otevřít montážní detail obou nohou v Blenderu](sestava-artiklu.blend) · [Nášlap ART002, pravý a levý](../../002_pevny-naslap/README.md) · [Studie celé nohy 0.8.0](../../../cast_study/patni-misky-eu47/0.8.0/README.md)
+[Otevřít montážní detail obou nohou v Blenderu](sestava-artiklu.blend) · [Nášlap ART002, pravý a levý](../../002_pevny-naslap/README.md) · [Studie celé nohy 0.8.0](../../../case_study/patni-misky-eu47/0.8.0/README.md)
 
 Konstrukční revize {REV}, výrobní revize {MREV}, 11. 12. 2026. Od chodidla vede spoj z klíčované stojiny již vydaného ART002 přes dvoulícní vidlici 003, průběžný čep 007 a oko stavitelné lišty 004 k vodicímu pouzdru 005 na holeni. Každý šroub s vlastní imbusovou hlavou je jeden fyzický díl. Matice mají vlastní ID. Pravá noha odpovídá projektové značce X+, levá X−.
 

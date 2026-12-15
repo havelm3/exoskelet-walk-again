@@ -1,0 +1,2690 @@
+{
+ "ART013 X+ | nosná holenní kost": {
+  "sestava": "002",
+  "art": "013",
+  "strana": "X+",
+  "varianta": "prava",
+  "zdroj": "S08 X+ | nosná holenní kost",
+  "stred_mm": [
+   229.2187042236328,
+   -7.809299945831299,
+   372.37298583984375
+  ]
+ },
+ "ART013 X− | nosná holenní kost": {
+  "sestava": "002",
+  "art": "013",
+  "strana": "X−",
+  "varianta": "leva",
+  "zdroj": "S08 X− | nosná holenní kost",
+  "stred_mm": [
+   -221.2187042236328,
+   -7.809299945831299,
+   372.37298583984375
+  ]
+ },
+ "ART014 X+ | nosná čelist vnitřní": {
+  "sestava": "003",
+  "art": "014",
+  "strana": "X+",
+  "varianta": "podkolenni-prava",
+  "zdroj": "Pod kolenem | nosná čelist vnitřní",
+  "stred_mm": [
+   230.2528076171875,
+   4.117800235748291,
+   396.0000915527344
+  ]
+ },
+ "ART014 X+ | nosná čelist s kratším jazýčkem": {
+  "sestava": "004",
+  "art": "014",
+  "strana": "X+",
+  "varianta": "lytkova-prava",
+  "zdroj": "S08 X+ | nosná čelist s kratším jazýčkem",
+  "stred_mm": [
+   204.32949829101562,
+   3.2827000617980957,
+   282.16839599609375
+  ]
+ },
+ "ART015 X+ | nosná čelist vnější": {
+  "sestava": "003",
+  "art": "015",
+  "strana": "X+",
+  "varianta": "podkolenni-prava",
+  "zdroj": "Pod kolenem | nosná čelist vnější",
+  "stred_mm": [
+   254.3007049560547,
+   3.3208000659942627,
+   396.0
+  ]
+ },
+ "ART015 X+ | nosná čelist vnější.001": {
+  "sestava": "004",
+  "art": "015",
+  "strana": "X+",
+  "varianta": "lytkova-prava",
+  "zdroj": "S08 X+ | nosná čelist vnější",
+  "stred_mm": [
+   223.7353057861328,
+   0.30869999527931213,
+   283.08319091796875
+  ]
+ },
+ "ART014 X− | nosná čelist vnitřní": {
+  "sestava": "003",
+  "art": "014",
+  "strana": "X−",
+  "varianta": "podkolenni-leva",
+  "zdroj": "FIT X− | Pod kolenem | nosná čelist vnitřní",
+  "stred_mm": [
+   -222.2528076171875,
+   4.117800235748291,
+   396.0000915527344
+  ]
+ },
+ "ART014 X− | nosná čelist s kratším jazýčkem": {
+  "sestava": "004",
+  "art": "014",
+  "strana": "X−",
+  "varianta": "lytkova-leva",
+  "zdroj": "S08 X− | držák lýtka | nosná čelist s kratším jazýčkem",
+  "stred_mm": [
+   -196.32949829101562,
+   3.282599925994873,
+   282.16839599609375
+  ]
+ },
+ "ART015 X− | nosná čelist vnější": {
+  "sestava": "003",
+  "art": "015",
+  "strana": "X−",
+  "varianta": "podkolenni-leva",
+  "zdroj": "FIT X− | Pod kolenem | nosná čelist vnější",
+  "stred_mm": [
+   -246.3007049560547,
+   3.32069993019104,
+   396.0
+  ]
+ },
+ "ART015 X− | nosná čelist vnější.001": {
+  "sestava": "004",
+  "art": "015",
+  "strana": "X−",
+  "varianta": "lytkova-leva",
+  "zdroj": "S08 X− | Lýtko | nosná čelist vnější",
+  "stred_mm": [
+   -215.7353057861328,
+   0.30869999527931213,
+   283.08319091796875
+  ]
+ },
+ "ART016 X+ | šroub dělené objímky +1": {
+  "sestava": "003",
+  "art": "016",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Pod kolenem | šroub dělené objímky +1",
+  "stred_mm": [
+   252.05560302734375,
+   20.541200637817383,
+   396.0
+  ]
+ },
+ "ART016 X+ | šroub dělené objímky -1": {
+  "sestava": "003",
+  "art": "016",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Pod kolenem | šroub dělené objímky -1",
+  "stred_mm": [
+   252.05560302734375,
+   -13.958800315856934,
+   396.0
+  ]
+ },
+ "ART016 X+ | šroub dělené objímky +1.001": {
+  "sestava": "004",
+  "art": "016",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "S08 X+ | šroub dělené objímky +1",
+  "stred_mm": [
+   221.12359619140625,
+   16.7052001953125,
+   280.1841125488281
+  ]
+ },
+ "ART016 X+ | šroub dělené objímky -1.001": {
+  "sestava": "004",
+  "art": "016",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "S08 X+ | šroub dělené objímky -1",
+  "stred_mm": [
+   221.12359619140625,
+   -17.288799285888672,
+   286.07159423828125
+  ]
+ },
+ "ART017 X+ | přípoj M4 +8": {
+  "sestava": "004",
+  "art": "017",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT držák lýtka | přípoj M4 +8",
+  "stred_mm": [
+   191.57359313964844,
+   18.570100784301758,
+   291.0
+  ]
+ },
+ "ART017 X+ | přípoj M4 -8": {
+  "sestava": "004",
+  "art": "017",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT držák lýtka | přípoj M4 -8",
+  "stred_mm": [
+   191.57359313964844,
+   18.570100784301758,
+   275.0
+  ]
+ },
+ "ART017 X+ | přípoj M4 +8.001": {
+  "sestava": "003",
+  "art": "017",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Podkolenní upínka | přípoj M4 +8",
+  "stred_mm": [
+   216.00559997558594,
+   8.553199768066406,
+   404.0
+  ]
+ },
+ "ART017 X+ | přípoj M4 -8.001": {
+  "sestava": "003",
+  "art": "017",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Podkolenní upínka | přípoj M4 -8",
+  "stred_mm": [
+   216.00559997558594,
+   8.553199768066406,
+   388.0
+  ]
+ },
+ "ART022 X+ | šroub M2 -39 -15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | lýtková | šroub M2 -39 -15.3",
+  "stred_mm": [
+   174.81689453125,
+   -30.783599853515625,
+   265.0024108886719
+  ]
+ },
+ "ART022 X+ | šroub M2 -39 15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | lýtková | šroub M2 -39 15.3",
+  "stred_mm": [
+   179.77789306640625,
+   -34.64070129394531,
+   295.3493957519531
+  ]
+ },
+ "ART022 X+ | šroub M2 -56 -15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | lýtková | šroub M2 -56 -15.3",
+  "stred_mm": [
+   162.6295928955078,
+   -45.01279830932617,
+   264.4823913574219
+  ]
+ },
+ "ART022 X+ | šroub M2 -56 15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | lýtková | šroub M2 -56 15.3",
+  "stred_mm": [
+   166.90469360351562,
+   -50.48680114746094,
+   295.20330810546875
+  ]
+ },
+ "ART022 X+ | šroub M2 -39 -15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | podkolenní | šroub M2 -39 -15.3",
+  "stred_mm": [
+   188.86390686035156,
+   -43.83140182495117,
+   381.9254150390625
+  ]
+ },
+ "ART022 X+ | šroub M2 -39 15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | podkolenní | šroub M2 -39 15.3",
+  "stred_mm": [
+   182.95379638671875,
+   -38.81209945678711,
+   415.973388671875
+  ]
+ },
+ "ART022 X+ | šroub M2 -56 -15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | podkolenní | šroub M2 -56 -15.3",
+  "stred_mm": [
+   176.40130615234375,
+   -59.11050033569336,
+   381.4501953125
+  ]
+ },
+ "ART022 X+ | šroub M2 -56 15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "FIT bérec | podkolenní | šroub M2 -56 15.3",
+  "stred_mm": [
+   172.1136932373047,
+   -52.499900817871094,
+   416.2102966308594
+  ]
+ },
+ "ART030 X+ | zapuštěná hlava": {
+  "sestava": "002",
+  "art": "030",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | zapuštěná hlava",
+  "stred_mm": [
+   222.05999755859375,
+   -47.726600646972656,
+   549.6912841796875
+  ]
+ },
+ "ART030 X+ | zapuštěná hlava.001": {
+  "sestava": "002",
+  "art": "030",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | zapuštěná hlava.001",
+  "stred_mm": [
+   222.05999755859375,
+   -16.68829917907715,
+   448.1693115234375
+  ]
+ },
+ "ART016 X− | šroub dělené objímky +1": {
+  "sestava": "003",
+  "art": "016",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Pod kolenem | šroub dělené objímky +1",
+  "stred_mm": [
+   -244.05560302734375,
+   20.541200637817383,
+   396.0
+  ]
+ },
+ "ART016 X− | šroub dělené objímky -1": {
+  "sestava": "003",
+  "art": "016",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Pod kolenem | šroub dělené objímky -1",
+  "stred_mm": [
+   -244.05560302734375,
+   -13.958800315856934,
+   396.0
+  ]
+ },
+ "ART016 X− | šroub dělené objímky +1.001": {
+  "sestava": "004",
+  "art": "016",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "S08 X− | Lýtko | šroub dělené objímky +1",
+  "stred_mm": [
+   -213.12359619140625,
+   16.70509910583496,
+   280.1841125488281
+  ]
+ },
+ "ART016 X− | šroub dělené objímky -1.001": {
+  "sestava": "004",
+  "art": "016",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "S08 X− | Lýtko | šroub dělené objímky -1",
+  "stred_mm": [
+   -213.12359619140625,
+   -17.288799285888672,
+   286.07159423828125
+  ]
+ },
+ "ART017 X− | přípoj M4 +8": {
+  "sestava": "003",
+  "art": "017",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Podkolenní upínka | přípoj M4 +8",
+  "stred_mm": [
+   -208.00559997558594,
+   8.553199768066406,
+   404.0
+  ]
+ },
+ "ART017 X− | přípoj M4 -8": {
+  "sestava": "003",
+  "art": "017",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Podkolenní upínka | přípoj M4 -8",
+  "stred_mm": [
+   -208.00559997558594,
+   8.553199768066406,
+   388.0
+  ]
+ },
+ "ART017 X− | přípoj M4 +8.001": {
+  "sestava": "004",
+  "art": "017",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | držák lýtka | přípoj M4 +8",
+  "stred_mm": [
+   -183.57359313964844,
+   18.56999969482422,
+   291.0
+  ]
+ },
+ "ART017 X− | přípoj M4 -8.001": {
+  "sestava": "004",
+  "art": "017",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | držák lýtka | přípoj M4 -8",
+  "stred_mm": [
+   -183.57359313964844,
+   18.56999969482422,
+   275.0
+  ]
+ },
+ "ART022 X− | šroub M2 -39 -15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | lýtková | šroub M2 -39 -15.3",
+  "stred_mm": [
+   -166.8166046142578,
+   -30.760499954223633,
+   265.0024108886719
+  ]
+ },
+ "ART022 X− | šroub M2 -39 15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | lýtková | šroub M2 -39 15.3",
+  "stred_mm": [
+   -171.77760314941406,
+   -34.61640167236328,
+   295.3493957519531
+  ]
+ },
+ "ART022 X− | šroub M2 -56 -15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | lýtková | šroub M2 -56 -15.3",
+  "stred_mm": [
+   -154.639404296875,
+   -45.01319885253906,
+   264.4823913574219
+  ]
+ },
+ "ART022 X− | šroub M2 -56 15.3": {
+  "sestava": "004",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | lýtková | šroub M2 -56 15.3",
+  "stred_mm": [
+   -158.91029357910156,
+   -50.48720169067383,
+   295.20330810546875
+  ]
+ },
+ "ART022 X− | šroub M2 -39 -15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | podkolenní | šroub M2 -39 -15.3",
+  "stred_mm": [
+   -180.8636016845703,
+   -43.8140983581543,
+   381.9254150390625
+  ]
+ },
+ "ART022 X− | šroub M2 -39 15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | podkolenní | šroub M2 -39 15.3",
+  "stred_mm": [
+   -174.95339965820312,
+   -38.79059982299805,
+   415.9732971191406
+  ]
+ },
+ "ART022 X− | šroub M2 -56 -15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | podkolenní | šroub M2 -56 -15.3",
+  "stred_mm": [
+   -168.40499877929688,
+   -59.110801696777344,
+   381.4501953125
+  ]
+ },
+ "ART022 X− | šroub M2 -56 15.001": {
+  "sestava": "003",
+  "art": "022",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | bérec | podkolenní | šroub M2 -56 15.3",
+  "stred_mm": [
+   -164.11880493164062,
+   -52.49639892578125,
+   416.2102966308594
+  ]
+ },
+ "ART030 X− | zapuštěná hlava": {
+  "sestava": "002",
+  "art": "030",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | zapuštěná hlava",
+  "stred_mm": [
+   -214.05999755859375,
+   -47.72669982910156,
+   549.6912841796875
+  ]
+ },
+ "ART030 X− | zapuštěná hlava.001": {
+  "sestava": "002",
+  "art": "030",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | zapuštěná hlava.001",
+  "stred_mm": [
+   -214.05999755859375,
+   -16.68829917907715,
+   448.1693115234375
+  ]
+ },
+ "ART018 X+ | textilní nosný pás": {
+  "sestava": "004",
+  "art": "018",
+  "strana": "X+",
+  "varianta": "lytkova-prava",
+  "zdroj": "FIT bérec | lýtková | textilní nosný pás",
+  "stred_mm": [
+   115.53260040283203,
+   8.842399597167969,
+   281.1184997558594
+  ]
+ },
+ "ART018 X+ | textilní nosný pás.001": {
+  "sestava": "003",
+  "art": "018",
+  "strana": "X+",
+  "varianta": "podkolenni-prava",
+  "zdroj": "FIT bérec | podkolenní | textilní nosný pás",
+  "stred_mm": [
+   130.02679443359375,
+   -1.200700044631958,
+   398.2846984863281
+  ]
+ },
+ "ART018 X− | textilní nosný pás": {
+  "sestava": "004",
+  "art": "018",
+  "strana": "X−",
+  "varianta": "lytkova-leva",
+  "zdroj": "FIT X− | bérec | lýtková | textilní nosný pás",
+  "stred_mm": [
+   -107.53260040283203,
+   8.842399597167969,
+   281.0953063964844
+  ]
+ },
+ "ART018 X− | textilní nosný pás.001": {
+  "sestava": "003",
+  "art": "018",
+  "strana": "X−",
+  "varianta": "podkolenni-leva",
+  "zdroj": "FIT X− | bérec | podkolenní | textilní nosný pás",
+  "stred_mm": [
+   -122.02680206298828,
+   -1.200700044631958,
+   398.2846984863281
+  ]
+ },
+ "ART019 X+ | výstelka s měkkým lemem": {
+  "sestava": "004",
+  "art": "019",
+  "strana": "X+",
+  "varianta": "lytkova-prava",
+  "zdroj": "FIT bérec | lýtková | výstelka s měkkým lemem",
+  "stred_mm": [
+   115.68579864501953,
+   8.493200302124023,
+   281.5921936035156
+  ]
+ },
+ "ART019 X+ | výstelka s měkkým lemem.001": {
+  "sestava": "003",
+  "art": "019",
+  "strana": "X+",
+  "varianta": "podkolenni-prava",
+  "zdroj": "FIT bérec | podkolenní | výstelka s měkkým lemem",
+  "stred_mm": [
+   129.9051971435547,
+   -0.49639999866485596,
+   397.466796875
+  ]
+ },
+ "ART019 X− | výstelka s měkkým lemem": {
+  "sestava": "004",
+  "art": "019",
+  "strana": "X−",
+  "varianta": "lytkova-leva",
+  "zdroj": "FIT X− | bérec | lýtková | výstelka s měkkým lemem",
+  "stred_mm": [
+   -107.68579864501953,
+   8.4931001663208,
+   281.5921936035156
+  ]
+ },
+ "ART019 X− | výstelka s měkkým lemem.001": {
+  "sestava": "003",
+  "art": "019",
+  "strana": "X−",
+  "varianta": "podkolenni-leva",
+  "zdroj": "FIT X− | bérec | podkolenní | výstelka s měkkým lemem",
+  "stred_mm": [
+   -121.90519714355469,
+   -0.49639999866485596,
+   397.466796875
+  ]
+ },
+ "ART020 X+ | hladká přítlačná destička": {
+  "sestava": "004",
+  "art": "020",
+  "strana": "X+",
+  "varianta": "lytkova-prava",
+  "zdroj": "FIT bérec | lýtková | hladká přítlačná destička",
+  "stred_mm": [
+   167.2563934326172,
+   -38.346099853515625,
+   281.1712951660156
+  ]
+ },
+ "ART020 X+ | hladká přítlačná destička.001": {
+  "sestava": "003",
+  "art": "020",
+  "strana": "X+",
+  "varianta": "podkolenni-prava",
+  "zdroj": "FIT bérec | podkolenní | hladká přítlačná destička",
+  "stred_mm": [
+   176.48370361328125,
+   -46.470699310302734,
+   398.01971435546875
+  ]
+ },
+ "ART021 X+ | vnější destička s nosným přípojem": {
+  "sestava": "004",
+  "art": "021",
+  "strana": "X+",
+  "varianta": "lytkova-prava",
+  "zdroj": "FIT bérec | lýtková | vnější destička s nosným přípojem",
+  "stred_mm": [
+   175.54840087890625,
+   -17.368799209594727,
+   280.37640380859375
+  ]
+ },
+ "ART021 X+ | vnější destička s nosným přípojem.001": {
+  "sestava": "003",
+  "art": "021",
+  "strana": "X+",
+  "varianta": "podkolenni-prava",
+  "zdroj": "FIT bérec | podkolenní | vnější destička s nosným přípojem",
+  "stred_mm": [
+   192.89100646972656,
+   -26.55699920654297,
+   398.935302734375
+  ]
+ },
+ "ART020 X− | hladká přítlačná destička": {
+  "sestava": "004",
+  "art": "020",
+  "strana": "X−",
+  "varianta": "lytkova-leva",
+  "zdroj": "FIT X− | bérec | lýtková | hladká přítlačná destička",
+  "stred_mm": [
+   -159.2563018798828,
+   -38.346099853515625,
+   281.1712951660156
+  ]
+ },
+ "ART020 X− | hladká přítlačná destička.001": {
+  "sestava": "003",
+  "art": "020",
+  "strana": "X−",
+  "varianta": "podkolenni-leva",
+  "zdroj": "FIT X− | bérec | podkolenní | hladká přítlačná destička",
+  "stred_mm": [
+   -168.48370361328125,
+   -46.47079849243164,
+   398.01971435546875
+  ]
+ },
+ "ART021 X− | vnější destička s nosným přípojem": {
+  "sestava": "004",
+  "art": "021",
+  "strana": "X−",
+  "varianta": "lytkova-leva",
+  "zdroj": "FIT X− | bérec | lýtková | vnější destička s nosným přípojem",
+  "stred_mm": [
+   -167.54840087890625,
+   -17.368799209594727,
+   280.37640380859375
+  ]
+ },
+ "ART021 X− | vnější destička s nosným přípojem.001": {
+  "sestava": "003",
+  "art": "021",
+  "strana": "X−",
+  "varianta": "podkolenni-leva",
+  "zdroj": "FIT X− | bérec | podkolenní | vnější destička s nosným přípojem",
+  "stred_mm": [
+   -184.89100646972656,
+   -26.55699920654297,
+   398.935302734375
+  ]
+ },
+ "ART023 X+ | IKO pevný vnější kroužek": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | IKO pevný vnější kroužek",
+  "stred_mm": [
+   240.5,
+   4.0,
+   510.0000915527344
+  ]
+ },
+ "ART023 X+ | IKO otočný vnitřní kroužek": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | IKO otočný vnitřní kroužek",
+  "stred_mm": [
+   240.5,
+   4.0,
+   510.0
+  ]
+ },
+ "ART023 X+ | váleček schematicky 01": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 01",
+  "stred_mm": [
+   240.5,
+   46.650001525878906,
+   510.0
+  ]
+ },
+ "ART023 X+ | váleček schematicky 02": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 02",
+  "stred_mm": [
+   240.5,
+   45.830501556396484,
+   501.6794128417969
+  ]
+ },
+ "ART023 X+ | váleček schematicky 03": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 03",
+  "stred_mm": [
+   240.5,
+   43.403499603271484,
+   493.6785888671875
+  ]
+ },
+ "ART023 X+ | váleček schematicky 04": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 04",
+  "stred_mm": [
+   240.5,
+   39.46220016479492,
+   486.30499267578125
+  ]
+ },
+ "ART023 X+ | váleček schematicky 05": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 05",
+  "stred_mm": [
+   240.5,
+   34.15810012817383,
+   479.8420104980469
+  ]
+ },
+ "ART023 X+ | váleček schematicky 06": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 06",
+  "stred_mm": [
+   240.5,
+   27.695100784301758,
+   474.5378112792969
+  ]
+ },
+ "ART023 X+ | váleček schematicky 07": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 07",
+  "stred_mm": [
+   240.5,
+   20.321500778198242,
+   470.5965881347656
+  ]
+ },
+ "ART023 X+ | váleček schematicky 08": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 08",
+  "stred_mm": [
+   240.5,
+   12.320599555969238,
+   468.1695861816406
+  ]
+ },
+ "ART023 X+ | váleček schematicky 09": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 09",
+  "stred_mm": [
+   240.5,
+   4.0,
+   467.3500061035156
+  ]
+ },
+ "ART023 X+ | váleček schematicky 10": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 10",
+  "stred_mm": [
+   240.5,
+   -4.3206000328063965,
+   468.1695861816406
+  ]
+ },
+ "ART023 X+ | váleček schematicky 11": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 11",
+  "stred_mm": [
+   240.5,
+   -12.321399688720703,
+   470.5965881347656
+  ]
+ },
+ "ART023 X+ | váleček schematicky 12": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 12",
+  "stred_mm": [
+   240.5,
+   -19.695100784301758,
+   474.5378112792969
+  ]
+ },
+ "ART023 X+ | váleček schematicky 13": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 13",
+  "stred_mm": [
+   240.5,
+   -26.158100128173828,
+   479.8420104980469
+  ]
+ },
+ "ART023 X+ | váleček schematicky 14": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 14",
+  "stred_mm": [
+   240.5,
+   -31.462200164794922,
+   486.30499267578125
+  ]
+ },
+ "ART023 X+ | váleček schematicky 15": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 15",
+  "stred_mm": [
+   240.5,
+   -35.403499603271484,
+   493.6785888671875
+  ]
+ },
+ "ART023 X+ | váleček schematicky 16": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 16",
+  "stred_mm": [
+   240.5,
+   -37.830501556396484,
+   501.6794128417969
+  ]
+ },
+ "ART023 X+ | váleček schematicky 17": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 17",
+  "stred_mm": [
+   240.5,
+   -38.650001525878906,
+   510.0
+  ]
+ },
+ "ART023 X+ | váleček schematicky 18": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 18",
+  "stred_mm": [
+   240.5,
+   -37.830501556396484,
+   518.3206176757812
+  ]
+ },
+ "ART023 X+ | váleček schematicky 19": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 19",
+  "stred_mm": [
+   240.5,
+   -35.403499603271484,
+   526.3214111328125
+  ]
+ },
+ "ART023 X+ | váleček schematicky 20": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 20",
+  "stred_mm": [
+   240.5,
+   -31.462200164794922,
+   533.6950073242188
+  ]
+ },
+ "ART023 X+ | váleček schematicky 21": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 21",
+  "stred_mm": [
+   240.5,
+   -26.158100128173828,
+   540.1580810546875
+  ]
+ },
+ "ART023 X+ | váleček schematicky 22": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 22",
+  "stred_mm": [
+   240.5,
+   -19.695100784301758,
+   545.4622802734375
+  ]
+ },
+ "ART023 X+ | váleček schematicky 23": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 23",
+  "stred_mm": [
+   240.5,
+   -12.321399688720703,
+   549.4036254882812
+  ]
+ },
+ "ART023 X+ | váleček schematicky 24": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 24",
+  "stred_mm": [
+   240.5,
+   -4.3206000328063965,
+   551.8306274414062
+  ]
+ },
+ "ART023 X+ | váleček schematicky 25": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 25",
+  "stred_mm": [
+   240.5,
+   4.0,
+   552.6500244140625
+  ]
+ },
+ "ART023 X+ | váleček schematicky 26": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 26",
+  "stred_mm": [
+   240.5,
+   12.320599555969238,
+   551.8306274414062
+  ]
+ },
+ "ART023 X+ | váleček schematicky 27": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 27",
+  "stred_mm": [
+   240.5,
+   20.321500778198242,
+   549.4036254882812
+  ]
+ },
+ "ART023 X+ | váleček schematicky 28": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 28",
+  "stred_mm": [
+   240.5,
+   27.695100784301758,
+   545.4622802734375
+  ]
+ },
+ "ART023 X+ | váleček schematicky 29": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 29",
+  "stred_mm": [
+   240.5,
+   34.15810012817383,
+   540.1580810546875
+  ]
+ },
+ "ART023 X+ | váleček schematicky 30": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 30",
+  "stred_mm": [
+   240.5,
+   39.46220016479492,
+   533.6950073242188
+  ]
+ },
+ "ART023 X+ | váleček schematicky 31": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 31",
+  "stred_mm": [
+   240.5,
+   43.403499603271484,
+   526.3214111328125
+  ]
+ },
+ "ART023 X+ | váleček schematicky 32": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | váleček schematicky 32",
+  "stred_mm": [
+   240.5,
+   45.830501556396484,
+   518.3206176757812
+  ]
+ },
+ "ART023 X− | IKO pevný vnější kroužek": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | IKO pevný vnější kroužek",
+  "stred_mm": [
+   -232.5,
+   4.0,
+   510.0000915527344
+  ]
+ },
+ "ART023 X− | IKO otočný vnitřní kroužek": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | IKO otočný vnitřní kroužek",
+  "stred_mm": [
+   -232.5,
+   4.0,
+   510.0
+  ]
+ },
+ "ART023 X− | váleček schematicky 01": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 01",
+  "stred_mm": [
+   -232.5,
+   46.650001525878906,
+   510.0
+  ]
+ },
+ "ART023 X− | váleček schematicky 02": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 02",
+  "stred_mm": [
+   -232.5,
+   45.830501556396484,
+   501.6794128417969
+  ]
+ },
+ "ART023 X− | váleček schematicky 03": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 03",
+  "stred_mm": [
+   -232.5,
+   43.40340042114258,
+   493.6785888671875
+  ]
+ },
+ "ART023 X− | váleček schematicky 04": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 04",
+  "stred_mm": [
+   -232.5,
+   39.462100982666016,
+   486.30499267578125
+  ]
+ },
+ "ART023 X− | váleček schematicky 05": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 05",
+  "stred_mm": [
+   -232.5,
+   34.15810012817383,
+   479.8420104980469
+  ]
+ },
+ "ART023 X− | váleček schematicky 06": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 06",
+  "stred_mm": [
+   -232.5,
+   27.69499969482422,
+   474.5378112792969
+  ]
+ },
+ "ART023 X− | váleček schematicky 07": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 07",
+  "stred_mm": [
+   -232.5,
+   20.321399688720703,
+   470.5965881347656
+  ]
+ },
+ "ART023 X− | váleček schematicky 08": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 08",
+  "stred_mm": [
+   -232.5,
+   12.320599555969238,
+   468.1695861816406
+  ]
+ },
+ "ART023 X− | váleček schematicky 09": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 09",
+  "stred_mm": [
+   -232.5,
+   4.0,
+   467.3500061035156
+  ]
+ },
+ "ART023 X− | váleček schematicky 10": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 10",
+  "stred_mm": [
+   -232.5,
+   -4.3206000328063965,
+   468.1695861816406
+  ]
+ },
+ "ART023 X− | váleček schematicky 11": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 11",
+  "stred_mm": [
+   -232.5,
+   -12.321499824523926,
+   470.5965881347656
+  ]
+ },
+ "ART023 X− | váleček schematicky 12": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 12",
+  "stred_mm": [
+   -232.5,
+   -19.695100784301758,
+   474.5378112792969
+  ]
+ },
+ "ART023 X− | váleček schematicky 13": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 13",
+  "stred_mm": [
+   -232.5,
+   -26.158100128173828,
+   479.8420104980469
+  ]
+ },
+ "ART023 X− | váleček schematicky 14": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 14",
+  "stred_mm": [
+   -232.5,
+   -31.462200164794922,
+   486.30499267578125
+  ]
+ },
+ "ART023 X− | váleček schematicky 15": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 15",
+  "stred_mm": [
+   -232.5,
+   -35.403499603271484,
+   493.6785888671875
+  ]
+ },
+ "ART023 X− | váleček schematicky 16": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 16",
+  "stred_mm": [
+   -232.5,
+   -37.830501556396484,
+   501.6794128417969
+  ]
+ },
+ "ART023 X− | váleček schematicky 17": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 17",
+  "stred_mm": [
+   -232.5,
+   -38.65010070800781,
+   510.0
+  ]
+ },
+ "ART023 X− | váleček schematicky 18": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 18",
+  "stred_mm": [
+   -232.5,
+   -37.830501556396484,
+   518.3206176757812
+  ]
+ },
+ "ART023 X− | váleček schematicky 19": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 19",
+  "stred_mm": [
+   -232.5,
+   -35.403499603271484,
+   526.3214111328125
+  ]
+ },
+ "ART023 X− | váleček schematicky 20": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 20",
+  "stred_mm": [
+   -232.5,
+   -31.462200164794922,
+   533.6950073242188
+  ]
+ },
+ "ART023 X− | váleček schematicky 21": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 21",
+  "stred_mm": [
+   -232.5,
+   -26.158100128173828,
+   540.1580810546875
+  ]
+ },
+ "ART023 X− | váleček schematicky 22": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 22",
+  "stred_mm": [
+   -232.5,
+   -19.695100784301758,
+   545.4622802734375
+  ]
+ },
+ "ART023 X− | váleček schematicky 23": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 23",
+  "stred_mm": [
+   -232.5,
+   -12.321499824523926,
+   549.4036254882812
+  ]
+ },
+ "ART023 X− | váleček schematicky 24": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 24",
+  "stred_mm": [
+   -232.5,
+   -4.3206000328063965,
+   551.8306274414062
+  ]
+ },
+ "ART023 X− | váleček schematicky 25": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 25",
+  "stred_mm": [
+   -232.5,
+   4.0,
+   552.6500244140625
+  ]
+ },
+ "ART023 X− | váleček schematicky 26": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 26",
+  "stred_mm": [
+   -232.5,
+   12.320599555969238,
+   551.8306274414062
+  ]
+ },
+ "ART023 X− | váleček schematicky 27": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 27",
+  "stred_mm": [
+   -232.5,
+   20.321399688720703,
+   549.4036254882812
+  ]
+ },
+ "ART023 X− | váleček schematicky 28": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 28",
+  "stred_mm": [
+   -232.5,
+   27.69499969482422,
+   545.4622802734375
+  ]
+ },
+ "ART023 X− | váleček schematicky 29": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 29",
+  "stred_mm": [
+   -232.5,
+   34.15810012817383,
+   540.1580810546875
+  ]
+ },
+ "ART023 X− | váleček schematicky 30": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 30",
+  "stred_mm": [
+   -232.5,
+   39.462100982666016,
+   533.6950073242188
+  ]
+ },
+ "ART023 X− | váleček schematicky 31": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 31",
+  "stred_mm": [
+   -232.5,
+   43.40340042114258,
+   526.3214111328125
+  ]
+ },
+ "ART023 X− | váleček schematicky 32": {
+  "sestava": "002",
+  "art": "023",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | váleček schematicky 32",
+  "stred_mm": [
+   -232.5,
+   45.830501556396484,
+   518.3206176757812
+  ]
+ },
+ "ART024 X+ | unášeč M5 1 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 1",
+  "stred_mm": [
+   233.6999969482422,
+   36.5,
+   510.0
+  ]
+ },
+ "ART024 X+ | unášeč M5 2 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 2",
+  "stred_mm": [
+   233.6999969482422,
+   26.981000900268555,
+   532.9810180664062
+  ]
+ },
+ "ART024 X+ | unášeč M5 3 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 3",
+  "stred_mm": [
+   233.6999969482422,
+   4.0,
+   542.5
+  ]
+ },
+ "ART024 X+ | unášeč M5 4 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 4",
+  "stred_mm": [
+   233.6999969482422,
+   -18.981000900268555,
+   532.9810180664062
+  ]
+ },
+ "ART024 X+ | unášeč M5 5 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 5",
+  "stred_mm": [
+   233.6999969482422,
+   -28.5,
+   510.0
+  ]
+ },
+ "ART024 X+ | unášeč M5 6 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 6",
+  "stred_mm": [
+   233.6999969482422,
+   -18.981000900268555,
+   487.01910400390625
+  ]
+ },
+ "ART024 X+ | unášeč M5 7 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 7",
+  "stred_mm": [
+   233.6999969482422,
+   4.0,
+   477.5
+  ]
+ },
+ "ART024 X+ | unášeč M5 8 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "Koleno IKO | unášeč M5 8",
+  "stred_mm": [
+   233.6999969482422,
+   26.981000900268555,
+   487.01910400390625
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 1 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 1",
+  "stred_mm": [
+   243.89999389648438,
+   56.5,
+   510.0000915527344
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 2 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 2",
+  "stred_mm": [
+   243.89999389648438,
+   41.12310028076172,
+   472.87689208984375
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 3 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 3",
+  "stred_mm": [
+   243.89999389648438,
+   4.0,
+   457.5
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 4 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 4",
+  "stred_mm": [
+   243.89999389648438,
+   -33.12310028076172,
+   472.87689208984375
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 5 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 5",
+  "stred_mm": [
+   243.89999389648438,
+   -48.5,
+   510.0000915527344
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 6 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 6",
+  "stred_mm": [
+   243.89999389648438,
+   -33.12310028076172,
+   547.1232299804688
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 7 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 7",
+  "stred_mm": [
+   243.89999389648438,
+   4.0,
+   562.5
+  ]
+ },
+ "ART024 X+ | vnější kroužek M5 8 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X+",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "Koleno IKO | vnější kroužek M5 8",
+  "stred_mm": [
+   243.89999389648438,
+   41.12310028076172,
+   547.1232299804688
+  ]
+ },
+ "ART026 X+ | M4×8 víka 1": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 1",
+  "stred_mm": [
+   256.5,
+   40.75,
+   510.0
+  ]
+ },
+ "ART026 X+ | M4×8 víka 2": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 2",
+  "stred_mm": [
+   256.5,
+   29.9862003326416,
+   535.9862060546875
+  ]
+ },
+ "ART026 X+ | M4×8 víka 3": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 3",
+  "stred_mm": [
+   256.5,
+   4.0,
+   546.75
+  ]
+ },
+ "ART026 X+ | M4×8 víka 4": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 4",
+  "stred_mm": [
+   256.5,
+   -21.9862003326416,
+   535.9862060546875
+  ]
+ },
+ "ART026 X+ | M4×8 víka 5": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 5",
+  "stred_mm": [
+   256.5,
+   -32.75,
+   510.0
+  ]
+ },
+ "ART026 X+ | M4×8 víka 6": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 6",
+  "stred_mm": [
+   256.5,
+   -21.9862003326416,
+   484.0138854980469
+  ]
+ },
+ "ART026 X+ | M4×8 víka 7": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 7",
+  "stred_mm": [
+   256.5,
+   4.0,
+   473.25
+  ]
+ },
+ "ART026 X+ | M4×8 víka 8": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno IKO | hlava M4 pro pasivní víko 8",
+  "stred_mm": [
+   256.5,
+   29.9862003326416,
+   484.0138854980469
+  ]
+ },
+ "ART024 X− | unášeč M5 1 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 1",
+  "stred_mm": [
+   -225.6999969482422,
+   36.5,
+   510.0
+  ]
+ },
+ "ART024 X− | unášeč M5 2 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 2",
+  "stred_mm": [
+   -225.6999969482422,
+   26.980899810791016,
+   532.9810180664062
+  ]
+ },
+ "ART024 X− | unášeč M5 3 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 3",
+  "stred_mm": [
+   -225.6999969482422,
+   4.0,
+   542.5
+  ]
+ },
+ "ART024 X− | unášeč M5 4 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 4",
+  "stred_mm": [
+   -225.6999969482422,
+   -18.981000900268555,
+   532.9810180664062
+  ]
+ },
+ "ART024 X− | unášeč M5 5 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 5",
+  "stred_mm": [
+   -225.6999969482422,
+   -28.5,
+   510.0
+  ]
+ },
+ "ART024 X− | unášeč M5 6 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 6",
+  "stred_mm": [
+   -225.6999969482422,
+   -18.981000900268555,
+   487.01910400390625
+  ]
+ },
+ "ART024 X− | unášeč M5 7 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 7",
+  "stred_mm": [
+   -225.6999969482422,
+   4.0,
+   477.5
+  ]
+ },
+ "ART024 X− | unášeč M5 8 | M5×12": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnitrni-m5x12",
+  "zdroj": "FIT X− | Koleno IKO | unášeč M5 8",
+  "stred_mm": [
+   -225.6999969482422,
+   26.980899810791016,
+   487.01910400390625
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 1 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 1",
+  "stred_mm": [
+   -235.89999389648438,
+   56.5,
+   510.0000915527344
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 2 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 2",
+  "stred_mm": [
+   -235.89999389648438,
+   41.12310028076172,
+   472.87701416015625
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 3 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 3",
+  "stred_mm": [
+   -235.89999389648438,
+   4.0,
+   457.5
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 4 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 4",
+  "stred_mm": [
+   -235.89999389648438,
+   -33.12310028076172,
+   472.87689208984375
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 5 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 5",
+  "stred_mm": [
+   -235.89999389648438,
+   -48.5,
+   510.0
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 6 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 6",
+  "stred_mm": [
+   -235.89999389648438,
+   -33.123199462890625,
+   547.1232299804688
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 7 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 7",
+  "stred_mm": [
+   -235.89999389648438,
+   4.0,
+   562.5
+  ]
+ },
+ "ART024 X− | vnější kroužek M5 8 | M5×16": {
+  "sestava": "002",
+  "art": "024",
+  "strana": "X−",
+  "varianta": "vnejsi-m5x16",
+  "zdroj": "FIT X− | Koleno IKO | vnější kroužek M5 8",
+  "stred_mm": [
+   -235.89999389648438,
+   41.12310028076172,
+   547.1232299804688
+  ]
+ },
+ "ART026 X− | M4×8 víka 1": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 1",
+  "stred_mm": [
+   -248.5,
+   40.75,
+   510.0
+  ]
+ },
+ "ART026 X− | M4×8 víka 2": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 2",
+  "stred_mm": [
+   -248.5,
+   29.986099243164062,
+   535.9862060546875
+  ]
+ },
+ "ART026 X− | M4×8 víka 3": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 3",
+  "stred_mm": [
+   -248.5,
+   4.0,
+   546.75
+  ]
+ },
+ "ART026 X− | M4×8 víka 4": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 4",
+  "stred_mm": [
+   -248.5,
+   -21.9862003326416,
+   535.9862060546875
+  ]
+ },
+ "ART026 X− | M4×8 víka 5": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 5",
+  "stred_mm": [
+   -248.5,
+   -32.75,
+   510.0
+  ]
+ },
+ "ART026 X− | M4×8 víka 6": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 6",
+  "stred_mm": [
+   -248.5,
+   -21.9862003326416,
+   484.0138854980469
+  ]
+ },
+ "ART026 X− | M4×8 víka 7": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 7",
+  "stred_mm": [
+   -248.5,
+   4.0,
+   473.25
+  ]
+ },
+ "ART026 X− | M4×8 víka 8": {
+  "sestava": "002",
+  "art": "026",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 8",
+  "stred_mm": [
+   -248.5,
+   29.986099243164062,
+   484.0138854980469
+  ]
+ },
+ "ART025 X+ | vnější pasivní víko": {
+  "sestava": "002",
+  "art": "025",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno X+ | vnější pasivní víko",
+  "stred_mm": [
+   260.5,
+   4.0,
+   510.0
+  ]
+ },
+ "ART025 X− | vnější pasivní víko": {
+  "sestava": "002",
+  "art": "025",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno X− | vnější pasivní víko",
+  "stred_mm": [
+   -252.5,
+   4.0,
+   510.0
+  ]
+ },
+ "ART027 X+ | vnitřní clona": {
+  "sestava": "002",
+  "art": "027",
+  "strana": "X+",
+  "varianta": "prava",
+  "zdroj": "Koleno P | vnitřní clona",
+  "stred_mm": [
+   226.89999389648438,
+   -1.5,
+   505.17059326171875
+  ]
+ },
+ "ART032 X+ | rotující překryv": {
+  "sestava": "002",
+  "art": "032",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | rotující překryv",
+  "stred_mm": [
+   223.9499969482422,
+   4.0,
+   510.0
+  ]
+ },
+ "ART034 X+ | zadní kapsa": {
+  "sestava": "002",
+  "art": "034",
+  "strana": "X+",
+  "varianta": "prava",
+  "zdroj": "Koleno P | zadní kapsa",
+  "stred_mm": [
+   232.89999389648438,
+   -40.895599365234375,
+   498.7842102050781
+  ]
+ },
+ "ART027 X− | vnitřní clona": {
+  "sestava": "002",
+  "art": "027",
+  "strana": "X−",
+  "varianta": "leva",
+  "zdroj": "Koleno L | vnitřní clona",
+  "stred_mm": [
+   -218.89999389648438,
+   -1.5,
+   505.17059326171875
+  ]
+ },
+ "ART032 X− | rotující překryv": {
+  "sestava": "002",
+  "art": "032",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | rotující překryv",
+  "stred_mm": [
+   -215.9499969482422,
+   4.0,
+   510.0
+  ]
+ },
+ "ART034 X− | zadní kapsa": {
+  "sestava": "002",
+  "art": "034",
+  "strana": "X−",
+  "varianta": "leva",
+  "zdroj": "Koleno L | zadní kapsa",
+  "stred_mm": [
+   -224.89999389648438,
+   -40.89569854736328,
+   498.7842102050781
+  ]
+ },
+ "ART028 X+ | patka závitové vložky": {
+  "sestava": "002",
+  "art": "028",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | patka závitové vložky",
+  "stred_mm": [
+   223.5749969482422,
+   -47.726600646972656,
+   549.6912841796875
+  ]
+ },
+ "ART028 X+ | patka závitové vložky.001": {
+  "sestava": "002",
+  "art": "028",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | patka závitové vložky.001",
+  "stred_mm": [
+   223.5749969482422,
+   -16.68829917907715,
+   448.1693115234375
+  ]
+ },
+ "ART028 X− | patka závitové vložky": {
+  "sestava": "002",
+  "art": "028",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | patka závitové vložky",
+  "stred_mm": [
+   -215.5749969482422,
+   -47.72669982910156,
+   549.6912841796875
+  ]
+ },
+ "ART028 X− | patka závitové vložky.001": {
+  "sestava": "002",
+  "art": "028",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | patka závitové vložky.001",
+  "stred_mm": [
+   -215.5749969482422,
+   -16.68829917907715,
+   448.1693115234375
+  ]
+ },
+ "ART029 X+ | lepicí film patky": {
+  "sestava": "002",
+  "art": "029",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | lepicí film patky",
+  "stred_mm": [
+   225.27499389648438,
+   -47.726600646972656,
+   549.6912841796875
+  ]
+ },
+ "ART029 X+ | lepicí film patky.001": {
+  "sestava": "002",
+  "art": "029",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | lepicí film patky.001",
+  "stred_mm": [
+   225.27499389648438,
+   -16.68829917907715,
+   448.1693115234375
+  ]
+ },
+ "ART033 X+ | lepené sedlo překryvu": {
+  "sestava": "002",
+  "art": "033",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | lepené sedlo překryvu",
+  "stred_mm": [
+   224.72500610351562,
+   4.0,
+   510.0
+  ]
+ },
+ "ART041 X+ | vnitřní film zadní kapsy A": {
+  "sestava": "002",
+  "art": "041",
+  "strana": "X+",
+  "varianta": "konec-a-prava",
+  "zdroj": "Koleno P | vnitřní film zadní kapsy A",
+  "stred_mm": [
+   229.1750030517578,
+   -44.41310119628906,
+   546.5505981445312
+  ]
+ },
+ "ART041 X+ | vnitřní film zadní kapsy B": {
+  "sestava": "002",
+  "art": "041",
+  "strana": "X+",
+  "varianta": "konec-b-prava",
+  "zdroj": "Koleno P | vnitřní film zadní kapsy B",
+  "stred_mm": [
+   229.1750030517578,
+   -15.70419979095459,
+   452.631591796875
+  ]
+ },
+ "ART044 X+ | film zadní kapsy A": {
+  "sestava": "002",
+  "art": "044",
+  "strana": "X+",
+  "varianta": "konec-a-prava",
+  "zdroj": "Koleno P | film zadní kapsy A",
+  "stred_mm": [
+   236.5749969482422,
+   -51.161598205566406,
+   552.1395874023438
+  ]
+ },
+ "ART044 X+ | film zadní kapsy B": {
+  "sestava": "002",
+  "art": "044",
+  "strana": "X+",
+  "varianta": "konec-b-prava",
+  "zdroj": "Koleno P | film zadní kapsy B",
+  "stred_mm": [
+   236.5749969482422,
+   -18.175899505615234,
+   444.22540283203125
+  ]
+ },
+ "ART029 X− | lepicí film patky": {
+  "sestava": "002",
+  "art": "029",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | lepicí film patky",
+  "stred_mm": [
+   -217.27499389648438,
+   -47.72669982910156,
+   549.6912841796875
+  ]
+ },
+ "ART029 X− | lepicí film patky.001": {
+  "sestava": "002",
+  "art": "029",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | lepicí film patky.001",
+  "stred_mm": [
+   -217.27499389648438,
+   -16.68829917907715,
+   448.1693115234375
+  ]
+ },
+ "ART033 X− | lepené sedlo překryvu": {
+  "sestava": "002",
+  "art": "033",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | lepené sedlo překryvu",
+  "stred_mm": [
+   -216.72500610351562,
+   4.0,
+   510.0
+  ]
+ },
+ "ART041 X− | vnitřní film zadní kapsy A": {
+  "sestava": "002",
+  "art": "041",
+  "strana": "X−",
+  "varianta": "konec-a-leva",
+  "zdroj": "Koleno L | vnitřní film zadní kapsy A",
+  "stred_mm": [
+   -221.1750030517578,
+   -44.41310119628906,
+   546.5505981445312
+  ]
+ },
+ "ART041 X− | vnitřní film zadní kapsy B": {
+  "sestava": "002",
+  "art": "041",
+  "strana": "X−",
+  "varianta": "konec-b-leva",
+  "zdroj": "Koleno L | vnitřní film zadní kapsy B",
+  "stred_mm": [
+   -221.1750030517578,
+   -15.70419979095459,
+   452.631591796875
+  ]
+ },
+ "ART044 X− | film zadní kapsy A": {
+  "sestava": "002",
+  "art": "044",
+  "strana": "X−",
+  "varianta": "konec-a-leva",
+  "zdroj": "Koleno L | film zadní kapsy A",
+  "stred_mm": [
+   -228.5749969482422,
+   -51.161598205566406,
+   552.1395874023438
+  ]
+ },
+ "ART044 X− | film zadní kapsy B": {
+  "sestava": "002",
+  "art": "044",
+  "strana": "X−",
+  "varianta": "konec-b-leva",
+  "zdroj": "Koleno L | film zadní kapsy B",
+  "stred_mm": [
+   -228.5749969482422,
+   -18.175899505615234,
+   444.22540283203125
+  ]
+ },
+ "ART031 X+ | měkký lem čelní clony": {
+  "sestava": "002",
+  "art": "031",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "Koleno P | měkký lem čelní clony",
+  "stred_mm": [
+   222.5364990234375,
+   4.0,
+   510.0
+  ]
+ },
+ "ART037 X+ | stírací břit zadní kapsy A": {
+  "sestava": "002",
+  "art": "037",
+  "strana": "X+",
+  "varianta": "konec-a-prava",
+  "zdroj": "Koleno P | stírací břit zadní kapsy A",
+  "stred_mm": [
+   228.9499969482422,
+   -29.19230079650879,
+   532.5670166015625
+  ]
+ },
+ "ART037 X+ | stírací břit zadní kapsy B": {
+  "sestava": "002",
+  "art": "037",
+  "strana": "X+",
+  "varianta": "konec-b-prava",
+  "zdroj": "Koleno P | stírací břit zadní kapsy B",
+  "stred_mm": [
+   228.9499969482422,
+   -10.87399959564209,
+   472.7137145996094
+  ]
+ },
+ "ART038 X+ | těsnění zadní kapsy A": {
+  "sestava": "002",
+  "art": "038",
+  "strana": "X+",
+  "varianta": "konec-a-prava",
+  "zdroj": "Koleno P | těsnění zadní kapsy A",
+  "stred_mm": [
+   234.84500122070312,
+   -51.1067008972168,
+   544.80859375
+  ]
+ },
+ "ART038 X+ | těsnění zadní kapsy B": {
+  "sestava": "002",
+  "art": "038",
+  "strana": "X+",
+  "varianta": "konec-b-prava",
+  "zdroj": "Koleno P | těsnění zadní kapsy B",
+  "stred_mm": [
+   234.84500122070312,
+   -22.2367000579834,
+   450.3371887207031
+  ]
+ },
+ "ART042 X+ | měkká pata zadní kapsy A": {
+  "sestava": "002",
+  "art": "042",
+  "strana": "X+",
+  "varianta": "prava",
+  "zdroj": "Koleno P | měkká pata zadní kapsy A",
+  "stred_mm": [
+   228.9499969482422,
+   -27.21419906616211,
+   535.94091796875
+  ]
+ },
+ "ART031 X− | měkký lem čelní clony": {
+  "sestava": "002",
+  "art": "031",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "Koleno L | měkký lem čelní clony",
+  "stred_mm": [
+   -214.5364990234375,
+   4.0,
+   510.0
+  ]
+ },
+ "ART037 X− | stírací břit zadní kapsy A": {
+  "sestava": "002",
+  "art": "037",
+  "strana": "X−",
+  "varianta": "konec-a-leva",
+  "zdroj": "Koleno L | stírací břit zadní kapsy A",
+  "stred_mm": [
+   -220.9499969482422,
+   -29.192399978637695,
+   532.5670166015625
+  ]
+ },
+ "ART037 X− | stírací břit zadní kapsy B": {
+  "sestava": "002",
+  "art": "037",
+  "strana": "X−",
+  "varianta": "konec-b-leva",
+  "zdroj": "Koleno L | stírací břit zadní kapsy B",
+  "stred_mm": [
+   -220.9499969482422,
+   -10.874099731445312,
+   472.7137145996094
+  ]
+ },
+ "ART038 X− | těsnění zadní kapsy A": {
+  "sestava": "002",
+  "art": "038",
+  "strana": "X−",
+  "varianta": "konec-a-leva",
+  "zdroj": "Koleno L | těsnění zadní kapsy A",
+  "stred_mm": [
+   -226.84500122070312,
+   -51.1068000793457,
+   544.80859375
+  ]
+ },
+ "ART038 X− | těsnění zadní kapsy B": {
+  "sestava": "002",
+  "art": "038",
+  "strana": "X−",
+  "varianta": "konec-b-leva",
+  "zdroj": "Koleno L | těsnění zadní kapsy B",
+  "stred_mm": [
+   -226.84500122070312,
+   -22.2367000579834,
+   450.3371887207031
+  ]
+ },
+ "ART042 X− | měkká pata zadní kapsy A": {
+  "sestava": "002",
+  "art": "042",
+  "strana": "X−",
+  "varianta": "leva",
+  "zdroj": "Koleno L | měkká pata zadní kapsy A",
+  "stred_mm": [
+   -220.9499969482422,
+   -27.21419906616211,
+   535.94091796875
+  ]
+ },
+ "X+ | referenční řez nosičem pevných dorazů": {
+  "sestava": "002",
+  "art": "REF",
+  "strana": "X+",
+  "varianta": "řez nad osou",
+  "zdroj": "A | stehenní nosník mezi oběma klouby",
+  "stred_mm": [
+   241.6999969482422,
+   4.0,
+   517.210205078125
+  ]
+ },
+ "ART005 X+ | referenční pouzdro": {
+  "sestava": "002",
+  "art": "005",
+  "strana": "X+",
+  "varianta": "prava",
+  "zdroj": "S08 X+ | Pouzdro | vedení lišty a objímka holeně",
+  "stred_mm": [
+   208.9998016357422,
+   2.178100109100342,
+   177.01109313964844
+  ]
+ },
+ "ART011 X+ | Svěrný šroub pouzdra M4": {
+  "sestava": "002",
+  "art": "011",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "011 X+ | Svěrný šroub pouzdra M4",
+  "stred_mm": [
+   208.74969482421875,
+   18.1387996673584,
+   209.3188934326172
+  ]
+ },
+ "ART012 X+ | Matice svěru pouzdra M4": {
+  "sestava": "002",
+  "art": "012",
+  "strana": "X+",
+  "varianta": "spolecna",
+  "zdroj": "012 X+ | Matice svěru pouzdra M4",
+  "stred_mm": [
+   197.4998016357422,
+   18.1387996673584,
+   209.3188934326172
+  ]
+ },
+ "X− | referenční řez nosičem pevných dorazů": {
+  "sestava": "002",
+  "art": "REF",
+  "strana": "X−",
+  "varianta": "řez nad osou",
+  "zdroj": "FIT X− | A | stehenní nosník mezi oběma klouby",
+  "stred_mm": [
+   -233.6999969482422,
+   4.0,
+   517.210205078125
+  ]
+ },
+ "ART005 X− | referenční pouzdro": {
+  "sestava": "002",
+  "art": "005",
+  "strana": "X−",
+  "varianta": "leva",
+  "zdroj": "S08 X− | Pouzdro | vedení lišty a objímka holeně",
+  "stred_mm": [
+   -200.9998016357422,
+   2.178100109100342,
+   177.01109313964844
+  ]
+ },
+ "ART011 X− | Svěrný šroub pouzdra M4": {
+  "sestava": "002",
+  "art": "011",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "011 X− | Svěrný šroub pouzdra M4",
+  "stred_mm": [
+   -200.74969482421875,
+   18.138700485229492,
+   209.3188934326172
+  ]
+ },
+ "ART012 X− | Matice svěru pouzdra M4": {
+  "sestava": "002",
+  "art": "012",
+  "strana": "X−",
+  "varianta": "spolecna",
+  "zdroj": "012 X− | Matice svěru pouzdra M4",
+  "stred_mm": [
+   -189.49969482421875,
+   18.1387996673584,
+   209.3188934326172
+  ]
+ }
+}

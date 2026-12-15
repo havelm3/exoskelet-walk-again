@@ -1,0 +1,1740 @@
+{
+  "sha256": "31616E4D826728E177505F9E677BE4373D22311923B4E9132160FB45F81D4981",
+  "raster": [
+    720,
+    555
+  ],
+  "objects": [
+    {
+      "id": 1,
+      "object": "Kyčel IKO | IKO pevný vnější kroužek",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 8069,
+        "bod": [
+          422,
+          341
+        ],
+        "box": [
+          397,
+          258,
+          463,
+          425
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "object": "Kyčel IKO | IKO otočný vnitřní kroužek",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 2613,
+        "bod": [
+          384,
+          337
+        ],
+        "box": [
+          369,
+          283,
+          406,
+          393
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "object": "Kyčel IKO | váleček schematicky 01",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 63,
+        "bod": [
+          429,
+          323
+        ],
+        "box": [
+          425,
+          319,
+          434,
+          327
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "object": "Kyčel IKO | váleček schematicky 02",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 71,
+        "bod": [
+          429,
+          335
+        ],
+        "box": [
+          424,
+          331,
+          433,
+          338
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "object": "Kyčel IKO | váleček schematicky 03",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 66,
+        "bod": [
+          428,
+          346
+        ],
+        "box": [
+          423,
+          343,
+          432,
+          350
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "object": "Kyčel IKO | váleček schematicky 04",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 70,
+        "bod": [
+          426,
+          358
+        ],
+        "box": [
+          422,
+          354,
+          431,
+          362
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "object": "Kyčel IKO | váleček schematicky 05",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 50,
+        "bod": [
+          425,
+          368
+        ],
+        "box": [
+          422,
+          364,
+          429,
+          372
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "object": "Kyčel IKO | váleček schematicky 06",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 23,
+        "bod": [
+          424,
+          378
+        ],
+        "box": [
+          423,
+          375,
+          426,
+          382
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "object": "Kyčel IKO | váleček schematicky 07",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 10,
+      "object": "Kyčel IKO | váleček schematicky 08",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 11,
+      "object": "Kyčel IKO | váleček schematicky 09",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 12,
+      "object": "Kyčel IKO | váleček schematicky 10",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 13,
+      "object": "Kyčel IKO | váleček schematicky 11",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 14,
+      "object": "Kyčel IKO | váleček schematicky 12",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 15,
+      "object": "Kyčel IKO | váleček schematicky 13",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 8,
+        "bod": [
+          397,
+          392
+        ],
+        "box": [
+          396,
+          390,
+          398,
+          394
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "object": "Kyčel IKO | váleček schematicky 14",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 22,
+        "bod": [
+          396,
+          385
+        ],
+        "box": [
+          394,
+          382,
+          397,
+          389
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "object": "Kyčel IKO | váleček schematicky 15",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 27,
+        "bod": [
+          395,
+          377
+        ],
+        "box": [
+          393,
+          374,
+          396,
+          381
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "object": "Kyčel IKO | váleček schematicky 16",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 36,
+        "bod": [
+          394,
+          367
+        ],
+        "box": [
+          392,
+          363,
+          396,
+          371
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "object": "Kyčel IKO | váleček schematicky 17",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 40,
+        "bod": [
+          394,
+          357
+        ],
+        "box": [
+          391,
+          353,
+          396,
+          360
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "object": "Kyčel IKO | váleček schematicky 18",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 37,
+        "bod": [
+          394,
+          345
+        ],
+        "box": [
+          392,
+          341,
+          397,
+          348
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "object": "Kyčel IKO | váleček schematicky 19",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 39,
+        "bod": [
+          395,
+          333
+        ],
+        "box": [
+          393,
+          330,
+          398,
+          337
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "object": "Kyčel IKO | váleček schematicky 20",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 40,
+        "bod": [
+          397,
+          322
+        ],
+        "box": [
+          394,
+          319,
+          399,
+          326
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "object": "Kyčel IKO | váleček schematicky 21",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 36,
+        "bod": [
+          399,
+          311
+        ],
+        "box": [
+          396,
+          307,
+          401,
+          315
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "object": "Kyčel IKO | váleček schematicky 22",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 30,
+        "bod": [
+          401,
+          302
+        ],
+        "box": [
+          399,
+          298,
+          403,
+          306
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "object": "Kyčel IKO | váleček schematicky 23",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 24,
+        "bod": [
+          404,
+          293
+        ],
+        "box": [
+          401,
+          289,
+          406,
+          296
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "object": "Kyčel IKO | váleček schematicky 24",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 7,
+        "bod": [
+          406,
+          287
+        ],
+        "box": [
+          405,
+          285,
+          407,
+          288
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "object": "Kyčel IKO | váleček schematicky 25",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 1,
+        "bod": [
+          408,
+          283
+        ],
+        "box": [
+          408,
+          283,
+          408,
+          283
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "object": "Kyčel IKO | váleček schematicky 26",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 29,
+      "object": "Kyčel IKO | váleček schematicky 27",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 30,
+      "object": "Kyčel IKO | váleček schematicky 28",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 31,
+      "object": "Kyčel IKO | váleček schematicky 29",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 32,
+      "object": "Kyčel IKO | váleček schematicky 30",
+      "article": "023",
+      "variant": "spolecna"
+    },
+    {
+      "id": 33,
+      "object": "Kyčel IKO | váleček schematicky 31",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 20,
+        "bod": [
+          431,
+          304
+        ],
+        "box": [
+          429,
+          301,
+          432,
+          307
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "object": "Kyčel IKO | váleček schematicky 32",
+      "article": "023",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 49,
+        "bod": [
+          430,
+          313
+        ],
+        "box": [
+          427,
+          308,
+          433,
+          317
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "object": "Kyčel IKO | unášeč M5 1",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 202,
+        "bod": [
+          302,
+          317
+        ],
+        "box": [
+          291,
+          311,
+          315,
+          322
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "object": "Kyčel IKO | unášeč M5 2",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 130,
+        "bod": [
+          300,
+          292
+        ],
+        "box": [
+          288,
+          288,
+          312,
+          295
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "object": "Kyčel IKO | unášeč M5 3",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 207,
+        "bod": [
+          289,
+          286
+        ],
+        "box": [
+          279,
+          280,
+          303,
+          291
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "object": "Kyčel IKO | unášeč M5 4",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 204,
+        "bod": [
+          280,
+          308
+        ],
+        "box": [
+          270,
+          302,
+          294,
+          313
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "object": "Kyčel IKO | unášeč M5 5",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 208,
+        "bod": [
+          276,
+          342
+        ],
+        "box": [
+          266,
+          336,
+          290,
+          347
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "object": "Kyčel IKO | unášeč M5 6",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 208,
+        "bod": [
+          280,
+          369
+        ],
+        "box": [
+          270,
+          363,
+          294,
+          374
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "object": "Kyčel IKO | unášeč M5 7",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 127,
+        "bod": [
+          291,
+          374
+        ],
+        "box": [
+          279,
+          371,
+          303,
+          378
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "object": "Kyčel IKO | unášeč M5 8",
+      "article": "024",
+      "variant": "vnitrni-m5x12",
+      "rozpad": {
+        "px": 204,
+        "bod": [
+          298,
+          351
+        ],
+        "box": [
+          288,
+          345,
+          312,
+          356
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "object": "Kyčel IKO | vnější kroužek M5 1",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 243,
+        "bod": [
+          506,
+          326
+        ],
+        "box": [
+          493,
+          319,
+          523,
+          331
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "object": "Kyčel IKO | vnější kroužek M5 2",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 247,
+        "bod": [
+          500,
+          381
+        ],
+        "box": [
+          487,
+          375,
+          517,
+          386
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "object": "Kyčel IKO | vnější kroužek M5 3",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 192,
+        "bod": [
+          487,
+          417
+        ],
+        "box": [
+          473,
+          414,
+          502,
+          421
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "object": "Kyčel IKO | vnější kroužek M5 4",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 247,
+        "bod": [
+          471,
+          410
+        ],
+        "box": [
+          458,
+          404,
+          488,
+          415
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "object": "Kyčel IKO | vnější kroužek M5 5",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 240,
+        "bod": [
+          465,
+          367
+        ],
+        "box": [
+          452,
+          360,
+          482,
+          371
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "object": "Kyčel IKO | vnější kroužek M5 6",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 245,
+        "bod": [
+          471,
+          311
+        ],
+        "box": [
+          458,
+          305,
+          488,
+          316
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "object": "Kyčel IKO | vnější kroužek M5 7",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 243,
+        "bod": [
+          486,
+          276
+        ],
+        "box": [
+          473,
+          270,
+          502,
+          281
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "object": "Kyčel IKO | vnější kroužek M5 8",
+      "article": "024",
+      "variant": "vnejsi-m5x16",
+      "rozpad": {
+        "px": 195,
+        "bod": [
+          501,
+          283
+        ],
+        "box": [
+          487,
+          279,
+          517,
+          287
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "object": "Kyčel X+ | vnější pasivní víko",
+      "article": "025",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 4977,
+        "bod": [
+          544,
+          351
+        ],
+        "box": [
+          522,
+          280,
+          568,
+          422
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 1",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 126,
+        "bod": [
+          584,
+          339
+        ],
+        "box": [
+          577,
+          334,
+          594,
+          343
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 2",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 93,
+        "bod": [
+          581,
+          310
+        ],
+        "box": [
+          573,
+          307,
+          590,
+          313
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 3",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 123,
+        "bod": [
+          570,
+          304
+        ],
+        "box": [
+          563,
+          299,
+          580,
+          309
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 4",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 115,
+        "bod": [
+          559,
+          329
+        ],
+        "box": [
+          553,
+          324,
+          569,
+          333
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 5",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 124,
+        "bod": [
+          555,
+          368
+        ],
+        "box": [
+          548,
+          363,
+          565,
+          372
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 6",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 120,
+        "bod": [
+          560,
+          398
+        ],
+        "box": [
+          553,
+          393,
+          569,
+          402
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 7",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 94,
+        "bod": [
+          571,
+          403
+        ],
+        "box": [
+          563,
+          399,
+          580,
+          406
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "object": "Kyčel IKO | hlava M4 pro pasivní víko 8",
+      "article": "026",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 128,
+        "bod": [
+          580,
+          378
+        ],
+        "box": [
+          573,
+          373,
+          590,
+          382
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "object": "A | napojení na tuhou pánevní výztuhu",
+      "article": "045",
+      "variant": "kycel-prava",
+      "rozpad": {
+        "px": 9043,
+        "bod": [
+          349,
+          285
+        ],
+        "box": [
+          306,
+          101,
+          392,
+          423
+        ]
+      },
+      "panev": {
+        "px": 66051,
+        "bod": [
+          302,
+          264
+        ],
+        "box": [
+          234,
+          0,
+          528,
+          554
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "object": "FIT X+ | závitová příložka",
+      "article": "046",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 596,
+        "bod": [
+          261,
+          159
+        ],
+        "box": [
+          252,
+          141,
+          270,
+          178
+        ]
+      },
+      "panev": {
+        "px": 43113,
+        "bod": [
+          190,
+          296
+        ],
+        "box": [
+          137,
+          32,
+          250,
+          522
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "object": "FIT X+ | M4 dřík 25-923",
+      "article": "047",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 184,
+        "bod": [
+          446,
+          185
+        ],
+        "box": [
+          430,
+          181,
+          458,
+          190
+        ]
+      },
+      "panev": {
+        "px": 10387,
+        "bod": [
+          498,
+          413
+        ],
+        "box": [
+          455,
+          349,
+          542,
+          476
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "object": "FIT X+ | M4 dřík 25-933",
+      "article": "047",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 181,
+        "bod": [
+          446,
+          171
+        ],
+        "box": [
+          430,
+          167,
+          458,
+          176
+        ]
+      },
+      "panev": {
+        "px": 9882,
+        "bod": [
+          500,
+          245
+        ],
+        "box": [
+          455,
+          181,
+          542,
+          306
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "object": "FIT X+ | M4 dřík 39-923",
+      "article": "047",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 164,
+        "bod": [
+          451,
+          179
+        ],
+        "box": [
+          436,
+          175,
+          463,
+          184
+        ]
+      },
+      "panev": {
+        "px": 6987,
+        "bod": [
+          547,
+          335
+        ],
+        "box": [
+          494,
+          277,
+          581,
+          402
+        ]
+      }
+    },
+    {
+      "id": 65,
+      "object": "FIT X+ | M4 dřík 39-933",
+      "article": "047",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 162,
+        "bod": [
+          451,
+          166
+        ],
+        "box": [
+          436,
+          162,
+          463,
+          171
+        ]
+      },
+      "panev": {
+        "px": 5689,
+        "bod": [
+          553,
+          170
+        ],
+        "box": [
+          494,
+          109,
+          581,
+          232
+        ]
+      }
+    },
+    {
+      "id": 66,
+      "object": "Kyčel P | vnitřní clona",
+      "article": "048",
+      "variant": "kycel-prava",
+      "rozpad": {
+        "px": 8483,
+        "bod": [
+          162,
+          323
+        ],
+        "box": [
+          129,
+          232,
+          196,
+          407
+        ]
+      },
+      "clona": {
+        "px": 26664,
+        "bod": [
+          343,
+          275
+        ],
+        "box": [
+          298,
+          82,
+          386,
+          466
+        ]
+      }
+    },
+    {
+      "id": 67,
+      "object": "Kyčel P | patka závitové vložky",
+      "article": "028",
+      "variant": "spolecna"
+    },
+    {
+      "id": 68,
+      "object": "Kyčel P | patka závitové vložky.001",
+      "article": "028",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 60,
+        "bod": [
+          207,
+          396
+        ],
+        "box": [
+          204,
+          391,
+          210,
+          400
+        ]
+      }
+    },
+    {
+      "id": 69,
+      "object": "Kyčel P | lepicí film patky",
+      "article": "029",
+      "variant": "spolecna"
+    },
+    {
+      "id": 70,
+      "object": "Kyčel P | lepicí film patky.001",
+      "article": "029",
+      "variant": "spolecna"
+    },
+    {
+      "id": 71,
+      "object": "Kyčel P | zapuštěná hlava",
+      "article": "030",
+      "variant": "spolecna",
+      "clona": {
+        "px": 24,
+        "bod": [
+          303,
+          196
+        ],
+        "box": [
+          302,
+          190,
+          303,
+          202
+        ]
+      }
+    },
+    {
+      "id": 72,
+      "object": "Kyčel P | zapuštěná hlava.001",
+      "article": "030",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 29,
+        "bod": [
+          127,
+          389
+        ],
+        "box": [
+          124,
+          386,
+          130,
+          392
+        ]
+      },
+      "clona": {
+        "px": 31,
+        "bod": [
+          330,
+          433
+        ],
+        "box": [
+          329,
+          427,
+          331,
+          439
+        ]
+      }
+    },
+    {
+      "id": 73,
+      "object": "Kyčel P | měkký lem čelní clony",
+      "article": "031",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 1396,
+        "bod": [
+          153,
+          320
+        ],
+        "box": [
+          149,
+          234,
+          200,
+          405
+        ]
+      },
+      "clona": {
+        "px": 2847,
+        "bod": [
+          386,
+          266
+        ],
+        "box": [
+          345,
+          83,
+          394,
+          452
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "object": "Kyčel P | rotující překryv",
+      "article": "032",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 5090,
+        "bod": [
+          224,
+          324
+        ],
+        "box": [
+          208,
+          242,
+          255,
+          407
+        ]
+      }
+    },
+    {
+      "id": 75,
+      "object": "Kyčel P | lepené sedlo překryvu",
+      "article": "033",
+      "variant": "spolecna",
+      "rozpad": {
+        "px": 488,
+        "bod": [
+          255,
+          326
+        ],
+        "box": [
+          237,
+          290,
+          257,
+          361
+        ]
+      }
+    },
+    {
+      "id": 76,
+      "object": "Kyčel P | zadní kapsa",
+      "article": "034",
+      "variant": "kycel-60",
+      "rozpad": {
+        "px": 1414,
+        "bod": [
+          299,
+          355
+        ],
+        "box": [
+          274,
+          280,
+          313,
+          418
+        ]
+      },
+      "kapsa": {
+        "px": 44974,
+        "bod": [
+          330,
+          291
+        ],
+        "box": [
+          218,
+          37,
+          493,
+          508
+        ]
+      }
+    },
+    {
+      "id": 77,
+      "object": "Kyčel P | stírací břit zadní kapsy A",
+      "article": "037",
+      "variant": "konec-b-leva",
+      "rozpad": {
+        "px": 20,
+        "bod": [
+          271,
+          388
+        ],
+        "box": [
+          267,
+          387,
+          275,
+          389
+        ]
+      },
+      "kapsa": {
+        "px": 114,
+        "bod": [
+          481,
+          343
+        ],
+        "box": [
+          470,
+          338,
+          491,
+          349
+        ]
+      }
+    },
+    {
+      "id": 78,
+      "object": "Kyčel P | stírací břit zadní kapsy B",
+      "article": "037",
+      "variant": "konec-a-leva",
+      "rozpad": {
+        "px": 3,
+        "bod": [
+          307,
+          295
+        ],
+        "box": [
+          306,
+          295,
+          314,
+          296
+        ]
+      },
+      "kapsa": {
+        "px": 101,
+        "bod": [
+          373,
+          132
+        ],
+        "box": [
+          364,
+          126,
+          382,
+          138
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "object": "Kyčel P | těsnění zadní kapsy A",
+      "article": "038",
+      "variant": "konec-b-leva",
+      "rozpad": {
+        "px": 18,
+        "bod": [
+          277,
+          414
+        ],
+        "box": [
+          276,
+          409,
+          278,
+          418
+        ]
+      },
+      "kapsa": {
+        "px": 84,
+        "bod": [
+          442,
+          451
+        ],
+        "box": [
+          437,
+          442,
+          446,
+          459
+        ]
+      }
+    },
+    {
+      "id": 80,
+      "object": "Kyčel P | těsnění zadní kapsy B",
+      "article": "038",
+      "variant": "konec-a-leva",
+      "rozpad": {
+        "px": 11,
+        "bod": [
+          321,
+          287
+        ],
+        "box": [
+          319,
+          285,
+          323,
+          288
+        ]
+      },
+      "kapsa": {
+        "px": 70,
+        "bod": [
+          265,
+          107
+        ],
+        "box": [
+          257,
+          104,
+          272,
+          110
+        ]
+      }
+    },
+    {
+      "id": 81,
+      "object": "Kyčel P | vnitřní film zadní kapsy A",
+      "article": "041",
+      "variant": "konec-b-leva",
+      "rozpad": {
+        "px": 60,
+        "bod": [
+          247,
+          411
+        ],
+        "box": [
+          241,
+          408,
+          252,
+          414
+        ]
+      },
+      "kapsa": {
+        "px": 52,
+        "bod": [
+          460,
+          449
+        ],
+        "box": [
+          442,
+          440,
+          483,
+          453
+        ]
+      }
+    },
+    {
+      "id": 82,
+      "object": "Kyčel P | vnitřní film zadní kapsy B",
+      "article": "041",
+      "variant": "konec-a-leva",
+      "rozpad": {
+        "px": 77,
+        "bod": [
+          292,
+          279
+        ],
+        "box": [
+          287,
+          275,
+          296,
+          283
+        ]
+      },
+      "kapsa": {
+        "px": 45,
+        "bod": [
+          276,
+          88
+        ],
+        "box": [
+          273,
+          74,
+          293,
+          109
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "object": "Kyčel P | měkká pata zadní kapsy B",
+      "article": "042",
+      "variant": "leva",
+      "rozpad": {
+        "px": 72,
+        "bod": [
+          275,
+          288
+        ],
+        "box": [
+          272,
+          283,
+          281,
+          292
+        ]
+      },
+      "kapsa": {
+        "px": 925,
+        "bod": [
+          372,
+          112
+        ],
+        "box": [
+          357,
+          90,
+          387,
+          133
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "object": "Kyčel P | film zadní kapsy A",
+      "article": "044",
+      "variant": "konec-b-leva",
+      "rozpad": {
+        "px": 23,
+        "bod": [
+          238,
+          420
+        ],
+        "box": [
+          235,
+          416,
+          240,
+          424
+        ]
+      },
+      "kapsa": {
+        "px": 265,
+        "bod": [
+          467,
+          472
+        ],
+        "box": [
+          443,
+          458,
+          492,
+          484
+        ]
+      }
+    },
+    {
+      "id": 85,
+      "object": "Kyčel P | film zadní kapsy B",
+      "article": "044",
+      "variant": "konec-a-leva",
+      "rozpad": {
+        "px": 35,
+        "bod": [
+          285,
+          274
+        ],
+        "box": [
+          284,
+          267,
+          286,
+          279
+        ]
+      },
+      "kapsa": {
+        "px": 287,
+        "bod": [
+          264,
+          74
+        ],
+        "box": [
+          260,
+          47,
+          270,
+          100
+        ]
+      }
+    },
+    {
+      "id": 86,
+      "object": "FIT X+ | polovina pánevní výztuhy",
+      "article": "REF-PANEV",
+      "variant": "reference",
+      "rozpad": {
+        "px": 3219,
+        "bod": [
+          351,
+          92
+        ],
+        "box": [
+          321,
+          33,
+          373,
+          165
+        ]
+      },
+      "panev": {
+        "px": 83661,
+        "bod": [
+          441,
+          243
+        ],
+        "box": [
+          339,
+          0,
+          675,
+          554
+        ]
+      }
+    },
+    {
+      "id": 87,
+      "object": "A | stehenní nosník mezi oběma klouby",
+      "article": "REF-STEHNO",
+      "variant": "reference",
+      "rozpad": {
+        "px": 3701,
+        "bod": [
+          327,
+          425
+        ],
+        "box": [
+          310,
+          334,
+          360,
+          512
+        ]
+      }
+    }
+  ]
+}

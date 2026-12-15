@@ -6,4 +6,4 @@ Spojená síť hlavy a dříku. Hlava Ø7 × 4 mm, imbus přes plochy 3 mm s mod
 
 Rozměry obálky jsou 19,50 × 7,00 × 7,00 mm. Předpokládaný materiál je Ocel, třída a ochrana otevřené. Modelový odhad hmotnosti činí 2,41 g při hustotě 7,85 g/cm³. Podle hotového rozhraní porovnat sériový šroub s měřeným vzorkem, případně nechat zhotovit z jednoho kusu. Závit a tolerance určit před zařazením do objednávky.
 
-[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../sestava-005-kycel-s08/0.1.0/README.md) · [Zdrojová studie](../../cast_study/kycel-p001/0.1.0/README.md).
+[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../sestava-005-kycel-s08/0.1.0/README.md) · [Zdrojová studie](../../case_study/kycel-p001/0.1.0/README.md).

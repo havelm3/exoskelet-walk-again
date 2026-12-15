@@ -1,0 +1,358 @@
+{
+  "source_sha": {
+    "puvodni-naslap-v-bote.blend": "D2870C15879567D6E299F9BAB7F6D845A1B3FFEBCCF726F291678EFEC507D0F3",
+    "osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+    "patni-misky-eu47.blend": "341AFA9C721EBC456BA333220CC0F9003D81B9ABA522F265E522693D765DFFED"
+  },
+  "original_components": 16,
+  "sides": {
+    "X+": {
+      "nakres": {
+        "prunik_vnejsiho_lice_v_rezu_z_mm": [
+          [
+            45.55,
+            47.25
+          ],
+          [
+            65.55,
+            70.95
+          ]
+        ],
+        "prunik_vrstvy_5_mm_v_rezu_z_mm": [
+          [
+            41.05,
+            47.25
+          ],
+          [
+            65.55,
+            70.95
+          ]
+        ]
+      },
+      "prechod": {
+        "prunik_vnejsiho_lice_v_rezu_z_mm": [
+          [
+            55.85,
+            57.75
+          ],
+          [
+            65.55,
+            70.95
+          ]
+        ],
+        "prunik_vrstvy_5_mm_v_rezu_z_mm": [
+          [
+            52.45,
+            57.75
+          ],
+          [
+            65.55,
+            70.95
+          ]
+        ]
+      },
+      "panely": {
+        "bočnice bez otvoru": {
+          "0": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 1,
+              "tested": 1,
+              "bounds": [
+                -80,
+                29,
+                30,
+                72
+              ]
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            }
+          }
+        },
+        "zkušební otvor": {
+          "0": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 1,
+              "tested": 1,
+              "bounds": [
+                -80,
+                29,
+                30,
+                53
+              ]
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            }
+          }
+        },
+        "přechod u podešve a servisní okno": {
+          "-4": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            }
+          },
+          "0": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            }
+          },
+          "4": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            }
+          }
+        }
+      }
+    },
+    "X−": {
+      "nakres": {
+        "prunik_vnejsiho_lice_v_rezu_z_mm": [
+          [
+            46.05,
+            47.55
+          ],
+          [
+            65.95,
+            71.75
+          ]
+        ],
+        "prunik_vrstvy_5_mm_v_rezu_z_mm": [
+          [
+            41.45,
+            47.55
+          ],
+          [
+            65.95,
+            71.75
+          ]
+        ]
+      },
+      "prechod": {
+        "prunik_vnejsiho_lice_v_rezu_z_mm": [
+          [
+            55.85,
+            57.85
+          ],
+          [
+            65.95,
+            71.75
+          ]
+        ],
+        "prunik_vrstvy_5_mm_v_rezu_z_mm": [
+          [
+            52.55,
+            57.85
+          ],
+          [
+            65.95,
+            71.75
+          ]
+        ]
+      },
+      "panely": {
+        "bočnice bez otvoru": {
+          "0": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 1,
+              "tested": 1,
+              "bounds": [
+                -80,
+                29,
+                32,
+                72
+              ]
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            }
+          }
+        },
+        "zkušební otvor": {
+          "0": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 1,
+              "tested": 1,
+              "bounds": [
+                -80,
+                29,
+                32,
+                53
+              ]
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 1,
+              "bounds": null
+            }
+          }
+        },
+        "přechod u podešve a servisní okno": {
+          "-4": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            }
+          },
+          "0": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            }
+          },
+          "4": {
+            "pevná patní miska s boční stojinou": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "kotníková vidlice": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 přední": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            },
+            "zápustný šroub M4 zadní": {
+              "intersecting_positions": 0,
+              "tested": 29,
+              "bounds": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

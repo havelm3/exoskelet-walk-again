@@ -1,0 +1,1242 @@
+[
+  {
+    "i": "023",
+    "k": "spolecna",
+    "name": "Zkřížené ložisko IKO CRBF5515ATUU",
+    "version": "0.1.0",
+    "path": "completation/023_zkrizene-lozisko-iko-crbf5515atuu/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | IKO pevný vnější kroužek",
+      "Kyčel IKO | IKO otočný vnitřní kroužek",
+      "Kyčel IKO | váleček schematicky 01",
+      "Kyčel IKO | váleček schematicky 02",
+      "Kyčel IKO | váleček schematicky 03",
+      "Kyčel IKO | váleček schematicky 04",
+      "Kyčel IKO | váleček schematicky 05",
+      "Kyčel IKO | váleček schematicky 06",
+      "Kyčel IKO | váleček schematicky 07",
+      "Kyčel IKO | váleček schematicky 08",
+      "Kyčel IKO | váleček schematicky 09",
+      "Kyčel IKO | váleček schematicky 10",
+      "Kyčel IKO | váleček schematicky 11",
+      "Kyčel IKO | váleček schematicky 12",
+      "Kyčel IKO | váleček schematicky 13",
+      "Kyčel IKO | váleček schematicky 14",
+      "Kyčel IKO | váleček schematicky 15",
+      "Kyčel IKO | váleček schematicky 16",
+      "Kyčel IKO | váleček schematicky 17",
+      "Kyčel IKO | váleček schematicky 18",
+      "Kyčel IKO | váleček schematicky 19",
+      "Kyčel IKO | váleček schematicky 20",
+      "Kyčel IKO | váleček schematicky 21",
+      "Kyčel IKO | váleček schematicky 22",
+      "Kyčel IKO | váleček schematicky 23",
+      "Kyčel IKO | váleček schematicky 24",
+      "Kyčel IKO | váleček schematicky 25",
+      "Kyčel IKO | váleček schematicky 26",
+      "Kyčel IKO | váleček schematicky 27",
+      "Kyčel IKO | váleček schematicky 28",
+      "Kyčel IKO | váleček schematicky 29",
+      "Kyčel IKO | váleček schematicky 30",
+      "Kyčel IKO | váleček schematicky 31",
+      "Kyčel IKO | váleček schematicky 32"
+    ]
+  },
+  {
+    "i": "023",
+    "k": "spolecna",
+    "name": "Zkřížené ložisko IKO CRBF5515ATUU",
+    "version": "0.1.0",
+    "path": "completation/023_zkrizene-lozisko-iko-crbf5515atuu/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | IKO pevný vnější kroužek",
+      "FIT X− | Kyčel IKO | IKO otočný vnitřní kroužek",
+      "FIT X− | Kyčel IKO | váleček schematicky 01",
+      "FIT X− | Kyčel IKO | váleček schematicky 02",
+      "FIT X− | Kyčel IKO | váleček schematicky 03",
+      "FIT X− | Kyčel IKO | váleček schematicky 04",
+      "FIT X− | Kyčel IKO | váleček schematicky 05",
+      "FIT X− | Kyčel IKO | váleček schematicky 06",
+      "FIT X− | Kyčel IKO | váleček schematicky 07",
+      "FIT X− | Kyčel IKO | váleček schematicky 08",
+      "FIT X− | Kyčel IKO | váleček schematicky 09",
+      "FIT X− | Kyčel IKO | váleček schematicky 10",
+      "FIT X− | Kyčel IKO | váleček schematicky 11",
+      "FIT X− | Kyčel IKO | váleček schematicky 12",
+      "FIT X− | Kyčel IKO | váleček schematicky 13",
+      "FIT X− | Kyčel IKO | váleček schematicky 14",
+      "FIT X− | Kyčel IKO | váleček schematicky 15",
+      "FIT X− | Kyčel IKO | váleček schematicky 16",
+      "FIT X− | Kyčel IKO | váleček schematicky 17",
+      "FIT X− | Kyčel IKO | váleček schematicky 18",
+      "FIT X− | Kyčel IKO | váleček schematicky 19",
+      "FIT X− | Kyčel IKO | váleček schematicky 20",
+      "FIT X− | Kyčel IKO | váleček schematicky 21",
+      "FIT X− | Kyčel IKO | váleček schematicky 22",
+      "FIT X− | Kyčel IKO | váleček schematicky 23",
+      "FIT X− | Kyčel IKO | váleček schematicky 24",
+      "FIT X− | Kyčel IKO | váleček schematicky 25",
+      "FIT X− | Kyčel IKO | váleček schematicky 26",
+      "FIT X− | Kyčel IKO | váleček schematicky 27",
+      "FIT X− | Kyčel IKO | váleček schematicky 28",
+      "FIT X− | Kyčel IKO | váleček schematicky 29",
+      "FIT X− | Kyčel IKO | váleček schematicky 30",
+      "FIT X− | Kyčel IKO | váleček schematicky 31",
+      "FIT X− | Kyčel IKO | váleček schematicky 32"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 1"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 2"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 3"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 4"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 5"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 6"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 7"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | unášeč M5 8"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 1"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 2"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 3"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 4"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 5"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 6"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 7"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | vnější kroužek M5 8"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 1"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 2"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 3"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 4"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 5"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 6"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 7"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnitrni-m5x12",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnitrni-m5x12/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | unášeč M5 8"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 1"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 2"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 3"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 4"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 5"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 6"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 7"
+    ]
+  },
+  {
+    "i": "024",
+    "k": "vnejsi-m5x16",
+    "name": "Upevnění kroužku a unášeče M5",
+    "version": "0.2.0",
+    "path": "completation/024_upevneni-krouzku-a-unasece-m5/varianty/vnejsi-m5x16/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | vnější kroužek M5 8"
+    ]
+  },
+  {
+    "i": "025",
+    "k": "spolecna",
+    "name": "Vnější víko pasivního kolena",
+    "version": "0.1.0",
+    "path": "completation/025_vnejsi-viko-pasivniho-kolena/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel X+ | vnější pasivní víko"
+    ]
+  },
+  {
+    "i": "025",
+    "k": "spolecna",
+    "name": "Vnější víko pasivního kolena",
+    "version": "0.1.0",
+    "path": "completation/025_vnejsi-viko-pasivniho-kolena/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel X− | vnější pasivní víko"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 1"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 2"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 3"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 4"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 5"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 6"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 7"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel IKO | hlava M4 pro pasivní víko 8"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 1"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 2"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 3"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 4"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 5"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 6"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 7"
+    ]
+  },
+  {
+    "i": "026",
+    "k": "spolecna",
+    "name": "Upevnění vnějšího pasivního víka M4",
+    "version": "0.2.0",
+    "path": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 8"
+    ]
+  },
+  {
+    "i": "048",
+    "k": "kycel-prava",
+    "name": "Čelní clona kyčelního dorazu",
+    "version": "0.1.0",
+    "path": "completation/048_celni-clona-kycelniho-dorazu/varianty/kycel-prava/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | vnitřní clona"
+    ]
+  },
+  {
+    "i": "048",
+    "k": "kycel-leva",
+    "name": "Čelní clona kyčelního dorazu",
+    "version": "0.1.0",
+    "path": "completation/048_celni-clona-kycelniho-dorazu/varianty/kycel-leva/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | vnitřní clona"
+    ]
+  },
+  {
+    "i": "028",
+    "k": "spolecna",
+    "name": "Kotevní patka vnitřní clony",
+    "version": "0.1.0",
+    "path": "completation/028_kotevni-patka-vnitrni-clony/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | patka závitové vložky"
+    ]
+  },
+  {
+    "i": "028",
+    "k": "spolecna",
+    "name": "Kotevní patka vnitřní clony",
+    "version": "0.1.0",
+    "path": "completation/028_kotevni-patka-vnitrni-clony/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | patka závitové vložky.001"
+    ]
+  },
+  {
+    "i": "028",
+    "k": "spolecna",
+    "name": "Kotevní patka vnitřní clony",
+    "version": "0.1.0",
+    "path": "completation/028_kotevni-patka-vnitrni-clony/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | patka závitové vložky"
+    ]
+  },
+  {
+    "i": "028",
+    "k": "spolecna",
+    "name": "Kotevní patka vnitřní clony",
+    "version": "0.1.0",
+    "path": "completation/028_kotevni-patka-vnitrni-clony/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | patka závitové vložky.001"
+    ]
+  },
+  {
+    "i": "029",
+    "k": "spolecna",
+    "name": "Lepicí film kotevní patky",
+    "version": "0.1.0",
+    "path": "completation/029_lepici-film-kotevni-patky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | lepicí film patky"
+    ]
+  },
+  {
+    "i": "029",
+    "k": "spolecna",
+    "name": "Lepicí film kotevní patky",
+    "version": "0.1.0",
+    "path": "completation/029_lepici-film-kotevni-patky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | lepicí film patky.001"
+    ]
+  },
+  {
+    "i": "029",
+    "k": "spolecna",
+    "name": "Lepicí film kotevní patky",
+    "version": "0.1.0",
+    "path": "completation/029_lepici-film-kotevni-patky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | lepicí film patky"
+    ]
+  },
+  {
+    "i": "029",
+    "k": "spolecna",
+    "name": "Lepicí film kotevní patky",
+    "version": "0.1.0",
+    "path": "completation/029_lepici-film-kotevni-patky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | lepicí film patky.001"
+    ]
+  },
+  {
+    "i": "030",
+    "k": "spolecna",
+    "name": "Šroub kotevní patky clony M2,5",
+    "version": "0.2.0",
+    "path": "completation/030_sroub-kotevni-patky-clony-m2-5/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | zapuštěná hlava",
+      "Kyčel P | dřík M2.5"
+    ]
+  },
+  {
+    "i": "030",
+    "k": "spolecna",
+    "name": "Šroub kotevní patky clony M2,5",
+    "version": "0.2.0",
+    "path": "completation/030_sroub-kotevni-patky-clony-m2-5/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | zapuštěná hlava.001",
+      "Kyčel P | dřík M2.001"
+    ]
+  },
+  {
+    "i": "030",
+    "k": "spolecna",
+    "name": "Šroub kotevní patky clony M2,5",
+    "version": "0.2.0",
+    "path": "completation/030_sroub-kotevni-patky-clony-m2-5/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | zapuštěná hlava",
+      "Kyčel L | dřík M2.5"
+    ]
+  },
+  {
+    "i": "030",
+    "k": "spolecna",
+    "name": "Šroub kotevní patky clony M2,5",
+    "version": "0.2.0",
+    "path": "completation/030_sroub-kotevni-patky-clony-m2-5/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | zapuštěná hlava.001",
+      "Kyčel L | dřík M2.001"
+    ]
+  },
+  {
+    "i": "031",
+    "k": "spolecna",
+    "name": "Měkký lem čelní clony",
+    "version": "0.1.0",
+    "path": "completation/031_mekky-lem-celni-clony/archiv/0.1.0/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | měkký lem čelní clony"
+    ]
+  },
+  {
+    "i": "031",
+    "k": "spolecna",
+    "name": "Měkký lem čelní clony",
+    "version": "0.1.0",
+    "path": "completation/031_mekky-lem-celni-clony/archiv/0.1.0/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | měkký lem čelní clony"
+    ]
+  },
+  {
+    "i": "032",
+    "k": "spolecna",
+    "name": "Rotující překryv kolena",
+    "version": "0.1.0",
+    "path": "completation/032_rotujici-prekryv-kolena/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | rotující překryv"
+    ]
+  },
+  {
+    "i": "032",
+    "k": "spolecna",
+    "name": "Rotující překryv kolena",
+    "version": "0.1.0",
+    "path": "completation/032_rotujici-prekryv-kolena/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | rotující překryv"
+    ]
+  },
+  {
+    "i": "033",
+    "k": "spolecna",
+    "name": "Lepené prstencové sedlo překryvu",
+    "version": "0.1.0",
+    "path": "completation/033_lepene-prstencove-sedlo-prekryvu/archiv/0.1.0/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | lepené sedlo překryvu"
+    ]
+  },
+  {
+    "i": "033",
+    "k": "spolecna",
+    "name": "Lepené prstencové sedlo překryvu",
+    "version": "0.1.0",
+    "path": "completation/033_lepene-prstencove-sedlo-prekryvu/archiv/0.1.0/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | lepené sedlo překryvu"
+    ]
+  },
+  {
+    "i": "034",
+    "k": "kycel-60",
+    "name": "Zadní kapsa dorazu",
+    "version": "0.1.0",
+    "path": "completation/034_zadni-kapsa-dorazu/varianty/kycel-60/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | zadní kapsa",
+      "Kyčel P | vratný lem zadní kapsy",
+      "Kyčel P | přepážka zadní kapsy A",
+      "Kyčel P | spoj přepážky zadní kapsy A",
+      "Kyčel P | sedlo přepážky zadní kapsy A",
+      "Kyčel P | patka zadní kapsy A",
+      "Kyčel P | přepážka zadní kapsy B",
+      "Kyčel P | spoj přepážky zadní kapsy B",
+      "Kyčel P | sedlo přepážky zadní kapsy B",
+      "Kyčel P | patka zadní kapsy B"
+    ]
+  },
+  {
+    "i": "034",
+    "k": "kycel-60",
+    "name": "Zadní kapsa dorazu",
+    "version": "0.1.0",
+    "path": "completation/034_zadni-kapsa-dorazu/varianty/kycel-60/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | zadní kapsa",
+      "Kyčel L | vratný lem zadní kapsy",
+      "Kyčel L | přepážka zadní kapsy A",
+      "Kyčel L | spoj přepážky zadní kapsy A",
+      "Kyčel L | sedlo přepážky zadní kapsy A",
+      "Kyčel L | patka zadní kapsy A",
+      "Kyčel L | přepážka zadní kapsy B",
+      "Kyčel L | spoj přepážky zadní kapsy B",
+      "Kyčel L | sedlo přepážky zadní kapsy B",
+      "Kyčel L | patka zadní kapsy B"
+    ]
+  },
+  {
+    "i": "037",
+    "k": "spolecna",
+    "name": "Stírací břit přepážky",
+    "version": "0.1.0",
+    "path": "completation/037_stiraci-brit-prepazky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | stírací břit zadní kapsy A"
+    ]
+  },
+  {
+    "i": "037",
+    "k": "spolecna",
+    "name": "Stírací břit přepážky",
+    "version": "0.1.0",
+    "path": "completation/037_stiraci-brit-prepazky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | stírací břit zadní kapsy B"
+    ]
+  },
+  {
+    "i": "037",
+    "k": "spolecna",
+    "name": "Stírací břit přepážky",
+    "version": "0.1.0",
+    "path": "completation/037_stiraci-brit-prepazky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | stírací břit zadní kapsy A"
+    ]
+  },
+  {
+    "i": "037",
+    "k": "spolecna",
+    "name": "Stírací břit přepážky",
+    "version": "0.1.0",
+    "path": "completation/037_stiraci-brit-prepazky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | stírací břit zadní kapsy B"
+    ]
+  },
+  {
+    "i": "038",
+    "k": "spolecna",
+    "name": "Těsnění přepážky",
+    "version": "0.1.0",
+    "path": "completation/038_tesneni-prepazky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | těsnění zadní kapsy A"
+    ]
+  },
+  {
+    "i": "038",
+    "k": "spolecna",
+    "name": "Těsnění přepážky",
+    "version": "0.1.0",
+    "path": "completation/038_tesneni-prepazky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | těsnění zadní kapsy B"
+    ]
+  },
+  {
+    "i": "038",
+    "k": "spolecna",
+    "name": "Těsnění přepážky",
+    "version": "0.1.0",
+    "path": "completation/038_tesneni-prepazky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | těsnění zadní kapsy A"
+    ]
+  },
+  {
+    "i": "038",
+    "k": "spolecna",
+    "name": "Těsnění přepážky",
+    "version": "0.1.0",
+    "path": "completation/038_tesneni-prepazky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | těsnění zadní kapsy B"
+    ]
+  },
+  {
+    "i": "041",
+    "k": "spolecna",
+    "name": "Vnitřní film zadní kapsy",
+    "version": "0.1.0",
+    "path": "completation/041_vnitrni-film-zadni-kapsy/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | vnitřní film zadní kapsy A"
+    ]
+  },
+  {
+    "i": "041",
+    "k": "spolecna",
+    "name": "Vnitřní film zadní kapsy",
+    "version": "0.1.0",
+    "path": "completation/041_vnitrni-film-zadni-kapsy/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | vnitřní film zadní kapsy B"
+    ]
+  },
+  {
+    "i": "041",
+    "k": "spolecna",
+    "name": "Vnitřní film zadní kapsy",
+    "version": "0.1.0",
+    "path": "completation/041_vnitrni-film-zadni-kapsy/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | vnitřní film zadní kapsy A"
+    ]
+  },
+  {
+    "i": "041",
+    "k": "spolecna",
+    "name": "Vnitřní film zadní kapsy",
+    "version": "0.1.0",
+    "path": "completation/041_vnitrni-film-zadni-kapsy/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | vnitřní film zadní kapsy B"
+    ]
+  },
+  {
+    "i": "042",
+    "k": "spolecna",
+    "name": "Měkká pata zadní kapsy",
+    "version": "0.1.0",
+    "path": "completation/042_mekka-pata-zadni-kapsy/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | měkká pata zadní kapsy B"
+    ]
+  },
+  {
+    "i": "042",
+    "k": "spolecna",
+    "name": "Měkká pata zadní kapsy",
+    "version": "0.1.0",
+    "path": "completation/042_mekka-pata-zadni-kapsy/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | měkká pata zadní kapsy B"
+    ]
+  },
+  {
+    "i": "044",
+    "k": "spolecna",
+    "name": "Film vnější patky",
+    "version": "0.1.0",
+    "path": "completation/044_film-vnejsi-patky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | film zadní kapsy A"
+    ]
+  },
+  {
+    "i": "044",
+    "k": "spolecna",
+    "name": "Film vnější patky",
+    "version": "0.1.0",
+    "path": "completation/044_film-vnejsi-patky/model.blend",
+    "side": "X+",
+    "source": [
+      "Kyčel P | film zadní kapsy B"
+    ]
+  },
+  {
+    "i": "044",
+    "k": "spolecna",
+    "name": "Film vnější patky",
+    "version": "0.1.0",
+    "path": "completation/044_film-vnejsi-patky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | film zadní kapsy A"
+    ]
+  },
+  {
+    "i": "044",
+    "k": "spolecna",
+    "name": "Film vnější patky",
+    "version": "0.1.0",
+    "path": "completation/044_film-vnejsi-patky/model.blend",
+    "side": "X−",
+    "source": [
+      "Kyčel L | film zadní kapsy B"
+    ]
+  },
+  {
+    "i": "045",
+    "k": "kycel-prava",
+    "name": "Nosný přípoj kyčle k pánvi",
+    "version": "0.1.0",
+    "path": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-prava/model.blend",
+    "side": "X+",
+    "source": [
+      "A | napojení na tuhou pánevní výztuhu"
+    ]
+  },
+  {
+    "i": "045",
+    "k": "kycel-leva",
+    "name": "Nosný přípoj kyčle k pánvi",
+    "version": "0.1.0",
+    "path": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-leva/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | A | napojení na tuhou pánevní výztuhu"
+    ]
+  },
+  {
+    "i": "046",
+    "k": "spolecna",
+    "name": "Závitová příložka pánevního přípoje",
+    "version": "0.1.0",
+    "path": "completation/046_zavitova-prilozka-panevniho-pripoje/model.blend",
+    "side": "X+",
+    "source": [
+      "FIT X+ | závitová příložka"
+    ]
+  },
+  {
+    "i": "046",
+    "k": "spolecna",
+    "name": "Závitová příložka pánevního přípoje",
+    "version": "0.1.0",
+    "path": "completation/046_zavitova-prilozka-panevniho-pripoje/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | závitová příložka"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "FIT X+ | M4 dřík 25-923",
+      "FIT X+ | M4 hlava 25-923"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "FIT X+ | M4 dřík 25-933",
+      "FIT X+ | M4 hlava 25-933"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "FIT X+ | M4 dřík 39-923",
+      "FIT X+ | M4 hlava 39-923"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X+",
+    "source": [
+      "FIT X+ | M4 dřík 39-933",
+      "FIT X+ | M4 hlava 39-933"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | M4 dřík 25-923",
+      "FIT X− | M4 hlava 25-923"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | M4 dřík 25-933",
+      "FIT X− | M4 hlava 25-933"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | M4 dřík 39-923",
+      "FIT X− | M4 hlava 39-923"
+    ]
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "version": "0.1.0",
+    "path": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "side": "X−",
+    "source": [
+      "FIT X− | M4 dřík 39-933",
+      "FIT X− | M4 hlava 39-933"
+    ]
+  }
+]

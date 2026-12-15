@@ -1,0 +1,264 @@
+[
+  {
+    "i": "048",
+    "k": "kycel-prava",
+    "file": "completation/048_celni-clona-kycelniho-dorazu/varianty/kycel-prava/model.blend",
+    "size": [
+      13.79998779296875,
+      135.0,
+      133.65850830078125
+    ],
+    "vol_cm3": 29.22529411315918,
+    "example": [
+      "Kyčel P | vnitřní clona"
+    ],
+    "center": [
+      266.8999938964844,
+      37.500003814697266,
+      925.1707763671875
+    ],
+    "side": "X+",
+    "origin": [
+      259.0,
+      32.0,
+      930.0000610351562
+    ],
+    "u_minmax": [
+      1.0,
+      14.79998779296875
+    ],
+    "r_minmax": [
+      38.99857711791992,
+      73.00005340576172
+    ],
+    "name": "Čelní clona kyčelního dorazu",
+    "role": "clona",
+    "info": "Tělová clona se dvěma sedly pro šrouby do nalepených patek. Před vyjmutím povolit obě kotevní pozice."
+  },
+  {
+    "i": "048",
+    "k": "kycel-leva",
+    "file": "completation/048_celni-clona-kycelniho-dorazu/varianty/kycel-leva/model.blend",
+    "size": [
+      13.79998779296875,
+      135.0,
+      133.65850830078125
+    ],
+    "vol_cm3": 29.225465774536133,
+    "example": [
+      "Kyčel L | vnitřní clona"
+    ],
+    "center": [
+      -258.8999938964844,
+      37.49993133544922,
+      925.1707763671875
+    ],
+    "side": "X−",
+    "origin": [
+      -250.99998474121094,
+      31.99993133544922,
+      930.0000610351562
+    ],
+    "u_minmax": [
+      1.000030517578125,
+      14.800003051757812
+    ],
+    "r_minmax": [
+      38.99856948852539,
+      73.00005340576172
+    ],
+    "name": "Čelní clona kyčelního dorazu",
+    "role": "clona",
+    "info": "Tělová clona se dvěma sedly pro šrouby do nalepených patek. Před vyjmutím povolit obě kotevní pozice."
+  },
+  {
+    "i": "034",
+    "k": "kycel-60",
+    "file": "completation/034_zadni-kapsa-dorazu/varianty/kycel-60/model.blend",
+    "size": [
+      15.199999999999989,
+      61.408211437358,
+      88.17102782280631
+    ],
+    "vol_cm3": 3.749061058595257,
+    "example": [
+      "Kyčel P | zadní kapsa",
+      "Kyčel P | vratný lem zadní kapsy",
+      "Kyčel P | přepážka zadní kapsy A",
+      "Kyčel P | spoj přepážky zadní kapsy A",
+      "Kyčel P | sedlo přepážky zadní kapsy A",
+      "Kyčel P | patka zadní kapsy A",
+      "Kyčel P | přepážka zadní kapsy B",
+      "Kyčel P | spoj přepážky zadní kapsy B",
+      "Kyčel P | sedlo přepážky zadní kapsy B",
+      "Kyčel P | patka zadní kapsy B"
+    ],
+    "center": [
+      272.9,
+      76.89547652067289,
+      901.5730537726686
+    ],
+    "side": "X+",
+    "origin": [
+      259.0,
+      32.0,
+      930.0000610351562
+    ],
+    "u_minmax": [
+      6.300000000000011,
+      21.5
+    ],
+    "r_minmax": [
+      39.59999999999996,
+      75.60000000000005
+    ],
+    "name": "Zadní kapsa dorazu",
+    "role": "clona",
+    "info": "Zadní sektorová stěna přes dráhu 90° včetně bočního přesahu, R60,55 až 75,6. Navazuje na pevné přepážky včetně jejich lepených okrajů."
+  },
+  {
+    "i": "045",
+    "k": "kycel-prava",
+    "file": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-prava/model.blend",
+    "size": [
+      67.99998474121094,
+      160.00001525878906,
+      210.57965087890625
+    ],
+    "vol_cm3": 97.08650207519531,
+    "example": [
+      "A | napojení na tuhou pánevní výztuhu"
+    ],
+    "center": [
+      264.0,
+      49.00000762939453,
+      967.710205078125
+    ],
+    "side": "X+",
+    "origin": [
+      259.0,
+      32.0,
+      930.0000610351562
+    ],
+    "u_minmax": [
+      -29.0,
+      39.0
+    ],
+    "r_minmax": [
+      29.999948501586914,
+      172.7946319580078
+    ],
+    "name": "Nosný přípoj kyčle k pánvi",
+    "role": "nosník",
+    "info": "Pevný nosič kroužku Ø105, víka Ø73,5 a kloubových dorazů. Čtyři boční průchody přenášejí svěr do pánevního oblouku."
+  },
+  {
+    "i": "045",
+    "k": "kycel-leva",
+    "file": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-leva/model.blend",
+    "size": [
+      68.0,
+      160.0,
+      210.57965087890625
+    ],
+    "vol_cm3": 97.08658599853516,
+    "example": [
+      "FIT X− | A | napojení na tuhou pánevní výztuhu"
+    ],
+    "center": [
+      -256.0,
+      48.99992370605469,
+      967.710205078125
+    ],
+    "side": "X−",
+    "origin": [
+      -250.99998474121094,
+      31.99993133544922,
+      930.0000610351562
+    ],
+    "u_minmax": [
+      -29.0,
+      39.00001525878906
+    ],
+    "r_minmax": [
+      29.99994659423828,
+      172.79461669921875
+    ],
+    "name": "Nosný přípoj kyčle k pánvi",
+    "role": "nosník",
+    "info": "Pevný nosič kroužku Ø105, víka Ø73,5 a kloubových dorazů. Čtyři boční průchody přenášejí svěr do pánevního oblouku."
+  },
+  {
+    "i": "046",
+    "k": "spolecna",
+    "file": "completation/046_zavitova-prilozka-panevniho-pripoje/model.blend",
+    "size": [
+      3.5,
+      28.000001907348633,
+      20.0
+    ],
+    "vol_cm3": 1.7849628925323486,
+    "example": [
+      "FIT X+ | závitová příložka"
+    ],
+    "center": [
+      263.25,
+      32.000003814697266,
+      1034.0
+    ],
+    "side": "X+",
+    "origin": [
+      259.0,
+      32.0,
+      930.0000610351562
+    ],
+    "u_minmax": [
+      2.5,
+      6.0
+    ],
+    "r_minmax": [
+      95.03677368164062,
+      114.85636901855469
+    ],
+    "name": "Závitová příložka pánevního přípoje",
+    "role": "deska",
+    "info": "Čtyři osy v rastru 14 × 10 mm. V modelu příložky jsou hladké díry Ø4,0 mm. Funkční M4 vyžaduje změnu otvoru nebo vhodnou vložku."
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "file": "completation/047_sroub-pripoje-panevniho-oblouku-m4/model.blend",
+    "size": [
+      19.5,
+      7.000001907348633,
+      7.0
+    ],
+    "vol_cm3": 0.3066765367984772,
+    "example": [
+      "FIT X+ | M4 dřík 25-923",
+      "FIT X+ | M4 hlava 25-923"
+    ],
+    "center": [
+      271.25,
+      25.0,
+      1029.0
+    ],
+    "side": "X+",
+    "origin": [
+      259.0,
+      32.0,
+      930.0000610351562
+    ],
+    "u_minmax": [
+      2.5,
+      22.0
+    ],
+    "r_minmax": [
+      95.75614166259766,
+      102.73868560791016
+    ],
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "role": "šroub",
+    "info": "Čtyři boční pozice na jeden přípoj 045/046. Zdrojová osová délka dříku 15,5 mm, jeho hladká obálka Ø3,8 mm. Hlava Ø7 × 4 mm, imbus AF3."
+  }
+]

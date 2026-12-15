@@ -4,7 +4,7 @@ Samostatná mechanická sestava v životní velikosti. Uživatel se opírá o za
 
 ![Předek, zadní nosná cesta, rozpad a servis](rozpad.png)
 
-[Blender sestavy](sestava.blend) · [Kusovník a odkazy na výkresy](kusovnik.md) · [Strojový kusovník](composer.json) · [Montážní návod PDF](manual.pdf) · [Montážní postup](manual.md) · [Matice všech spojů](../../../cast_study/uchyceni-trupu/0.1.0/matice.md) · [Měření a otevřená místa](../../../cast_study/uchyceni-trupu/0.1.0/README.md).
+[Blender sestavy](sestava.blend) · [Kusovník a odkazy na výkresy](kusovnik.md) · [Strojový kusovník](composer.json) · [Montážní návod PDF](manual.pdf) · [Montážní postup](manual.md) · [Matice všech spojů](../../../case_study/uchyceni-trupu/0.1.0/matice.md) · [Měření a otevřená místa](../../../case_study/uchyceni-trupu/0.1.0/README.md).
 
 Na vybraném ovladači **006 | ovládání montáže** mění vlastnost **Rozpad** vzdálenost skupin. **Trup otevřít** rozpojí oba horní pásy, **Bederní pás otevřít** uvolní dolní zapnutí a **Vyjmout bederní výstelky** ukáže servis zadní opěrky. Koncové polohy byly porovnány s hlavním modelem. Kolekce **REF | obě rozhraní sestavy 005** obsahuje dvanáct montážních referencí mimo kusovník. Zapíná se ikonou monitoru v Outlineru.
 

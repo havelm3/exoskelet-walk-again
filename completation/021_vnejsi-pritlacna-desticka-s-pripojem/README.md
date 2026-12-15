@@ -1,6 +1,6 @@
 # ART021 · Vnější přítlačná destička s přípojem
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Dva M4 na nosném uchu a čtyři M2 na destičku. Kapsa Ø3,50 přijímá kolík 020, nominální rezerva k jejímu dnu 0,35. Přípoj přizpůsoben skutečné čelisti.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Dva M4 na nosném uchu a čtyři M2 na destičku. Kapsa Ø3,50 přijímá kolík 020, nominální rezerva k jejímu dnu 0,35. Přípoj přizpůsoben skutečné čelisti.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

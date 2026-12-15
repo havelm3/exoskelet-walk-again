@@ -1,0 +1,61 @@
+﻿poloha;stanice;okolí;vzdálenost mm
+stoj;podkolenní;Holeň | zadní díl pláště;10.906
+stoj;podkolenní;Holeň | odnímatelné přední víko;3.127
+stoj;podkolenní;Holenní spojka X+ | koleno ke kotníku;24.968
+stoj;podkolenní;Kanál 03 | vedení holeně | základ;36.941
+stoj;podkolenní;Kanál 03 | vedení holeně | víko;36.289
+stoj;podkolenní;Signál 03 | vedení holeně;38.636
+stoj;lýtková;Holeň | zadní díl pláště;4.612
+stoj;lýtková;Holeň | odnímatelné přední víko;3.454
+stoj;lýtková;Holenní spojka X+ | koleno ke kotníku;16.006
+stoj;lýtková;Kanál 03 | vedení holeně | základ;30.706
+stoj;lýtková;Kanál 03 | vedení holeně | víko;30.147
+stoj;lýtková;Signál 03 | vedení holeně;32.507
+pohyb 55°/64°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;43.981
+pohyb 55°/64°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.079
+pohyb 47.75°/56°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;43.979
+pohyb 47.75°/56°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.074
+pohyb 40.5°/48°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;43.984
+pohyb 40.5°/48°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.074
+pohyb 33.25°/40°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;43.993
+pohyb 33.25°/40°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.079
+pohyb 26°/32°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;44.006
+pohyb 26°/32°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.088
+pohyb 19.5°/24°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;44.008
+pohyb 19.5°/24°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.102
+pohyb 13°/16°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;43.999
+pohyb 13°/16°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.096
+pohyb 6.5°/8°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;43.985
+pohyb 6.5°/8°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.084
+pohyb 0°/0°;podkolenní;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;43.979
+pohyb 0°/0°;lýtková;kolenní sestava / Koleno IKO | IKO pevný vnější kroužek;138.076
+kotník 0/-10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 0/-10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 0/0°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 0/0°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 0/10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 0/10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 1/-10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 1/-10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 1/0°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 1/0°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 1/10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 1/10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 2/-10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 2/-10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 2/0°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 2/0°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 2/10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 2/10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 3/-10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 3/-10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 3/0°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 3/0°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 3/10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 3/10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 4/-10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 4/-10°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 4/0°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 4/0°;lýtková;svislá mez k oblasti kotníku;76.317
+kotník 4/10°;podkolenní;svislá mez k oblasti kotníku;173.903
+kotník 4/10°;lýtková;svislá mez k oblasti kotníku;76.317

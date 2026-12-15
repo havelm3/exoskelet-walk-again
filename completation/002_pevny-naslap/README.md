@@ -2,7 +2,7 @@
 
 **[Výrobní soubory obou nášlapů s úchytem](manufactory/README.md)** · [Pravý díl zblízka](manufactory/varianty/47-prava/0.1.0.1/naslap-s-uchytem.png) · [Levý díl zblízka](manufactory/varianty/47-leva/0.1.0.1/naslap-s-uchytem.png)
 
-Jednodílná patní miska pro projektovou obuv EU 47 nese plošku pod chodidlem a boční stojinu s dosedacím čelem. Vydání **0.1.0** přebírá přesný díl ze [studie 0.2.0](../../cast_study/patni-misky-eu47/0.2.0/README.md). Je schválený pro digitální zástavbu s průchodem bočnicí ze [studie 0.6.0](../../cast_study/patni-misky-eu47/0.6.0/README.md). První výrobní revize **0.1.0.1** je jednodílný rozměrový vzorek. Hlavní sestava má nadále vlastní původní chodidlové díly.
+Jednodílná patní miska pro projektovou obuv EU 47 nese plošku pod chodidlem a boční stojinu s dosedacím čelem. Vydání **0.1.0** přebírá přesný díl ze [studie 0.2.0](../../case_study/patni-misky-eu47/0.2.0/README.md). Je schválený pro digitální zástavbu s průchodem bočnicí ze [studie 0.6.0](../../case_study/patni-misky-eu47/0.6.0/README.md). První výrobní revize **0.1.0.1** je jednodílný rozměrový vzorek. Hlavní sestava má nadále vlastní původní chodidlové díly.
 
 | Varianta | Výkres a umístění | Výrobní data a ověření |
 |---|---|---|

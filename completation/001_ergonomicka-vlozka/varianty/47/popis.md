@@ -20,7 +20,7 @@ Pro délku jsme převzali 316 mm před zastřižením z české nabídky vložky
 
 ## Zástavba vůči hlavnímu modelu
 
-Měření vychází z vyhodnocených sítí X+ v [hlavním Blenderu](../../../../design/osazena-strana.blend). V místních souřadnicích nosiče jsme sjednotili střed paty s X = −54 mm, zadní hranou senzorové vložky Y = +48 mm a rovinou spodku Z = −42,6 mm. Jde o pevnou prostorovou registraci. Pružné přizpůsobení špičky stoupajícímu dnu boty jsme nesimulovali. Obrázek skládá skutečné projekce jednotlivých povrchů. Šedá opora je pod botou, oranžová senzorová vrstva uvnitř.
+Měření vychází z vyhodnocených sítí X+ v [hlavním Blenderu](../../../../design/hlavni-model/osazena-strana.blend). V místních souřadnicích nosiče jsme sjednotili střed paty s X = −54 mm, zadní hranou senzorové vložky Y = +48 mm a rovinou spodku Z = −42,6 mm. Jde o pevnou prostorovou registraci. Pružné přizpůsobení špičky stoupajícímu dnu boty jsme nesimulovali. Obrázek skládá skutečné projekce jednotlivých povrchů. Šedá opora je pod botou, oranžová senzorová vrstva uvnitř.
 
 | Pracovní díl hlavního modelu | Délka × šířka obálky | Přesah nové špičky před díl |
 |---|---:|---:|

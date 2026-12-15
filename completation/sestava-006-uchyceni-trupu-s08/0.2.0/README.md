@@ -4,7 +4,7 @@ V Blenderu otevři **006 | ovládání montáže**. Výchozí stav má všechny 
 
 [Model sestavy](sestava.blend) · [Rozpad a řezy spojů](rozpad.png) · [Montážní manuál PDF](manual.pdf) · [Text manuálu](manual.md).
 
-[Kusovník](kusovnik.md) · [Verze jednotlivých dílů](composer.json) · [Matice všech 149 pozic](../../../cast_study/uchyceni-trupu/0.2.0/matice.md) · [Kontroly geometrie a reprodukce](../../../cast_study/uchyceni-trupu/0.2.0/README.md).
+[Kusovník](kusovnik.md) · [Verze jednotlivých dílů](composer.json) · [Matice všech 149 pozic](../../../case_study/uchyceni-trupu/0.2.0/matice.md) · [Kontroly geometrie a reprodukce](../../../case_study/uchyceni-trupu/0.2.0/README.md).
 
 V této revizi mají šrouby zadní objímky skutečné závitové protikusy, kladky hlavové čepy s radiálními pojistkami a přední i boční výstelky tvarové zachycení. Před montáží rámu je třeba dořešit zejména svary, připojení kovových ramen k polymeru a funkční provedení švů a přezek. Zdrojem rozměrů trupu je hlavní figurína 170 cm. Toto vydání nedokládá individuální usazení ani únosnost. Ověřeno v CAD 12. 12. 2026.
 

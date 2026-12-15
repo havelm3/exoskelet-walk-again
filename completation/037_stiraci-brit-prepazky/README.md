@@ -1,6 +1,6 @@
 # ART037 · Stírací břit přepážky
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Stírací břit je v tvrdé přepážce zachycen T-kořenem. Krček má axiální šířku 2,70 a hlava 3,90; hlava zasahuje po R40,85.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Stírací břit je v tvrdé přepážce zachycen T-kořenem. Krček má axiální šířku 2,70 a hlava 3,90; hlava zasahuje po R40,85.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

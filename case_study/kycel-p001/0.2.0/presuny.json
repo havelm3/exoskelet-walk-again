@@ -1,0 +1,254 @@
+{
+  "Kyčel P | zadní kapsa": {
+    "i": "034",
+    "drive_geometry": "kycel",
+    "old_variant": "kycel-60",
+    "variant": "kycel-60",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | stírací břit zadní kapsy A": {
+    "i": "037",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | stírací břit zadní kapsy B": {
+    "i": "037",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | těsnění zadní kapsy A": {
+    "i": "038",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | těsnění zadní kapsy B": {
+    "i": "038",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | měkká pata zadní kapsy B": {
+    "i": "042",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | vnitřní film zadní kapsy A": {
+    "i": "041",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | vnitřní film zadní kapsy B": {
+    "i": "041",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | film zadní kapsy A": {
+    "i": "044",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | film zadní kapsy B": {
+    "i": "044",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | měkký lem čelní clony": {
+    "i": "031",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | lepené sedlo překryvu": {
+    "i": "033",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "Kyčel P | vnitřní clona": {
+    "i": "048",
+    "drive_geometry": "kycel",
+    "old_variant": "kycel-prava",
+    "variant": "kycel-prava",
+    "ver": "0.2.0"
+  },
+  "FIT X+ | závitová příložka": {
+    "i": "046",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X+ | M4 dřík 25-923": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X+ | M4 dřík 25-933": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X+ | M4 dřík 39-923": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X+ | M4 dřík 39-933": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | zadní kapsa": {
+    "i": "034",
+    "drive_geometry": "kycel",
+    "old_variant": "kycel-60",
+    "variant": "kycel-60-leva",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | stírací břit zadní kapsy A": {
+    "i": "037",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | stírací břit zadní kapsy B": {
+    "i": "037",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | těsnění zadní kapsy A": {
+    "i": "038",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | těsnění zadní kapsy B": {
+    "i": "038",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | měkká pata zadní kapsy B": {
+    "i": "042",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | vnitřní film zadní kapsy A": {
+    "i": "041",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | vnitřní film zadní kapsy B": {
+    "i": "041",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | film zadní kapsy A": {
+    "i": "044",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-b-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | film zadní kapsy B": {
+    "i": "044",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "konec-a-prava",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | měkký lem čelní clony": {
+    "i": "031",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | lepené sedlo překryvu": {
+    "i": "033",
+    "drive_geometry": "koleno",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "Kyčel L | vnitřní clona": {
+    "i": "048",
+    "drive_geometry": "kycel",
+    "old_variant": "kycel-leva",
+    "variant": "kycel-leva",
+    "ver": "0.2.0"
+  },
+  "FIT X− | závitová příložka": {
+    "i": "046",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X− | M4 dřík 25-923": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X− | M4 dřík 25-933": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X− | M4 dřík 39-923": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  },
+  "FIT X− | M4 dřík 39-933": {
+    "i": "047",
+    "drive_geometry": "kycel",
+    "old_variant": "spolecna",
+    "variant": "spolecna",
+    "ver": "0.2.0"
+  }
+}

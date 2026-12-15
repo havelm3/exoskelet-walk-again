@@ -30,6 +30,6 @@
 
 Známý dílčí součet obou kyčlí je **2972,67 g**. Zahrnuje dvě katalogová ložiska po 960 g a odhady z objemů CAD. Hmotnost dalších 26 kusů zůstává otevřená, zejména u lepicích filmů a elastomerů. Protikusy a hmotnost celých nohou jsou mimo tento součet.
 
-Cena ložisek podle projektového podkladu z 11. 12. 2026 je 576,61 GBP za kus, 1 153,22 GBP bez DPH za pár. Přesná cena obráběných, měkkých a lepených dílů i kompletního páru zůstává otevřená. [Snímek cenového soupisu 002](../../../cast_study/holen-p001/0.4.0/kusovnik.md) · [Katalogová položka IKO](../../023_zkrizene-lozisko-iko-crbf5515atuu/popis.md).
+Cena ložisek podle projektového podkladu z 11. 12. 2026 je 576,61 GBP za kus, 1 153,22 GBP bez DPH za pár. Přesná cena obráběných, měkkých a lepených dílů i kompletního páru zůstává otevřená. [Snímek cenového soupisu 002](../../../case_study/holen-p001/0.4.0/kusovnik.md) · [Katalogová položka IKO](../../023_zkrizene-lozisko-iko-crbf5515atuu/popis.md).
 
-[Strojově čitelný kusovník](composer.json) · [Zdrojové názvy všech pozic](../../../cast_study/kycel-p001/0.1.0/soupis.json).
+[Strojově čitelný kusovník](composer.json) · [Zdrojové názvy všech pozic](../../../case_study/kycel-p001/0.1.0/soupis.json).

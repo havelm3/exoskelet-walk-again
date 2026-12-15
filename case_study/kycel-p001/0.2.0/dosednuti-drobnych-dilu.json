@@ -1,0 +1,53 @@
+{
+  "sha256": "31616E4D826728E177505F9E677BE4373D22311923B4E9132160FB45F81D4981",
+  "rozpad": 0,
+  "kycel_stupne": 0,
+  "hlavy": [
+    {
+      "sroub": "Kyčel P | zapuštěná hlava",
+      "patka": "Kyčel P | patka závitové vložky",
+      "film": "Kyčel P | lepicí film patky",
+      "mezera_pod_hlavou_mm": 0.0,
+      "zasunuti_mm": 2.1,
+      "rezerva_ke_dnu_mm": 0.8,
+      "prekryv_cel_clony_a_patky_mm": 0.01,
+      "film_mm": 0.25,
+      "mezery_pod_filmem_mm": [
+        0.0,
+        0.0
+      ],
+      "prumer_pilotu_mm": [
+        2.082,
+        2.0999
+      ],
+      "zmena_polomeru_podel_osy_mm": 0.0,
+      "radialni_mezera_bok_sroubu_pilot_mm": [
+        -0.2089,
+        0.076
+      ]
+    },
+    {
+      "sroub": "Kyčel P | zapuštěná hlava.001",
+      "patka": "Kyčel P | patka závitové vložky.001",
+      "film": "Kyčel P | lepicí film patky.001",
+      "mezera_pod_hlavou_mm": 0.0,
+      "zasunuti_mm": 2.1,
+      "rezerva_ke_dnu_mm": 0.8,
+      "prekryv_cel_clony_a_patky_mm": 0.01,
+      "film_mm": 0.25,
+      "mezery_pod_filmem_mm": [
+        0.0,
+        0.0
+      ],
+      "prumer_pilotu_mm": [
+        2.082,
+        2.0999
+      ],
+      "zmena_polomeru_podel_osy_mm": 0.0,
+      "radialni_mezera_bok_sroubu_pilot_mm": [
+        -0.2089,
+        0.076
+      ]
+    }
+  ]
+}

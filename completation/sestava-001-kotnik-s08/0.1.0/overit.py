@@ -62,8 +62,8 @@ for tag,sg in [('X+',1),('X−',-1)]:
         assert hits==0 and md>0,(tag,i,hits,md)
         vals[i]={'poloh':count,'pruniku_povrchu_STL':hits,'dolni_mez_odstupu_X_mm':round(md,3)}
     result[tag]=vals
-files={str(p.relative_to(ROOT)):digest(p) for p in (SRC,ROOT/'product/michal-havelec-0.1.0/sestava.blend',ROOT/'design/osazena-strana.blend')}
-assert list(files.values())==['020FF3E2837A8B06E59D93DA7D275E117E60AC356AD4EE3D242389673412C685','707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE','FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92']
+files={str(p.relative_to(ROOT)):digest(p) for p in (SRC,ROOT/'product/michal-havelec-0.1.0/sestava.blend',ROOT/'design/hlavni-model/osazena-strana.blend')}
+assert list(files.values())==['020FF3E2837A8B06E59D93DA7D275E117E60AC356AD4EE3D242389673412C685','707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE','E75333A885A45A74022A6976522A6E361B3B9F1C76CC518A3C48954F5A842DE6']
 r=dict(otevrene_modely=sumfiles,ks_v_sestave=counts,cep_a_matice_proti_skenu=result,sha256=files)
 (HERE/'overeni.json').write_text(json.dumps(r,indent=2,ensure_ascii=False),encoding='utf8')
 print(json.dumps(r,ensure_ascii=True))

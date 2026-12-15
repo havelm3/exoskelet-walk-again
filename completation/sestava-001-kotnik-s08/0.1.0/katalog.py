@@ -3,7 +3,7 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 BASE=HERE.parent.parent
 ROOT=BASE.parent
-S08=ROOT/'cast_study/patni-misky-eu47/0.8.0'
+S08=ROOT/'case_study/patni-misky-eu47/0.8.0'
 SRC=S08/'prima-holen-p001.blend'
 REV='0.1.0';MREV='0.1.0.1'
 CAT={

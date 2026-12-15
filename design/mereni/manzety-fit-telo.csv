@@ -1,0 +1,267 @@
+﻿scénář;stanice;sklon °;varianta;vrstva;nejmenší vzorek mm;vrcholy pod povrchem;vrcholy celkem;křížení povrchů
+stoj;horní;0;tvarovaná;výstelka;2.8;0;7602;0
+stoj;horní;0;tvarovaná;textilní nosný;6.798;0;4026;0
+stoj;horní;0;tvarovaná;překrytí;8.35;0;266;0
+stoj;horní;0;tvarovaná;hladká;6.88;0;944;0
+stoj;horní;0;tvarovaná;vnější;8.4;0;2255;0
+stoj;horní;14;tvarovaná;výstelka;2.8;0;7602;0
+stoj;horní;14;tvarovaná;textilní nosný;6.793;0;4026;0
+stoj;horní;14;tvarovaná;překrytí;8.348;0;266;0
+stoj;horní;14;tvarovaná;hladká;6.877;0;944;0
+stoj;horní;14;tvarovaná;vnější;8.4;0;2259;0
+stoj;horní;29;tvarovaná;výstelka;2.795;0;7602;0
+stoj;horní;29;tvarovaná;textilní nosný;6.792;0;4026;0
+stoj;horní;29;tvarovaná;překrytí;8.35;0;266;0
+stoj;horní;29;tvarovaná;hladká;6.878;0;949;0
+stoj;horní;29;tvarovaná;vnější;8.4;0;2278;0
+stoj;dolní;0;tvarovaná;výstelka;2.796;0;7602;0
+stoj;dolní;0;tvarovaná;textilní nosný;4.799;0;4026;0
+stoj;dolní;0;tvarovaná;překrytí;8.338;0;266;0
+stoj;dolní;0;tvarovaná;hladká;6.88;0;944;0
+stoj;dolní;0;tvarovaná;vnější;6.4;0;2258;0
+stoj;dolní;14;tvarovaná;výstelka;2.794;0;7602;0
+stoj;dolní;14;tvarovaná;textilní nosný;4.798;0;4026;0
+stoj;dolní;14;tvarovaná;překrytí;8.329;0;266;0
+stoj;dolní;14;tvarovaná;hladká;6.879;0;944;0
+stoj;dolní;14;tvarovaná;vnější;6.4;0;2261;0
+stoj;dolní;29;tvarovaná;výstelka;2.795;0;7602;0
+stoj;dolní;29;tvarovaná;textilní nosný;4.798;0;4026;0
+stoj;dolní;29;tvarovaná;překrytí;8.334;0;266;0
+stoj;dolní;29;tvarovaná;hladká;6.879;0;947;0
+stoj;dolní;29;tvarovaná;vnější;6.4;0;2295;0
+stoj;horní;29;původní;výstelka;-32.098;365;390;1
+stoj;horní;29;původní;textilní nosný;-31.321;700;776;1
+stoj;horní;29;původní;hladká;-15.573;365;729;1
+stoj;horní;29;původní;vnější;-8.779;633;1822;1
+stoj;dolní;0;původní;výstelka;-26.666;390;390;0
+stoj;dolní;0;původní;textilní nosný;-26.005;776;776;0
+stoj;dolní;0;původní;hladká;-16.951;729;729;0
+stoj;dolní;0;původní;vnější;-9.283;1076;1530;1
+mezifáze;horní;0;tvarovaná;výstelka;2.8;0;7602;0
+mezifáze;horní;0;tvarovaná;textilní nosný;6.798;0;4026;0
+mezifáze;horní;0;tvarovaná;překrytí;8.35;0;266;0
+mezifáze;horní;0;tvarovaná;hladká;6.88;0;944;0
+mezifáze;horní;0;tvarovaná;vnější;8.4;0;2255;0
+mezifáze;horní;14;tvarovaná;výstelka;2.8;0;7602;0
+mezifáze;horní;14;tvarovaná;textilní nosný;6.793;0;4026;0
+mezifáze;horní;14;tvarovaná;překrytí;8.348;0;266;0
+mezifáze;horní;14;tvarovaná;hladká;6.877;0;944;0
+mezifáze;horní;14;tvarovaná;vnější;8.4;0;2259;0
+mezifáze;horní;29;tvarovaná;výstelka;2.795;0;7602;0
+mezifáze;horní;29;tvarovaná;textilní nosný;6.792;0;4026;0
+mezifáze;horní;29;tvarovaná;překrytí;8.35;0;266;0
+mezifáze;horní;29;tvarovaná;hladká;6.878;0;949;0
+mezifáze;horní;29;tvarovaná;vnější;8.4;0;2278;0
+mezifáze;dolní;0;tvarovaná;výstelka;2.796;0;7602;0
+mezifáze;dolní;0;tvarovaná;textilní nosný;4.799;0;4026;0
+mezifáze;dolní;0;tvarovaná;překrytí;8.338;0;266;0
+mezifáze;dolní;0;tvarovaná;hladká;6.88;0;944;0
+mezifáze;dolní;0;tvarovaná;vnější;6.4;0;2258;0
+mezifáze;dolní;14;tvarovaná;výstelka;2.794;0;7602;0
+mezifáze;dolní;14;tvarovaná;textilní nosný;4.798;0;4026;0
+mezifáze;dolní;14;tvarovaná;překrytí;8.329;0;266;0
+mezifáze;dolní;14;tvarovaná;hladká;6.879;0;944;0
+mezifáze;dolní;14;tvarovaná;vnější;6.4;0;2261;0
+mezifáze;dolní;29;tvarovaná;výstelka;2.795;0;7602;0
+mezifáze;dolní;29;tvarovaná;textilní nosný;4.798;0;4026;0
+mezifáze;dolní;29;tvarovaná;překrytí;8.334;0;266;0
+mezifáze;dolní;29;tvarovaná;hladká;6.879;0;947;0
+mezifáze;dolní;29;tvarovaná;vnější;6.4;0;2295;0
+mezifáze;horní;29;původní;výstelka;-32.098;365;390;1
+mezifáze;horní;29;původní;textilní nosný;-31.321;700;776;1
+mezifáze;horní;29;původní;hladká;-15.573;365;729;1
+mezifáze;horní;29;původní;vnější;-8.779;633;1822;1
+mezifáze;dolní;0;původní;výstelka;-26.666;390;390;0
+mezifáze;dolní;0;původní;textilní nosný;-26.005;776;776;0
+mezifáze;dolní;0;původní;hladká;-16.951;729;729;0
+mezifáze;dolní;0;původní;vnější;-9.283;1076;1530;1
+hlubší;horní;0;tvarovaná;výstelka;1.676;0;7602;0
+hlubší;horní;0;tvarovaná;textilní nosný;6.798;0;4026;0
+hlubší;horní;0;tvarovaná;překrytí;8.35;0;266;0
+hlubší;horní;0;tvarovaná;hladká;6.88;0;944;0
+hlubší;horní;0;tvarovaná;vnější;8.4;0;2255;0
+hlubší;horní;14;tvarovaná;výstelka;2.8;0;7602;0
+hlubší;horní;14;tvarovaná;textilní nosný;6.793;0;4026;0
+hlubší;horní;14;tvarovaná;překrytí;8.348;0;266;0
+hlubší;horní;14;tvarovaná;hladká;6.877;0;944;0
+hlubší;horní;14;tvarovaná;vnější;8.4;0;2259;0
+hlubší;horní;29;tvarovaná;výstelka;2.795;0;7602;0
+hlubší;horní;29;tvarovaná;textilní nosný;6.792;0;4026;0
+hlubší;horní;29;tvarovaná;překrytí;8.35;0;266;0
+hlubší;horní;29;tvarovaná;hladká;6.879;0;949;0
+hlubší;horní;29;tvarovaná;vnější;8.4;0;2278;0
+hlubší;dolní;0;tvarovaná;výstelka;2.796;0;7602;0
+hlubší;dolní;0;tvarovaná;textilní nosný;4.799;0;4026;0
+hlubší;dolní;0;tvarovaná;překrytí;8.338;0;266;0
+hlubší;dolní;0;tvarovaná;hladká;6.88;0;944;0
+hlubší;dolní;0;tvarovaná;vnější;6.4;0;2258;0
+hlubší;dolní;14;tvarovaná;výstelka;2.794;0;7602;0
+hlubší;dolní;14;tvarovaná;textilní nosný;4.798;0;4026;0
+hlubší;dolní;14;tvarovaná;překrytí;8.329;0;266;0
+hlubší;dolní;14;tvarovaná;hladká;6.879;0;944;0
+hlubší;dolní;14;tvarovaná;vnější;6.4;0;2261;0
+hlubší;dolní;29;tvarovaná;výstelka;2.795;0;7602;0
+hlubší;dolní;29;tvarovaná;textilní nosný;4.798;0;4026;0
+hlubší;dolní;29;tvarovaná;překrytí;8.334;0;266;0
+hlubší;dolní;29;tvarovaná;hladká;6.879;0;947;0
+hlubší;dolní;29;tvarovaná;vnější;6.4;0;2295;0
+hlubší;horní;29;původní;výstelka;-32.098;365;390;1
+hlubší;horní;29;původní;textilní nosný;-31.321;700;776;1
+hlubší;horní;29;původní;hladká;-15.573;365;729;1
+hlubší;horní;29;původní;vnější;-8.779;633;1822;1
+hlubší;dolní;0;původní;výstelka;-26.665;390;390;0
+hlubší;dolní;0;původní;textilní nosný;-26.005;776;776;0
+hlubší;dolní;0;původní;hladká;-16.951;729;729;0
+hlubší;dolní;0;původní;vnější;-9.283;1076;1530;1
+oba obvody +20;horní;0;tvarovaná;výstelka;0.5;0;7602;0
+oba obvody +20;horní;0;tvarovaná;textilní nosný;4.458;0;4026;0
+oba obvody +20;horní;0;tvarovaná;překrytí;6.077;0;266;0
+oba obvody +20;horní;0;tvarovaná;hladká;4.423;0;944;0
+oba obvody +20;horní;0;tvarovaná;vnější;6.069;0;2255;0
+oba obvody +20;horní;14;tvarovaná;výstelka;-0.345;607;7602;1
+oba obvody +20;horní;14;tvarovaná;textilní nosný;3.652;0;4026;0
+oba obvody +20;horní;14;tvarovaná;překrytí;5.395;0;266;0
+oba obvody +20;horní;14;tvarovaná;hladká;4.212;0;944;0
+oba obvody +20;horní;14;tvarovaná;vnější;6.022;0;2259;0
+oba obvody +20;horní;29;tvarovaná;výstelka;-0.382;1334;7602;1
+oba obvody +20;horní;29;tvarovaná;textilní nosný;3.618;0;4026;0
+oba obvody +20;horní;29;tvarovaná;překrytí;5.169;0;266;0
+oba obvody +20;horní;29;tvarovaná;hladká;3.91;0;949;0
+oba obvody +20;horní;29;tvarovaná;vnější;5.939;0;2278;0
+oba obvody +20;dolní;0;tvarovaná;výstelka;-0.356;1823;7602;1
+oba obvody +20;dolní;0;tvarovaná;textilní nosný;1.644;0;4026;0
+oba obvody +20;dolní;0;tvarovaná;překrytí;5.203;0;266;0
+oba obvody +20;dolní;0;tvarovaná;hladká;3.744;0;944;0
+oba obvody +20;dolní;0;tvarovaná;vnější;3.244;0;2258;0
+oba obvody +20;dolní;14;tvarovaná;výstelka;-0.354;896;7602;1
+oba obvody +20;dolní;14;tvarovaná;textilní nosný;1.646;0;4026;0
+oba obvody +20;dolní;14;tvarovaná;překrytí;5.247;0;266;0
+oba obvody +20;dolní;14;tvarovaná;hladká;3.749;0;944;0
+oba obvody +20;dolní;14;tvarovaná;vnější;3.244;0;2261;0
+oba obvody +20;dolní;29;tvarovaná;výstelka;-0.353;591;7602;1
+oba obvody +20;dolní;29;tvarovaná;textilní nosný;1.647;0;4026;0
+oba obvody +20;dolní;29;tvarovaná;překrytí;5.566;0;266;0
+oba obvody +20;dolní;29;tvarovaná;hladká;3.752;0;947;0
+oba obvody +20;dolní;29;tvarovaná;vnější;3.246;0;2295;0
+oba obvody +20;horní;29;původní;výstelka;-35.278;390;390;0
+oba obvody +20;horní;29;původní;textilní nosný;-34.502;738;776;1
+oba obvody +20;horní;29;původní;hladká;-17.219;365;729;1
+oba obvody +20;horní;29;původní;vnější;-10.327;636;1822;1
+oba obvody +20;dolní;0;původní;výstelka;-29.711;390;390;0
+oba obvody +20;dolní;0;původní;textilní nosný;-29.132;776;776;0
+oba obvody +20;dolní;0;původní;hladká;-20.095;729;729;0
+oba obvody +20;dolní;0;původní;vnější;-12.427;1269;1530;1
+posun tibie 10;horní;0;tvarovaná;výstelka;-7.199;2104;7602;1
+posun tibie 10;horní;0;tvarovaná;textilní nosný;-3.199;638;4026;1
+posun tibie 10;horní;0;tvarovaná;překrytí;-1.649;215;266;1
+posun tibie 10;horní;0;tvarovaná;hladká;-0.776;76;944;1
+posun tibie 10;horní;0;tvarovaná;vnější;3.135;0;2255;0
+posun tibie 10;horní;14;tvarovaná;výstelka;-7.179;2069;7602;1
+posun tibie 10;horní;14;tvarovaná;textilní nosný;-3.191;608;4026;1
+posun tibie 10;horní;14;tvarovaná;překrytí;-1.638;209;266;1
+posun tibie 10;horní;14;tvarovaná;hladká;-1.165;83;944;1
+posun tibie 10;horní;14;tvarovaná;vnější;2.741;0;2259;0
+posun tibie 10;horní;29;tvarovaná;výstelka;-7.192;2069;7602;1
+posun tibie 10;horní;29;tvarovaná;textilní nosný;-3.192;595;4026;1
+posun tibie 10;horní;29;tvarovaná;překrytí;-1.638;209;266;1
+posun tibie 10;horní;29;tvarovaná;hladká;-1.689;140;949;1
+posun tibie 10;horní;29;tvarovaná;vnější;2.221;0;2278;0
+posun tibie 10;dolní;0;tvarovaná;výstelka;-7.108;1926;7602;1
+posun tibie 10;dolní;0;tvarovaná;textilní nosný;-3.14;536;4026;1
+posun tibie 10;dolní;0;tvarovaná;překrytí;-1.581;186;266;1
+posun tibie 10;dolní;0;tvarovaná;hladká;-0.548;52;944;1
+posun tibie 10;dolní;0;tvarovaná;vnější;3.356;0;2258;0
+posun tibie 10;dolní;14;tvarovaná;výstelka;-7.131;1874;7602;1
+posun tibie 10;dolní;14;tvarovaná;textilní nosný;-3.14;506;4026;1
+posun tibie 10;dolní;14;tvarovaná;překrytí;-1.59;181;266;1
+posun tibie 10;dolní;14;tvarovaná;hladká;-0.917;60;944;1
+posun tibie 10;dolní;14;tvarovaná;vnější;2.989;0;2261;0
+posun tibie 10;dolní;29;tvarovaná;výstelka;-7.096;1954;7602;1
+posun tibie 10;dolní;29;tvarovaná;textilní nosný;-3.117;494;4026;1
+posun tibie 10;dolní;29;tvarovaná;překrytí;-1.547;138;266;1
+posun tibie 10;dolní;29;tvarovaná;hladká;-1.642;112;947;1
+posun tibie 10;dolní;29;tvarovaná;vnější;2.268;0;2295;0
+posun tibie 10;horní;29;původní;výstelka;-41.851;339;390;1
+posun tibie 10;horní;29;původní;textilní nosný;-41.211;674;776;1
+posun tibie 10;horní;29;původní;hladká;-15.897;365;729;1
+posun tibie 10;horní;29;původní;vnější;-9.06;633;1822;1
+posun tibie 10;dolní;0;původní;výstelka;-35.19;390;390;0
+posun tibie 10;dolní;0;původní;textilní nosný;-35.841;776;776;0
+posun tibie 10;dolní;0;původní;hladká;-17.287;729;729;0
+posun tibie 10;dolní;0;původní;vnější;-9.568;1023;1530;1
+bérec +20;horní;0;tvarovaná;výstelka;-15.915;2633;7602;1
+bérec +20;horní;0;tvarovaná;textilní nosný;-11.963;1078;4026;1
+bérec +20;horní;0;tvarovaná;překrytí;-10.393;266;266;0
+bérec +20;horní;0;tvarovaná;hladká;-7.082;734;944;1
+bérec +20;horní;0;tvarovaná;vnější;-3.204;278;2255;1
+bérec +20;horní;14;tvarovaná;výstelka;-16.003;2571;7602;1
+bérec +20;horní;14;tvarovaná;textilní nosný;-12.068;1047;4026;1
+bérec +20;horní;14;tvarovaná;překrytí;-10.519;266;266;0
+bérec +20;horní;14;tvarovaná;hladká;-7.767;747;944;1
+bérec +20;horní;14;tvarovaná;vnější;-3.877;359;2259;1
+bérec +20;horní;29;tvarovaná;výstelka;-16.042;2536;7602;1
+bérec +20;horní;29;tvarovaná;textilní nosný;-12.044;1037;4026;1
+bérec +20;horní;29;tvarovaná;překrytí;-10.477;266;266;0
+bérec +20;horní;29;tvarovaná;hladká;-8.958;830;949;1
+bérec +20;horní;29;tvarovaná;vnější;-5.071;442;2278;1
+bérec +20;dolní;0;tvarovaná;výstelka;-14.458;2257;7602;1
+bérec +20;dolní;0;tvarovaná;textilní nosný;-10.494;875;4026;1
+bérec +20;dolní;0;tvarovaná;překrytí;-8.946;266;266;0
+bérec +20;dolní;0;tvarovaná;hladká;-5.655;524;944;1
+bérec +20;dolní;0;tvarovaná;vnější;-1.799;104;2258;1
+bérec +20;dolní;14;tvarovaná;výstelka;-14.493;2191;7602;1
+bérec +20;dolní;14;tvarovaná;textilní nosný;-10.5;841;4026;1
+bérec +20;dolní;14;tvarovaná;překrytí;-8.952;266;266;0
+bérec +20;dolní;14;tvarovaná;hladká;-6.066;550;944;1
+bérec +20;dolní;14;tvarovaná;vnější;-2.202;112;2261;1
+bérec +20;dolní;29;tvarovaná;výstelka;-14.088;2304;7602;1
+bérec +20;dolní;29;tvarovaná;textilní nosný;-10.175;865;4026;1
+bérec +20;dolní;29;tvarovaná;překrytí;-8.31;266;266;0
+bérec +20;dolní;29;tvarovaná;hladká;-7.769;565;947;1
+bérec +20;dolní;29;tvarovaná;vnější;-3.906;241;2295;1
+bérec +20;horní;29;původní;výstelka;-49.173;210;390;1
+bérec +20;horní;29;původní;textilní nosný;-49.5;515;776;1
+bérec +20;horní;29;původní;hladká;-15.448;365;729;1
+bérec +20;horní;29;původní;vnější;-8.671;593;1822;1
+bérec +20;dolní;0;původní;výstelka;-40.462;331;390;1
+bérec +20;dolní;0;původní;textilní nosný;-42.81;655;776;1
+bérec +20;dolní;0;původní;hladká;-15.674;662;729;1
+bérec +20;dolní;0;původní;vnější;-8.013;698;1530;1
+nezávislé pózy;horní;0;tvarovaná;výstelka;-76.621;1911;7602;1
+nezávislé pózy;horní;0;tvarovaná;textilní nosný;-78.175;1019;4026;1
+nezávislé pózy;horní;0;tvarovaná;překrytí;-78.14;266;266;0
+nezávislé pózy;horní;0;tvarovaná;hladká;-27.563;509;944;1
+nezávislé pózy;horní;0;tvarovaná;vnější;-25.99;621;2255;1
+nezávislé pózy;horní;14;tvarovaná;výstelka;-78.868;1999;7602;1
+nezávislé pózy;horní;14;tvarovaná;textilní nosný;-79.387;1050;4026;1
+nezávislé pózy;horní;14;tvarovaná;překrytí;-79.799;266;266;0
+nezávislé pózy;horní;14;tvarovaná;hladká;-28.955;535;944;1
+nezávislé pózy;horní;14;tvarovaná;vnější;-28.12;658;2259;1
+nezávislé pózy;horní;29;tvarovaná;výstelka;-78.898;2147;7602;1
+nezávislé pózy;horní;29;tvarovaná;textilní nosný;-79.397;1123;4026;1
+nezávislé pózy;horní;29;tvarovaná;překrytí;-78.141;266;266;0
+nezávislé pózy;horní;29;tvarovaná;hladká;-39.042;670;949;1
+nezávislé pózy;horní;29;tvarovaná;vnější;-38.208;754;2278;1
+nezávislé pózy;dolní;0;tvarovaná;výstelka;-52.238;2427;7602;1
+nezávislé pózy;dolní;0;tvarovaná;textilní nosný;-49.41;1208;4026;1
+nezávislé pózy;dolní;0;tvarovaná;překrytí;-47.443;266;266;0
+nezávislé pózy;dolní;0;tvarovaná;hladká;-24.621;917;944;1
+nezávislé pózy;dolní;0;tvarovaná;vnější;-21.619;895;2258;1
+nezávislé pózy;dolní;14;tvarovaná;výstelka;-47.41;2418;7602;1
+nezávislé pózy;dolní;14;tvarovaná;textilní nosný;-42.653;1178;4026;1
+nezávislé pózy;dolní;14;tvarovaná;překrytí;-40.133;266;266;0
+nezávislé pózy;dolní;14;tvarovaná;hladká;-26.678;906;944;1
+nezávislé pózy;dolní;14;tvarovaná;vnější;-23.643;941;2261;1
+nezávislé pózy;dolní;29;tvarovaná;výstelka;-39.643;2411;7602;1
+nezávislé pózy;dolní;29;tvarovaná;textilní nosný;-34.475;1185;4026;1
+nezávislé pózy;dolní;29;tvarovaná;překrytí;-31.757;266;266;0
+nezávislé pózy;dolní;29;tvarovaná;hladká;-28.779;901;947;1
+nezávislé pózy;dolní;29;tvarovaná;vnější;-25.681;1030;2295;1
+nezávislé pózy;horní;29;původní;výstelka;-59.623;118;390;1
+nezávislé pózy;horní;29;původní;textilní nosný;-66.599;331;776;1
+nezávislé pózy;horní;29;původní;hladká;31.456;0;729;0
+nezávislé pózy;horní;29;původní;vnější;36.969;0;1822;0
+nezávislé pózy;dolní;0;původní;výstelka;-55.136;180;390;1
+nezávislé pózy;dolní;0;původní;textilní nosný;-63.256;440;776;1
+nezávislé pózy;dolní;0;původní;hladká;-4.277;99;729;1
+nezávislé pózy;dolní;0;původní;vnější;2.938;0;1530;0

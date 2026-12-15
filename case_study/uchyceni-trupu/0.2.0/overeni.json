@@ -1,0 +1,1710 @@
+{
+  "spoje": [
+    {
+      "kind": "M4",
+      "positions": [
+        16,
+        14,
+        12
+      ],
+      "stack_mm": [
+        10.6,
+        0.8,
+        10.6
+      ],
+      "insertion_mm": 8.6,
+      "tip_to_open_exit_mm": 2.0,
+      "full_profile_mm": 7.25,
+      "radial_gap_min_mm": 0.05717462872811829,
+      "straight_pull_half_pitch_mm": -0.36405443688806427,
+      "unscrew_min_mm": 0.06063370378733568
+    },
+    {
+      "kind": "M4",
+      "positions": [
+        17,
+        14,
+        12
+      ],
+      "stack_mm": [
+        10.6,
+        0.8,
+        10.6
+      ],
+      "insertion_mm": 8.6,
+      "tip_to_open_exit_mm": 2.0,
+      "full_profile_mm": 7.25,
+      "radial_gap_min_mm": 0.05716469390838119,
+      "straight_pull_half_pitch_mm": -0.36405443688806427,
+      "unscrew_min_mm": 0.06060585993613321
+    },
+    {
+      "kind": "M4",
+      "positions": [
+        18,
+        15,
+        13
+      ],
+      "stack_mm": [
+        10.6,
+        0.8,
+        10.6
+      ],
+      "insertion_mm": 8.6,
+      "tip_to_open_exit_mm": 2.0,
+      "full_profile_mm": 7.25,
+      "radial_gap_min_mm": 0.05717462872811829,
+      "straight_pull_half_pitch_mm": -0.36405774849464323,
+      "unscrew_min_mm": 0.06063370378733568
+    },
+    {
+      "kind": "M4",
+      "positions": [
+        19,
+        15,
+        13
+      ],
+      "stack_mm": [
+        10.6,
+        0.8,
+        10.6
+      ],
+      "insertion_mm": 8.6,
+      "tip_to_open_exit_mm": 2.0,
+      "full_profile_mm": 7.25,
+      "radial_gap_min_mm": 0.057161382301802455,
+      "straight_pull_half_pitch_mm": -0.36405774849464323,
+      "unscrew_min_mm": 0.060602246235827995
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        4,
+        8
+      ],
+      "thread_protrusion_mm": 1.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.056929337405491776,
+      "no_rotation_half_pitch_mm": -0.4243925521176455
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        5,
+        9
+      ],
+      "thread_protrusion_mm": 1.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.056929691496158785,
+      "no_rotation_half_pitch_mm": -0.4243950304083657
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        6,
+        10
+      ],
+      "thread_protrusion_mm": 1.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.056929691496158785,
+      "no_rotation_half_pitch_mm": -0.4243933782145519
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        7,
+        11
+      ],
+      "thread_protrusion_mm": 1.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.056929691496158785,
+      "no_rotation_half_pitch_mm": -0.42439337821455236
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        100,
+        104
+      ],
+      "thread_protrusion_mm": 2.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.05153597928544129,
+      "no_rotation_half_pitch_mm": -0.36300399188877375
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        101,
+        105
+      ],
+      "thread_protrusion_mm": 2.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.05154197828113993,
+      "no_rotation_half_pitch_mm": -0.36298880161356784
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        102,
+        106
+      ],
+      "thread_protrusion_mm": 2.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.05154197828113993,
+      "no_rotation_half_pitch_mm": -0.36300399188877375
+    },
+    {
+      "kind": "matice",
+      "positions": [
+        103,
+        107
+      ],
+      "thread_protrusion_mm": 2.0,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.05152998028974243,
+      "no_rotation_half_pitch_mm": -0.36298880161356784
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        41,
+        33
+      ],
+      "tip_to_floor_mm": 1.000030517578125,
+      "engagement_mm": 5.0,
+      "full_profile_sample_mm": 3.87,
+      "radial_gap_min_mm": 0.059979341877975045,
+      "no_rotation_half_pitch_mm": -0.36406150923376157
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        42,
+        34
+      ],
+      "tip_to_floor_mm": 1.000030517578125,
+      "engagement_mm": 5.0,
+      "full_profile_sample_mm": 3.87,
+      "radial_gap_min_mm": 0.059967910967240856,
+      "no_rotation_half_pitch_mm": -0.36406150923376157
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        43,
+        35
+      ],
+      "tip_to_floor_mm": 1.0,
+      "engagement_mm": 5.0,
+      "full_profile_sample_mm": 3.87,
+      "radial_gap_min_mm": 0.05496267222248119,
+      "no_rotation_half_pitch_mm": -0.364061373824784
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        44,
+        35
+      ],
+      "tip_to_floor_mm": 1.0,
+      "engagement_mm": 5.0,
+      "full_profile_sample_mm": 3.87,
+      "radial_gap_min_mm": 0.054950507397639736,
+      "no_rotation_half_pitch_mm": -0.364019468063036
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        45,
+        36
+      ],
+      "tip_to_floor_mm": 1.0,
+      "engagement_mm": 5.0,
+      "full_profile_sample_mm": 3.87,
+      "radial_gap_min_mm": 0.054962221673412914,
+      "no_rotation_half_pitch_mm": -0.3640614189611098
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        46,
+        36
+      ],
+      "tip_to_floor_mm": 1.0,
+      "engagement_mm": 5.0,
+      "full_profile_sample_mm": 3.87,
+      "radial_gap_min_mm": 0.054950507397639514,
+      "no_rotation_half_pitch_mm": -0.364019468063036
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        74,
+        70
+      ],
+      "tip_to_floor_mm": 1.000030517578125,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.06291102666523729,
+      "no_rotation_half_pitch_mm": -0.36406150923376157
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        75,
+        71
+      ],
+      "tip_to_floor_mm": 1.000030517578125,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.06290957979550171,
+      "no_rotation_half_pitch_mm": -0.36406150923376157
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        76,
+        72
+      ],
+      "tip_to_floor_mm": 1.000030517578125,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.06291102666523729,
+      "no_rotation_half_pitch_mm": -0.36406150923376157
+    },
+    {
+      "kind": "patka-m4",
+      "positions": [
+        77,
+        73
+      ],
+      "tip_to_floor_mm": 1.000030517578125,
+      "engagement_mm": 4.0,
+      "full_profile_sample_mm": 2.87,
+      "radial_gap_min_mm": 0.06290957979550171,
+      "no_rotation_half_pitch_mm": -0.36406150923376157
+    },
+    {
+      "kind": "kladka",
+      "positions": [
+        122,
+        146,
+        118,
+        114,
+        115
+      ],
+      "cheek_width_mm": 12.39996337890625,
+      "roller_axial_free_mm": 0.7000274658203125,
+      "roller_radial_gap_mm": 0.099830950766854,
+      "clip_to_cheek_mm": 0.1900177001953125,
+      "mouth_max_width_mm": 2.4917427913475536,
+      "groove_diameter_mm": 3.077737402015294,
+      "clip_groove_axial_free_mm": 0.13
+    },
+    {
+      "kind": "kladka",
+      "positions": [
+        123,
+        147,
+        119,
+        114,
+        115
+      ],
+      "cheek_width_mm": 12.39996337890625,
+      "roller_axial_free_mm": 0.7000274658203125,
+      "roller_radial_gap_mm": 0.09983667246657246,
+      "clip_to_cheek_mm": 0.1900177001953125,
+      "mouth_max_width_mm": 2.4917427913475536,
+      "groove_diameter_mm": 3.0777340543034946,
+      "clip_groove_axial_free_mm": 0.13
+    },
+    {
+      "kind": "kladka",
+      "positions": [
+        124,
+        148,
+        120,
+        116,
+        117
+      ],
+      "cheek_width_mm": 12.39996337890625,
+      "roller_axial_free_mm": 0.7000274658203125,
+      "roller_radial_gap_mm": 0.09983667246657202,
+      "clip_to_cheek_mm": 0.1900177001953125,
+      "mouth_max_width_mm": 2.4917427913475536,
+      "groove_diameter_mm": 3.077737402015294,
+      "clip_groove_axial_free_mm": 0.13
+    },
+    {
+      "kind": "kladka",
+      "positions": [
+        125,
+        149,
+        121,
+        116,
+        117
+      ],
+      "cheek_width_mm": 12.39996337890625,
+      "roller_axial_free_mm": 0.7000274658203125,
+      "roller_radial_gap_mm": 0.09982904353361466,
+      "clip_to_cheek_mm": 0.1900177001953125,
+      "mouth_max_width_mm": 2.4917427913475536,
+      "groove_diameter_mm": 3.0777340543034946,
+      "clip_groove_axial_free_mm": 0.13
+    },
+    {
+      "kind": "predni",
+      "positions": [
+        78,
+        88,
+        84
+      ],
+      "head_diameter_mm": 5.833640014321697,
+      "throat_mm": 3.897263725247864,
+      "neck_mm": 3.1977129999616616,
+      "capture_radial_mm": 0.9681881445369163,
+      "cavity_radial_clearance_mm": 0.3409371091239439,
+      "head_to_floor_mm": 0.3899954989938337,
+      "remaining_foam_backing_mm": 0.7196010052474513,
+      "head_to_web_mm": 1.1255322261089766
+    },
+    {
+      "kind": "predni",
+      "positions": [
+        78,
+        90,
+        86
+      ],
+      "head_diameter_mm": 5.833747493303937,
+      "throat_mm": 3.897263445269045,
+      "neck_mm": 3.1977741480409625,
+      "capture_radial_mm": 0.9682420240174461,
+      "cavity_radial_clearance_mm": 0.34086073867421796,
+      "head_to_floor_mm": 0.3899957012548114,
+      "remaining_foam_backing_mm": 0.5993571426097368,
+      "head_to_web_mm": 0.9505195205442583
+    },
+    {
+      "kind": "predni",
+      "positions": [
+        79,
+        89,
+        85
+      ],
+      "head_diameter_mm": 5.8337108998706775,
+      "throat_mm": 3.8973444202851275,
+      "neck_mm": 3.1977847076076134,
+      "capture_radial_mm": 0.968183239792775,
+      "cavity_radial_clearance_mm": 0.3408904650113609,
+      "head_to_floor_mm": 0.3900046408493729,
+      "remaining_foam_backing_mm": 0.713772597511273,
+      "head_to_web_mm": 1.1174726025658543
+    },
+    {
+      "kind": "predni",
+      "positions": [
+        79,
+        91,
+        87
+      ],
+      "head_diameter_mm": 5.833754778911928,
+      "throat_mm": 3.89729428363132,
+      "neck_mm": 3.1977101846420672,
+      "capture_radial_mm": 0.968230247640304,
+      "cavity_radial_clearance_mm": 0.34087330301323426,
+      "head_to_floor_mm": 0.3900033676188528,
+      "remaining_foam_backing_mm": 0.6705252540282487,
+      "head_to_web_mm": 1.0438631268162482
+    },
+    {
+      "kind": "bok",
+      "positions": [
+        56,
+        54,
+        53
+      ],
+      "foam_radial_capture_mm": 1.0991097621869375,
+      "shell_radial_capture_mm": 1.0090771908022118,
+      "inner_skin_remaining_mm": 4.817220406933211
+    },
+    {
+      "kind": "bok",
+      "positions": [
+        57,
+        54,
+        53
+      ],
+      "foam_radial_capture_mm": 1.0991200382547528,
+      "shell_radial_capture_mm": 1.0091539299062116,
+      "inner_skin_remaining_mm": 5.65921217927953
+    },
+    {
+      "kind": "bok",
+      "positions": [
+        58,
+        55,
+        53
+      ],
+      "foam_radial_capture_mm": 1.0991034277545215,
+      "shell_radial_capture_mm": 1.0090240134188044,
+      "inner_skin_remaining_mm": 4.741717722345946
+    },
+    {
+      "kind": "bok",
+      "positions": [
+        59,
+        55,
+        53
+      ],
+      "foam_radial_capture_mm": 1.0991574159549242,
+      "shell_radial_capture_mm": 1.0091064527696858,
+      "inner_skin_remaining_mm": 5.504751031429715
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        80,
+        53
+      ],
+      "stack_mm": 3.338389283317156,
+      "stem_d_mm": 3.956383929069342,
+      "hole_d_mm": 4.396002037592024,
+      "inner_overlap_mm": 1.5985765727350953,
+      "outer_overlap_mm": 1.698495791647877
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        80,
+        84
+      ],
+      "stack_mm": 2.3092842037677883,
+      "stem_d_mm": 3.9564298726483664,
+      "hole_d_mm": 4.396091884219437,
+      "inner_overlap_mm": 2.4977272027451356,
+      "outer_overlap_mm": 2.5976622463517813
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        81,
+        53
+      ],
+      "stack_mm": 3.3095806884534795,
+      "stem_d_mm": 3.9563651322650917,
+      "hole_d_mm": 4.396043212587498,
+      "inner_overlap_mm": 1.5985333004368671,
+      "outer_overlap_mm": 1.6984464283563208
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        81,
+        85
+      ],
+      "stack_mm": 2.306152584909796,
+      "stem_d_mm": 3.9564345974950985,
+      "hole_d_mm": 4.396027237224286,
+      "inner_overlap_mm": 2.497794411864724,
+      "outer_overlap_mm": 2.597681652411685
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        82,
+        53
+      ],
+      "stack_mm": 3.305531974618134,
+      "stem_d_mm": 3.95642269390113,
+      "hole_d_mm": 4.3959572609419695,
+      "inner_overlap_mm": 1.5985828755681522,
+      "outer_overlap_mm": 1.6985050174791168
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        82,
+        86
+      ],
+      "stack_mm": 2.295904947040526,
+      "stem_d_mm": 3.956451441398701,
+      "hole_d_mm": 4.396034297031461,
+      "inner_overlap_mm": 2.4977385153768923,
+      "outer_overlap_mm": 2.59767144512056
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        83,
+        53
+      ],
+      "stack_mm": 3.2736319381747307,
+      "stem_d_mm": 3.9564003089954833,
+      "hole_d_mm": 4.396044162323063,
+      "inner_overlap_mm": 1.598555892096007,
+      "outer_overlap_mm": 1.6984731064778682
+    },
+    {
+      "kind": "kotva-pasu",
+      "positions": [
+        83,
+        87
+      ],
+      "stack_mm": 2.2938738311993347,
+      "stem_d_mm": 3.9564267948533245,
+      "hole_d_mm": 4.39594800884556,
+      "inner_overlap_mm": 2.4978022296604996,
+      "outer_overlap_mm": 2.597675566819757
+    }
+  ],
+  "pohyb": [
+    {
+      "open": 0.0,
+      "positions": [
+        78,
+        88
+      ],
+      "radial_clearance_mm": 0.34071326433587945,
+      "radial_capture_mm": 0.9679261808970536
+    },
+    {
+      "open": 0.0,
+      "positions": [
+        78,
+        90
+      ],
+      "radial_clearance_mm": 0.3407494938042328,
+      "radial_capture_mm": 0.967874690873743
+    },
+    {
+      "open": 0.0,
+      "positions": [
+        79,
+        89
+      ],
+      "radial_clearance_mm": 0.3406869975061446,
+      "radial_capture_mm": 0.9679632011446948
+    },
+    {
+      "open": 0.0,
+      "positions": [
+        79,
+        91
+      ],
+      "radial_clearance_mm": 0.34073246472448204,
+      "radial_capture_mm": 0.9679243741834362
+    },
+    {
+      "open": 0.25,
+      "positions": [
+        78,
+        88
+      ],
+      "radial_clearance_mm": 0.34071326433587945,
+      "radial_capture_mm": 0.9679262950131364
+    },
+    {
+      "open": 0.25,
+      "positions": [
+        78,
+        90
+      ],
+      "radial_clearance_mm": 0.34074686110779373,
+      "radial_capture_mm": 0.967874690873743
+    },
+    {
+      "open": 0.25,
+      "positions": [
+        79,
+        89
+      ],
+      "radial_clearance_mm": 0.34068785749848507,
+      "radial_capture_mm": 0.9679632011446977
+    },
+    {
+      "open": 0.25,
+      "positions": [
+        79,
+        91
+      ],
+      "radial_clearance_mm": 0.34073246472448204,
+      "radial_capture_mm": 0.9679210459426093
+    },
+    {
+      "open": 0.5,
+      "positions": [
+        78,
+        88
+      ],
+      "radial_clearance_mm": 0.34071326433587945,
+      "radial_capture_mm": 0.967924471061965
+    },
+    {
+      "open": 0.5,
+      "positions": [
+        78,
+        90
+      ],
+      "radial_clearance_mm": 0.34074686110779373,
+      "radial_capture_mm": 0.9678781555649774
+    },
+    {
+      "open": 0.5,
+      "positions": [
+        79,
+        89
+      ],
+      "radial_clearance_mm": 0.34068613751380505,
+      "radial_capture_mm": 0.9679632011446979
+    },
+    {
+      "open": 0.5,
+      "positions": [
+        79,
+        91
+      ],
+      "radial_clearance_mm": 0.3407292991901798,
+      "radial_capture_mm": 0.9679243741834362
+    },
+    {
+      "open": 0.75,
+      "positions": [
+        78,
+        88
+      ],
+      "radial_clearance_mm": 0.3407134011857522,
+      "radial_capture_mm": 0.967924471061965
+    },
+    {
+      "open": 0.75,
+      "positions": [
+        78,
+        90
+      ],
+      "radial_clearance_mm": 0.34074686110779373,
+      "radial_capture_mm": 0.9678746908737428
+    },
+    {
+      "open": 0.75,
+      "positions": [
+        79,
+        89
+      ],
+      "radial_clearance_mm": 0.3406878574984846,
+      "radial_capture_mm": 0.9679665710447916
+    },
+    {
+      "open": 0.75,
+      "positions": [
+        79,
+        91
+      ],
+      "radial_clearance_mm": 0.3407292991901798,
+      "radial_capture_mm": 0.9679177177017761
+    },
+    {
+      "open": 1.0,
+      "positions": [
+        78,
+        88
+      ],
+      "radial_clearance_mm": 0.3407134011857522,
+      "radial_capture_mm": 0.9679207090435389
+    },
+    {
+      "open": 1.0,
+      "positions": [
+        78,
+        90
+      ],
+      "radial_clearance_mm": 0.3407494938042328,
+      "radial_capture_mm": 0.9678712261825084
+    },
+    {
+      "open": 1.0,
+      "positions": [
+        79,
+        89
+      ],
+      "radial_clearance_mm": 0.34068613751380505,
+      "radial_capture_mm": 0.9679665710447916
+    },
+    {
+      "open": 1.0,
+      "positions": [
+        79,
+        91
+      ],
+      "radial_clearance_mm": 0.3407356302587847,
+      "radial_capture_mm": 0.96792437418343
+    }
+  ],
+  "servis": [
+    {
+      "open": 0.0,
+      "screw": 16,
+      "hits": []
+    },
+    {
+      "open": 0.0,
+      "screw": 17,
+      "hits": []
+    },
+    {
+      "open": 0.0,
+      "screw": 18,
+      "hits": []
+    },
+    {
+      "open": 0.0,
+      "screw": 19,
+      "hits": []
+    },
+    {
+      "open": 1.0,
+      "screw": 16,
+      "hits": []
+    },
+    {
+      "open": 1.0,
+      "screw": 17,
+      "hits": []
+    },
+    {
+      "open": 1.0,
+      "screw": 18,
+      "hits": []
+    },
+    {
+      "open": 1.0,
+      "screw": 19,
+      "hits": []
+    },
+    {
+      "closure": "Trup otevřít",
+      "parts": [
+        92,
+        93
+      ],
+      "gap_mm": 58.012168884277344
+    },
+    {
+      "closure": "Trup otevřít",
+      "parts": [
+        94,
+        95
+      ],
+      "gap_mm": 58.012168884277344
+    },
+    {
+      "closure": "Bederní pás otevřít",
+      "parts": [
+        144,
+        145
+      ],
+      "gap_mm": 70.55501556396484
+    }
+  ],
+  "vyjmuti": [
+    {
+      "open": 0.0,
+      "pad": 78,
+      "foam": 88,
+      "separated_mm": 15.228836059570312
+    },
+    {
+      "open": 0.0,
+      "pad": 78,
+      "foam": 90,
+      "separated_mm": 15.188628196716309
+    },
+    {
+      "open": 0.0,
+      "pad": 79,
+      "foam": 89,
+      "separated_mm": 14.863106727600098
+    },
+    {
+      "open": 0.0,
+      "pad": 79,
+      "foam": 91,
+      "separated_mm": 15.155982971191406
+    },
+    {
+      "open": 1.0,
+      "pad": 78,
+      "foam": 88,
+      "separated_mm": 12.50247859954834
+    },
+    {
+      "open": 1.0,
+      "pad": 78,
+      "foam": 90,
+      "separated_mm": 12.794739723205566
+    },
+    {
+      "open": 1.0,
+      "pad": 79,
+      "foam": 89,
+      "separated_mm": 11.36320972442627
+    },
+    {
+      "open": 1.0,
+      "pad": 79,
+      "foam": 91,
+      "separated_mm": 11.929068565368652
+    }
+  ],
+  "prubeh_uvolneni": [
+    {
+      "open": 0.0,
+      "withdraw": 0.0,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.2640517055988312
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.0,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.26404038071632385
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.0,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.26403066515922546
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.0,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.2640429139137268
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.14,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.3768739700317383
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.14,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.37688446044921875
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.14,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.37684503197669983
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.14,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.3768795430660248
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.28,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.3899812698364258
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.28,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.38998860120773315
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.28,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.38997432589530945
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.28,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.3899916112422943
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.31,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.25024399161338806
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.31,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.2502128481864929
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.31,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.2500893473625183
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.31,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.250026136636734
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.34,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.25016462802886963
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.34,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.25023576617240906
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.34,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.25014179944992065
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.34,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.2501481771469116
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.37,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.3318229019641876
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.37,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.3319156765937805
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.37,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.331920862197876
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.37,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.3317953050136566
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.4,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.7898423671722412
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.4,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.7581815123558044
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.4,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.7812841534614563
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.4,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.7520378828048706
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.48,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 2.422992467880249
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.48,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 2.384917974472046
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.48,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 2.412787914276123
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.48,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 2.377417802810669
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.6,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 5.300593852996826
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.6,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 5.261266231536865
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.6,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 5.290088176727295
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.6,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 5.253503799438477
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.8,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 10.247293472290039
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.8,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 10.207367897033691
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.8,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 10.236632347106934
+    },
+    {
+      "open": 0.0,
+      "withdraw": 0.8,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 10.199480056762695
+    },
+    {
+      "open": 0.0,
+      "withdraw": 1.0,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 15.228849411010742
+    },
+    {
+      "open": 0.0,
+      "withdraw": 1.0,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 15.188798904418945
+    },
+    {
+      "open": 0.0,
+      "withdraw": 1.0,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 15.218160629272461
+    },
+    {
+      "open": 0.0,
+      "withdraw": 1.0,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 15.18088436126709
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.0,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.26405346393585205
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.0,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.2640366554260254
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.0,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.264030784368515
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.0,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.2640327215194702
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.14,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.37688061594963074
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.14,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.3768797516822815
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.14,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.3768453299999237
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.14,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.37688198685646057
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.28,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.3899724781513214
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.28,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.3899858295917511
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.28,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.38997408747673035
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.28,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.3899834454059601
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.31,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.25024399161338806
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.31,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.2502128481864929
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.31,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.2500893473625183
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.31,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.2500256597995758
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.34,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.2501647174358368
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.34,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.25023776292800903
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.34,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.2501418888568878
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.34,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.2501481771469116
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.37,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.3318180441856384
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.37,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.3319156765937805
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.37,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.33192020654678345
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.37,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.3317907750606537
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.4,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 0.5547879338264465
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.4,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 0.16885897517204285
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.4,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 0.5903058648109436
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.4,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 0.35235926508903503
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.48,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 1.8312602043151855
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.48,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 1.497791051864624
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.48,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 1.952385663986206
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.48,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 1.594313383102417
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.6,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 4.629403591156006
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.6,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 4.179491996765137
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.6,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 4.779498100280762
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.6,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 4.30851411819458
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.8,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 9.300246238708496
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.8,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 8.662795066833496
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.8,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 9.560479164123535
+    },
+    {
+      "open": 1.0,
+      "withdraw": 0.8,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 8.830534934997559
+    },
+    {
+      "open": 1.0,
+      "withdraw": 1.0,
+      "pad": 78,
+      "foam": 88,
+      "crown_samples": 120,
+      "nearest_mm": 13.896968841552734
+    },
+    {
+      "open": 1.0,
+      "withdraw": 1.0,
+      "pad": 78,
+      "foam": 90,
+      "crown_samples": 120,
+      "nearest_mm": 13.13355827331543
+    },
+    {
+      "open": 1.0,
+      "withdraw": 1.0,
+      "pad": 79,
+      "foam": 89,
+      "crown_samples": 120,
+      "nearest_mm": 14.29754638671875
+    },
+    {
+      "open": 1.0,
+      "withdraw": 1.0,
+      "pad": 79,
+      "foam": 91,
+      "crown_samples": 120,
+      "nearest_mm": 13.315909385681152
+    }
+  ],
+  "prezky": [
+    {
+      "id": "077",
+      "positions": [
+        92,
+        93
+      ],
+      "open": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "id": "077",
+      "positions": [
+        94,
+        95
+      ],
+      "open": 0.0,
+      "gap_mm": 0.0
+    },
+    {
+      "id": "077",
+      "positions": [
+        92,
+        93
+      ],
+      "open": 0.25,
+      "gap_mm": 8.512
+    },
+    {
+      "id": "077",
+      "positions": [
+        94,
+        95
+      ],
+      "open": 0.25,
+      "gap_mm": 8.512
+    },
+    {
+      "id": "077",
+      "positions": [
+        92,
+        93
+      ],
+      "open": 0.5,
+      "gap_mm": 25.004
+    },
+    {
+      "id": "077",
+      "positions": [
+        94,
+        95
+      ],
+      "open": 0.5,
+      "gap_mm": 25.004
+    },
+    {
+      "id": "077",
+      "positions": [
+        92,
+        93
+      ],
+      "open": 0.75,
+      "gap_mm": 41.502
+    },
+    {
+      "id": "077",
+      "positions": [
+        94,
+        95
+      ],
+      "open": 0.75,
+      "gap_mm": 41.502
+    },
+    {
+      "id": "077",
+      "positions": [
+        92,
+        93
+      ],
+      "open": 1.0,
+      "gap_mm": 58.002
+    },
+    {
+      "id": "077",
+      "positions": [
+        94,
+        95
+      ],
+      "open": 1.0,
+      "gap_mm": 58.002
+    },
+    {
+      "id": "093",
+      "positions": [
+        144,
+        145
+      ],
+      "open": 0.0,
+      "gap_mm": 0.2
+    },
+    {
+      "id": "093",
+      "positions": [
+        144,
+        145
+      ],
+      "open": 0.25,
+      "gap_mm": 12.289
+    },
+    {
+      "id": "093",
+      "positions": [
+        144,
+        145
+      ],
+      "open": 0.5,
+      "gap_mm": 32.485
+    },
+    {
+      "id": "093",
+      "positions": [
+        144,
+        145
+      ],
+      "open": 0.75,
+      "gap_mm": 52.246
+    },
+    {
+      "id": "093",
+      "positions": [
+        144,
+        145
+      ],
+      "open": 1.0,
+      "gap_mm": 70.555
+    }
+  ],
+  "model_sha": "4A6FD6C0C0E59247B8A41B015AD12C257C3BC4E5C7756E51A3288BD14A196E7A"
+}

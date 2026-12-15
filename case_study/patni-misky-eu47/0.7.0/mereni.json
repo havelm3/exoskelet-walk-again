@@ -1,0 +1,3009 @@
+{
+ "X+": {
+  "nonmanifold": {
+   "S07 X+ | nosná miska se spodním sedlem": 0,
+   "S07 X+ | dvoulícní vidlice": 0,
+   "S07 X+ | šroub M4 přední": 0,
+   "S07 X+ | šroub M4 zadní": 0
+  },
+  "souvisle_soucasti": {
+   "S07 X+ | nosná miska se spodním sedlem": [
+    14776
+   ],
+   "S07 X+ | dvoulícní vidlice": [
+    862
+   ],
+   "S07 X+ | šroub M4 přední": [
+    268
+   ],
+   "S07 X+ | šroub M4 zadní": [
+    268
+   ]
+  },
+  "x_at_y0_z6": {
+   "C47 X+ | kotníková vidlice": [
+    -8.5,
+    -4.0,
+    4.0,
+    8.5
+   ],
+   "S07 X+ | dvoulícní vidlice": [
+    -8.5,
+    -4.0,
+    4.0,
+    8.5
+   ],
+   "Výsuvná lišta | 5 děr a oko kotníku": [
+    -3.5,
+    3.5
+   ]
+  },
+  "x_at_y0_z3": {
+   "Kotník | průběžný čep Ø8": [
+    -10.0,
+    8.5
+   ]
+  },
+  "radiove_rezy_y_pri_z0": {
+   "S07 X+ | dvoulícní vidlice": [
+    -11.0,
+    -4.1,
+    4.1,
+    11.0
+   ],
+   "Výsuvná lišta | 5 děr a oko kotníku": [
+    -12.0,
+    -4.1,
+    4.1,
+    12.0
+   ],
+   "Kotník | průběžný čep Ø8": [
+    -4.0,
+    4.0
+   ]
+  },
+  "efektivni_opora": {
+   "P001": {
+    "teziste_dosedu_mm": [
+     -7.6,
+     -26.0,
+     -3.15
+    ],
+    "plocha_vzorky_mm2": 11.88,
+    "pracovni_vule_prumer": 0.2,
+    "ramena": [
+     {
+      "uhel": -10,
+      "stranove_x": -7.6,
+      "podelne_y": -26.152,
+      "e_mm": 27.234,
+      "Nm_na_1kN": 27.234
+     },
+     {
+      "uhel": 0,
+      "stranove_x": -7.6,
+      "podelne_y": -26.0,
+      "e_mm": 27.088,
+      "Nm_na_1kN": 27.088
+     },
+     {
+      "uhel": 10,
+      "stranove_x": -7.6,
+      "podelne_y": -25.058,
+      "e_mm": 26.185,
+      "Nm_na_1kN": 26.185
+     }
+    ],
+    "okraj_misky_x_mm": -18.181,
+    "odskok_vysazeni_nad_okraj_misky_x_mm": 10.581
+   },
+   "sedlo": {
+    "teziste_dosedu_mm": [
+     -0.0256,
+     -0.0,
+     -30.5
+    ],
+    "plocha_vzorky_mm2": 286.32,
+    "pracovni_vule_prumer": 0.0,
+    "ramena": [
+     {
+      "uhel": -10,
+      "stranove_x": -0.026,
+      "podelne_y": -5.296,
+      "e_mm": 5.296,
+      "Nm_na_1kN": 5.296
+     },
+     {
+      "uhel": 0,
+      "stranove_x": -0.026,
+      "podelne_y": -0.0,
+      "e_mm": 0.026,
+      "Nm_na_1kN": 0.026
+     },
+     {
+      "uhel": 10,
+      "stranove_x": -0.026,
+      "podelne_y": 5.296,
+      "e_mm": 5.296,
+      "Nm_na_1kN": 5.296
+     }
+    ],
+    "okraj_misky_x_mm": -18.575,
+    "odskok_vysazeni_nad_okraj_misky_x_mm": 18.55
+   }
+  },
+  "bore_x": [
+   [
+    -17.188,
+    -14.2
+   ],
+   [
+    -17.776,
+    -14.2
+   ]
+  ],
+  "web_x_y0_z-28": [
+   -19.762,
+   -7.5
+  ],
+  "panel_v_neutralu": [
+   [
+    true,
+    false
+   ],
+   [
+    false,
+    false
+   ],
+   [
+    false,
+    false
+   ],
+   [
+    false,
+    false
+   ]
+  ],
+  "obalky_zasahu_plneho_panelu_v_souradnicich_obuvi_mm": [
+   [
+    -27.83,
+    -31.0,
+    42.0
+   ],
+   [
+    -2.96,
+    16.0,
+    73.0
+   ]
+  ],
+  "citlivost_okna": {
+   "-4": [],
+   "0": [],
+   "4": []
+  },
+  "pohyb": [
+   {
+    "deg": -10,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -9,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -8,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -7,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -6,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -5,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -4,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -3,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -2,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -1,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 0,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 1,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 2,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 3,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 4,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 5,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 6,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 7,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 8,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 9,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 10,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   }
+  ],
+  "liner_prunik_nova_opora": true,
+  "styk_vystelky": {
+   "puvodni": true,
+   "po_zvednuti_0_2": false
+  },
+  "odlehceni_1_pak_ven_28_prunik": {
+   "S07 X+ | dvoulícní vidlice": [],
+   "Výsuvná lišta | 5 děr a oko kotníku": [],
+   "Pouzdro | vedení lišty a objímka holeně": []
+  },
+  "servis": {
+   "sroub_predni_ven": [
+    [
+     1,
+     false,
+     false,
+     false
+    ],
+    [
+     2,
+     false,
+     false,
+     false
+    ],
+    [
+     3,
+     false,
+     false,
+     false
+    ],
+    [
+     4,
+     false,
+     false,
+     false
+    ],
+    [
+     5,
+     false,
+     false,
+     false
+    ],
+    [
+     6,
+     false,
+     false,
+     false
+    ],
+    [
+     7,
+     false,
+     false,
+     false
+    ],
+    [
+     8,
+     false,
+     false,
+     false
+    ],
+    [
+     9,
+     false,
+     false,
+     false
+    ],
+    [
+     10,
+     false,
+     false,
+     false
+    ],
+    [
+     11,
+     false,
+     false,
+     false
+    ],
+    [
+     12,
+     false,
+     false,
+     false
+    ],
+    [
+     13,
+     false,
+     false,
+     false
+    ],
+    [
+     14,
+     false,
+     false,
+     false
+    ],
+    [
+     15,
+     false,
+     false,
+     false
+    ],
+    [
+     16,
+     false,
+     false,
+     false
+    ],
+    [
+     17,
+     false,
+     false,
+     false
+    ],
+    [
+     18,
+     false,
+     false,
+     false
+    ],
+    [
+     19,
+     false,
+     false,
+     false
+    ],
+    [
+     20,
+     false,
+     false,
+     false
+    ],
+    [
+     21,
+     false,
+     false,
+     false
+    ],
+    [
+     22,
+     false,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ],
+   "sroub_zadni_ven": [
+    [
+     1,
+     false,
+     false,
+     false
+    ],
+    [
+     2,
+     false,
+     false,
+     false
+    ],
+    [
+     3,
+     false,
+     false,
+     false
+    ],
+    [
+     4,
+     false,
+     false,
+     false
+    ],
+    [
+     5,
+     false,
+     false,
+     false
+    ],
+    [
+     6,
+     false,
+     false,
+     false
+    ],
+    [
+     7,
+     false,
+     false,
+     false
+    ],
+    [
+     8,
+     false,
+     false,
+     false
+    ],
+    [
+     9,
+     false,
+     false,
+     false
+    ],
+    [
+     10,
+     false,
+     false,
+     false
+    ],
+    [
+     11,
+     false,
+     false,
+     false
+    ],
+    [
+     12,
+     false,
+     false,
+     false
+    ],
+    [
+     13,
+     false,
+     false,
+     false
+    ],
+    [
+     14,
+     false,
+     false,
+     false
+    ],
+    [
+     15,
+     false,
+     false,
+     false
+    ],
+    [
+     16,
+     false,
+     false,
+     false
+    ],
+    [
+     17,
+     false,
+     false,
+     false
+    ],
+    [
+     18,
+     false,
+     false,
+     false
+    ],
+    [
+     19,
+     false,
+     false,
+     false
+    ],
+    [
+     20,
+     false,
+     false,
+     false
+    ],
+    [
+     21,
+     false,
+     false,
+     false
+    ],
+    [
+     22,
+     false,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ],
+   "vidlice_ven": [
+    [
+     1,
+     false,
+     false,
+     true
+    ],
+    [
+     2,
+     false,
+     false,
+     true
+    ],
+    [
+     3,
+     false,
+     false,
+     true
+    ],
+    [
+     4,
+     false,
+     false,
+     true
+    ],
+    [
+     5,
+     false,
+     false,
+     true
+    ],
+    [
+     6,
+     false,
+     false,
+     true
+    ],
+    [
+     7,
+     false,
+     false,
+     true
+    ],
+    [
+     8,
+     false,
+     false,
+     true
+    ],
+    [
+     9,
+     false,
+     false,
+     true
+    ],
+    [
+     10,
+     false,
+     false,
+     true
+    ],
+    [
+     11,
+     false,
+     false,
+     true
+    ],
+    [
+     12,
+     false,
+     false,
+     true
+    ],
+    [
+     13,
+     false,
+     false,
+     true
+    ],
+    [
+     14,
+     false,
+     false,
+     true
+    ],
+    [
+     15,
+     false,
+     false,
+     true
+    ],
+    [
+     16,
+     false,
+     false,
+     false
+    ],
+    [
+     17,
+     false,
+     false,
+     false
+    ],
+    [
+     18,
+     false,
+     false,
+     false
+    ],
+    [
+     19,
+     false,
+     false,
+     false
+    ],
+    [
+     20,
+     false,
+     false,
+     false
+    ],
+    [
+     21,
+     false,
+     false,
+     false
+    ],
+    [
+     22,
+     false,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ],
+   "miska_dovnitr": [
+    [
+     1,
+     true,
+     false,
+     true
+    ],
+    [
+     2,
+     true,
+     false,
+     true
+    ],
+    [
+     3,
+     true,
+     false,
+     true
+    ],
+    [
+     4,
+     true,
+     false,
+     true
+    ],
+    [
+     5,
+     true,
+     false,
+     true
+    ],
+    [
+     6,
+     true,
+     false,
+     true
+    ],
+    [
+     7,
+     true,
+     false,
+     true
+    ],
+    [
+     8,
+     true,
+     false,
+     true
+    ],
+    [
+     9,
+     true,
+     false,
+     true
+    ],
+    [
+     10,
+     true,
+     false,
+     true
+    ],
+    [
+     11,
+     true,
+     false,
+     true
+    ],
+    [
+     12,
+     true,
+     false,
+     true
+    ],
+    [
+     13,
+     true,
+     false,
+     true
+    ],
+    [
+     14,
+     true,
+     false,
+     true
+    ],
+    [
+     15,
+     true,
+     false,
+     true
+    ],
+    [
+     16,
+     true,
+     false,
+     false
+    ],
+    [
+     17,
+     true,
+     false,
+     false
+    ],
+    [
+     18,
+     true,
+     false,
+     false
+    ],
+    [
+     19,
+     true,
+     false,
+     false
+    ],
+    [
+     20,
+     true,
+     false,
+     false
+    ],
+    [
+     21,
+     true,
+     false,
+     false
+    ],
+    [
+     22,
+     false,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ]
+  },
+  "srouby_vs_vidlice": [
+   false,
+   false
+  ]
+ },
+ "X−": {
+  "nonmanifold": {
+   "S07 X− | nosná miska se spodním sedlem": 0,
+   "S07 X− | dvoulícní vidlice": 0,
+   "S07 X− | šroub M4 přední": 0,
+   "S07 X− | šroub M4 zadní": 0
+  },
+  "souvisle_soucasti": {
+   "S07 X− | nosná miska se spodním sedlem": [
+    14776
+   ],
+   "S07 X− | dvoulícní vidlice": [
+    862
+   ],
+   "S07 X− | šroub M4 přední": [
+    268
+   ],
+   "S07 X− | šroub M4 zadní": [
+    268
+   ]
+  },
+  "x_at_y0_z6": {
+   "C47 X− | kotníková vidlice": [
+    -8.5,
+    -4.0,
+    4.0,
+    8.5
+   ],
+   "S07 X− | dvoulícní vidlice": [
+    -8.5,
+    -4.0,
+    4.0,
+    8.5
+   ],
+   "FIT X− | Výsuvná lišta | 5 děr a oko kotníku": [
+    -3.5,
+    3.5
+   ]
+  },
+  "x_at_y0_z3": {
+   "FIT X− | Kotník | průběžný čep Ø8": [
+    -10.0,
+    8.5
+   ]
+  },
+  "radiove_rezy_y_pri_z0": {
+   "S07 X− | dvoulícní vidlice": [
+    -11.0,
+    -4.1,
+    4.1,
+    11.0
+   ],
+   "FIT X− | Výsuvná lišta | 5 děr a oko kotníku": [
+    -12.0,
+    -4.1,
+    4.1,
+    12.0
+   ],
+   "FIT X− | Kotník | průběžný čep Ø8": [
+    -4.0,
+    4.0
+   ]
+  },
+  "efektivni_opora": {
+   "P001": {
+    "teziste_dosedu_mm": [
+     -7.6,
+     -26.0,
+     -3.15
+    ],
+    "plocha_vzorky_mm2": 11.88,
+    "pracovni_vule_prumer": 0.2,
+    "ramena": [
+     {
+      "uhel": -10,
+      "stranove_x": -7.6,
+      "podelne_y": -26.152,
+      "e_mm": 27.234,
+      "Nm_na_1kN": 27.234
+     },
+     {
+      "uhel": 0,
+      "stranove_x": -7.6,
+      "podelne_y": -26.0,
+      "e_mm": 27.088,
+      "Nm_na_1kN": 27.088
+     },
+     {
+      "uhel": 10,
+      "stranove_x": -7.6,
+      "podelne_y": -25.058,
+      "e_mm": 26.185,
+      "Nm_na_1kN": 26.185
+     }
+    ],
+    "okraj_misky_x_mm": -18.181,
+    "odskok_vysazeni_nad_okraj_misky_x_mm": 10.581
+   },
+   "sedlo": {
+    "teziste_dosedu_mm": [
+     -0.0256,
+     -0.0,
+     -30.5
+    ],
+    "plocha_vzorky_mm2": 286.32,
+    "pracovni_vule_prumer": 0.0,
+    "ramena": [
+     {
+      "uhel": -10,
+      "stranove_x": -0.026,
+      "podelne_y": -5.296,
+      "e_mm": 5.296,
+      "Nm_na_1kN": 5.296
+     },
+     {
+      "uhel": 0,
+      "stranove_x": -0.026,
+      "podelne_y": -0.0,
+      "e_mm": 0.026,
+      "Nm_na_1kN": 0.026
+     },
+     {
+      "uhel": 10,
+      "stranove_x": -0.026,
+      "podelne_y": 5.296,
+      "e_mm": 5.296,
+      "Nm_na_1kN": 5.296
+     }
+    ],
+    "okraj_misky_x_mm": -18.575,
+    "odskok_vysazeni_nad_okraj_misky_x_mm": 18.55
+   }
+  },
+  "bore_x": [
+   [
+    -17.188,
+    -14.2
+   ],
+   [
+    -17.776,
+    -14.2
+   ]
+  ],
+  "web_x_y0_z-28": [
+   -19.762,
+   -7.5
+  ],
+  "panel_v_neutralu": [
+   [
+    true,
+    false
+   ],
+   [
+    false,
+    false
+   ],
+   [
+    false,
+    false
+   ],
+   [
+    false,
+    false
+   ]
+  ],
+  "obalky_zasahu_plneho_panelu_v_souradnicich_obuvi_mm": [
+   [
+    -27.85,
+    -32.0,
+    43.0
+   ],
+   [
+    -3.13,
+    16.0,
+    73.0
+   ]
+  ],
+  "citlivost_okna": {
+   "-4": [],
+   "0": [],
+   "4": []
+  },
+  "pohyb": [
+   {
+    "deg": -10,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     [
+      [
+       -3.96,
+       -18.76,
+       86.92
+      ],
+      [
+       -3.15,
+       -14.93,
+       90.04
+      ]
+     ],
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -9,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     [
+      [
+       -3.96,
+       -18.76,
+       86.92
+      ],
+      [
+       -3.15,
+       -14.93,
+       90.04
+      ]
+     ],
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -8,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -7,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -6,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -5,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -4,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -3,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -2,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": -1,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 0,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 1,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 2,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 3,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 4,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 5,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 6,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 7,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 8,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 9,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   },
+   {
+    "deg": 10,
+    "plny_neorezany_STL_vs_lista_a_pouzdro": [
+     null,
+     null
+    ],
+    "dily_vs_lista_a_pouzdro": [
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ]
+    ],
+    "panel_vs_lista_a_pouzdro": [
+     false,
+     false
+    ]
+   }
+  ],
+  "liner_prunik_nova_opora": true,
+  "styk_vystelky": {
+   "puvodni": true,
+   "po_zvednuti_0_2": false
+  },
+  "odlehceni_1_pak_ven_28_prunik": {
+   "S07 X− | dvoulícní vidlice": [],
+   "FIT X− | Výsuvná lišta | 5 děr a oko kotníku": [],
+   "FIT X− | Pouzdro | vedení lišty a objímka holeně": []
+  },
+  "servis": {
+   "sroub_predni_ven": [
+    [
+     1,
+     false,
+     false,
+     false
+    ],
+    [
+     2,
+     false,
+     false,
+     false
+    ],
+    [
+     3,
+     false,
+     false,
+     false
+    ],
+    [
+     4,
+     false,
+     false,
+     false
+    ],
+    [
+     5,
+     false,
+     false,
+     false
+    ],
+    [
+     6,
+     false,
+     false,
+     false
+    ],
+    [
+     7,
+     false,
+     false,
+     false
+    ],
+    [
+     8,
+     false,
+     false,
+     false
+    ],
+    [
+     9,
+     false,
+     false,
+     false
+    ],
+    [
+     10,
+     false,
+     false,
+     false
+    ],
+    [
+     11,
+     false,
+     false,
+     false
+    ],
+    [
+     12,
+     false,
+     false,
+     false
+    ],
+    [
+     13,
+     false,
+     false,
+     false
+    ],
+    [
+     14,
+     false,
+     false,
+     false
+    ],
+    [
+     15,
+     false,
+     false,
+     false
+    ],
+    [
+     16,
+     false,
+     false,
+     false
+    ],
+    [
+     17,
+     false,
+     false,
+     false
+    ],
+    [
+     18,
+     false,
+     false,
+     false
+    ],
+    [
+     19,
+     false,
+     false,
+     false
+    ],
+    [
+     20,
+     false,
+     false,
+     false
+    ],
+    [
+     21,
+     false,
+     false,
+     false
+    ],
+    [
+     22,
+     false,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ],
+   "sroub_zadni_ven": [
+    [
+     1,
+     false,
+     false,
+     false
+    ],
+    [
+     2,
+     false,
+     false,
+     false
+    ],
+    [
+     3,
+     false,
+     false,
+     false
+    ],
+    [
+     4,
+     false,
+     false,
+     false
+    ],
+    [
+     5,
+     false,
+     false,
+     false
+    ],
+    [
+     6,
+     false,
+     false,
+     false
+    ],
+    [
+     7,
+     false,
+     false,
+     false
+    ],
+    [
+     8,
+     false,
+     false,
+     false
+    ],
+    [
+     9,
+     false,
+     false,
+     false
+    ],
+    [
+     10,
+     false,
+     false,
+     false
+    ],
+    [
+     11,
+     false,
+     false,
+     false
+    ],
+    [
+     12,
+     false,
+     false,
+     false
+    ],
+    [
+     13,
+     false,
+     false,
+     false
+    ],
+    [
+     14,
+     false,
+     false,
+     false
+    ],
+    [
+     15,
+     false,
+     false,
+     false
+    ],
+    [
+     16,
+     false,
+     false,
+     false
+    ],
+    [
+     17,
+     false,
+     false,
+     false
+    ],
+    [
+     18,
+     false,
+     false,
+     false
+    ],
+    [
+     19,
+     false,
+     false,
+     false
+    ],
+    [
+     20,
+     false,
+     false,
+     false
+    ],
+    [
+     21,
+     false,
+     false,
+     false
+    ],
+    [
+     22,
+     false,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ],
+   "vidlice_ven": [
+    [
+     1,
+     false,
+     false,
+     true
+    ],
+    [
+     2,
+     false,
+     false,
+     true
+    ],
+    [
+     3,
+     false,
+     false,
+     true
+    ],
+    [
+     4,
+     false,
+     false,
+     true
+    ],
+    [
+     5,
+     false,
+     false,
+     true
+    ],
+    [
+     6,
+     false,
+     false,
+     true
+    ],
+    [
+     7,
+     false,
+     false,
+     true
+    ],
+    [
+     8,
+     false,
+     false,
+     true
+    ],
+    [
+     9,
+     false,
+     false,
+     true
+    ],
+    [
+     10,
+     false,
+     false,
+     true
+    ],
+    [
+     11,
+     false,
+     false,
+     true
+    ],
+    [
+     12,
+     false,
+     false,
+     true
+    ],
+    [
+     13,
+     false,
+     false,
+     true
+    ],
+    [
+     14,
+     false,
+     false,
+     true
+    ],
+    [
+     15,
+     false,
+     false,
+     true
+    ],
+    [
+     16,
+     false,
+     false,
+     false
+    ],
+    [
+     17,
+     false,
+     false,
+     false
+    ],
+    [
+     18,
+     false,
+     false,
+     false
+    ],
+    [
+     19,
+     false,
+     false,
+     false
+    ],
+    [
+     20,
+     false,
+     false,
+     false
+    ],
+    [
+     21,
+     false,
+     false,
+     false
+    ],
+    [
+     22,
+     false,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ],
+   "miska_dovnitr": [
+    [
+     1,
+     true,
+     false,
+     true
+    ],
+    [
+     2,
+     true,
+     false,
+     true
+    ],
+    [
+     3,
+     true,
+     false,
+     true
+    ],
+    [
+     4,
+     true,
+     false,
+     true
+    ],
+    [
+     5,
+     true,
+     false,
+     true
+    ],
+    [
+     6,
+     true,
+     false,
+     true
+    ],
+    [
+     7,
+     true,
+     false,
+     true
+    ],
+    [
+     8,
+     true,
+     false,
+     true
+    ],
+    [
+     9,
+     true,
+     false,
+     true
+    ],
+    [
+     10,
+     true,
+     false,
+     true
+    ],
+    [
+     11,
+     true,
+     false,
+     true
+    ],
+    [
+     12,
+     true,
+     false,
+     true
+    ],
+    [
+     13,
+     true,
+     false,
+     true
+    ],
+    [
+     14,
+     true,
+     false,
+     true
+    ],
+    [
+     15,
+     true,
+     false,
+     true
+    ],
+    [
+     16,
+     true,
+     false,
+     false
+    ],
+    [
+     17,
+     true,
+     false,
+     false
+    ],
+    [
+     18,
+     true,
+     false,
+     false
+    ],
+    [
+     19,
+     true,
+     false,
+     false
+    ],
+    [
+     20,
+     true,
+     false,
+     false
+    ],
+    [
+     21,
+     true,
+     false,
+     false
+    ],
+    [
+     22,
+     true,
+     false,
+     false
+    ],
+    [
+     23,
+     false,
+     false,
+     false
+    ],
+    [
+     24,
+     false,
+     false,
+     false
+    ],
+    [
+     25,
+     false,
+     false,
+     false
+    ],
+    [
+     26,
+     false,
+     false,
+     false
+    ],
+    [
+     27,
+     false,
+     false,
+     false
+    ],
+    [
+     28,
+     false,
+     false,
+     false
+    ]
+   ]
+  },
+  "srouby_vs_vidlice": [
+   false,
+   false
+  ]
+ },
+ "sha": {
+  "product\\michal-havelec-0.1.0\\sestava.blend": "707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE",
+  "design\\hlavni-model\\osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+  "case_study\\patni-misky-eu47\\0.6.0\\pruchod-oznacenou-stenou.blend": "F82DEC745462FB323A8CA4E534352C1EA0BB4154DD08FBC8DBB6C23478885A7F"
+ }
+}

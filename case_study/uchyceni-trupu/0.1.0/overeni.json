@@ -1,0 +1,67 @@
+{
+  "positions": 145,
+  "variants": 103,
+  "distinct_ids": 45,
+  "refs": 12,
+  "bounds_mm": [
+    [
+      -237.87066650390625,
+      -94.93952178955078,
+      898.1907348632812
+    ],
+    [
+      245.8706512451172,
+      207.00003051757812,
+      1401.0
+    ]
+  ],
+  "pose_error_mm": {
+    "neutral": 0.0001220703125,
+    "Rozepnout trupové pásy": 0.0001220703125,
+    "Rozepnout bederní pás": 0.0001220703125,
+    "Sejmout zádové výstelky": 0.0001220703125
+  },
+  "buckle_nearest_vertices_mm": {
+    "neutral": {
+      "77": {
+        "ART077 / 092 / Polovina přední spony trupového pásu / ART077 / 093 / Polovina přední spony trupového pásu": 0.0,
+        "ART077 / 094 / Polovina přední spony trupového pásu / ART077 / 095 / Polovina přední spony trupového pásu": 0.0
+      },
+      "93": {
+        "ART093 / 144 / Polovina přezky bederního pásu / ART093 / 145 / Polovina přezky bederního pásu": 0.2
+      }
+    },
+    "Rozepnout trupové pásy": {
+      "77": {
+        "ART077 / 092 / Polovina přední spony trupového pásu / ART077 / 093 / Polovina přední spony trupového pásu": 58.002,
+        "ART077 / 094 / Polovina přední spony trupového pásu / ART077 / 095 / Polovina přední spony trupového pásu": 58.002
+      },
+      "93": {
+        "ART093 / 144 / Polovina přezky bederního pásu / ART093 / 145 / Polovina přezky bederního pásu": 0.2
+      }
+    },
+    "Rozepnout bederní pás": {
+      "77": {
+        "ART077 / 092 / Polovina přední spony trupového pásu / ART077 / 093 / Polovina přední spony trupového pásu": 0.0,
+        "ART077 / 094 / Polovina přední spony trupového pásu / ART077 / 095 / Polovina přední spony trupového pásu": 0.0
+      },
+      "93": {
+        "ART093 / 144 / Polovina přezky bederního pásu / ART093 / 145 / Polovina přezky bederního pásu": 70.555
+      }
+    },
+    "Sejmout zádové výstelky": {
+      "77": {
+        "ART077 / 092 / Polovina přední spony trupového pásu / ART077 / 093 / Polovina přední spony trupového pásu": 0.0,
+        "ART077 / 094 / Polovina přední spony trupového pásu / ART077 / 095 / Polovina přední spony trupového pásu": 0.0
+      },
+      "93": {
+        "ART093 / 144 / Polovina přezky bederního pásu / ART093 / 145 / Polovina přezky bederního pásu": 0.2
+      }
+    }
+  },
+  "exploded_min_max_mm": [
+    51.61395263671875,
+    161.0496826171875
+  ],
+  "sha256": "973D685010B4EA7283FEE9DA64C642609C883524D4363C84926DA325734F6416"
+}
