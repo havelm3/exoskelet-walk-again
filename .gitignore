@@ -1,0 +1,17 @@
+/product/
+/foto/
+/model/
+/design/dily/Nike_Air_Max_95_Sneakers.stl
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.gcode
+.nahledy-pracovni/
+
+# User-supplied reference animation and derived local training assets
+/trenink/assets/reference.glb
+/trenink/assets/reference-gait.json
+/trenink/cognia/reference-local/
+
+# Generated Cognia contact benchmarks and checkpoints
+/trenink/cognia/contact-study-local/
