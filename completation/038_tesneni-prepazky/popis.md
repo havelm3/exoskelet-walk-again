@@ -10,6 +10,6 @@ Varianta **spolecna**, konstrukce **0.1.0**, pasivní osobní sestava P001, stav
 
 **Materiál a postup.** Pružný elastomer, tvrdost a hustota otevřené. Předběžně výsek nebo tvarovaný pružný profil. Tvrdost, tření, upevnění a výrobní tolerance souvisejí s skutečným protikusem. Hmotnost celého dílu vyžaduje hmotnostní specifikaci nebo vážení vzorku.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | těsnění zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | těsnění zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART034](../034_zadni-kapsa-dorazu/README.md) · [ART036](../036_prepazka-zadni-kapsy/README.md).

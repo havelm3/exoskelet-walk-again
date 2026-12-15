@@ -1,0 +1,531 @@
+{
+  "hashes": {
+    "osazena-strana.blend": "fc02590c1718942b1a1f0edf4ca1b76bdfc56373fd4b540e9644aa4b32f0cf92",
+    "studie-naslapu-eu47.blend": "d1eb0c5d16e3cc749ded2de91a85110af1b4ed33a6c1d454af896aa5915006d8"
+  },
+  "left_objects_sha256": [
+    411,
+    "846e4e6a5d324e2429f7bc4d0add2c6bae1fc9f17a9d3ddad10a190b7b8ef0d1"
+  ],
+  "new_mesh_count": 34,
+  "topology_exceptions": {},
+  "sections_mm": {
+    "B47 | vnitřní pevná ploška s boční stojinou": [
+      [
+        -107.9995,
+        1.9977
+      ],
+      [
+        -269.0,
+        49.0
+      ],
+      [
+        -43.0,
+        11.0
+      ]
+    ],
+    "B47 | měkká vložka s pružnými západkami": [
+      [
+        -107.0,
+        1.0
+      ],
+      [
+        -268.0,
+        48.0
+      ],
+      [
+        -42.82,
+        -30.6391
+      ]
+    ],
+    "B47 | pružná senzorová vrstva": [
+      [
+        -105.3995,
+        -0.6023
+      ],
+      [
+        -266.4,
+        46.4
+      ],
+      [
+        -40.6,
+        -40.3
+      ]
+    ],
+    "B47 | kotníková vidlice s bočním protikusem": [
+      [
+        -16.4,
+        8.5
+      ],
+      [
+        -46.0,
+        51.0
+      ],
+      [
+        -27.0,
+        11.0
+      ]
+    ],
+    "B47 | límec vnitřní": [
+      [
+        -95.9,
+        -68.6128
+      ],
+      [
+        -67.0,
+        46.0
+      ],
+      [
+        -43.0,
+        -14.0
+      ]
+    ],
+    "B47 | límec vnější": [
+      [
+        -29.0,
+        -10.2
+      ],
+      [
+        -67.0,
+        46.0
+      ],
+      [
+        -43.0,
+        -12.5
+      ]
+    ]
+  },
+  "assembly_clearances_mm": {
+    "B47 | vnitřní pevná ploška s boční stojinou / B47 | límec vnitřní": 1.574,
+    "B47 | vnitřní pevná ploška s boční stojinou / B47 | límec vnější": 1.779,
+    "B47 | vnitřní pevná ploška s boční stojinou / B47 | řez podlahou boty": 0.0,
+    "B47 | FPC přes límec do ZIF / B47 | límec vnější": 5.53,
+    "B47 | FPC přes límec do ZIF / B47 | límec vnitřní": 25.334,
+    "B47 | FPC přes límec do ZIF / B47 | pevné vedení přes límec": 0.429,
+    "B47 | FPC přes límec do ZIF / B47 | servisní víko vedení": 0.43,
+    "B47 | pevné vedení přes límec / B47 | límec vnější": 4.296,
+    "B47 | servisní víko vedení / B47 | límec vnější": 4.919,
+    "B47 | měkká vložka s pružnými západkami / B47 | límec vnější": 2.781,
+    "B47 | měkká vložka s pružnými západkami / B47 | límec vnitřní": 2.624,
+    "B47 | pevné vedení přes límec / B47 | měkká vložka s pružnými západkami": 2.2,
+    "B47 | servisní víko vedení / B47 | měkká vložka s pružnými západkami": 2.2,
+    "B47 | pružná senzorová vrstva / B47 | kotníková vidlice s bočním protikusem": 15.919,
+    "B47 | vnitřní pevná ploška s boční stojinou / B47 | FPC přes límec do ZIF": 0.18,
+    "B47 | FPC přes límec do ZIF / B47 | kotníková vidlice s bočním protikusem": 7.83
+  },
+  "interface_contacts_mm": {
+    "B47 | vnitřní pevná ploška s boční stojinou / B47 | kotníková vidlice s bočním protikusem": 0.0,
+    "B47 | pevné vedení přes límec / B47 | kotníková vidlice s bočním protikusem": 0.0,
+    "B47 | vnitřní pevná ploška s boční stojinou / B47 | pružná senzorová vrstva": 0.0,
+    "B47 | měkká vložka s pružnými západkami / B47 | zóna 02 pata vzadu": 0.0
+  },
+  "zone_gap_mm": 1.38,
+  "zone_to_fastener_mm": 44.791,
+  "fpc_static_centerline_mm": {
+    "length": 77.831,
+    "smallest_local_radius": 2.995
+  },
+  "shoulder_screws_mm": [
+    {
+      "name": "B47 | ramenní šroub M4 -40.5",
+      "to_blind_bore": 0.05,
+      "head_contact_on_fork": 0.0
+    },
+    {
+      "name": "B47 | ramenní šroub M4 -24.5",
+      "to_blind_bore": 0.05,
+      "head_contact_on_fork": 0.0
+    }
+  ],
+  "snap_xy_clearance_to_zones_mm": 2.1499847412109374,
+  "service_samples": [
+    {
+      "e": 0,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 0.43,
+      "cover_to_collar": 4.919,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 0.05,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 0.05,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 0.0
+    },
+    {
+      "e": 0.08,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 0.43,
+      "cover_to_collar": 4.919,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 3.867,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 0.05,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 0.0
+    },
+    {
+      "e": 0.19,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 10.552,
+      "cover_to_collar": 5.138,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 0.309,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 0.0
+    },
+    {
+      "e": 0.203,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 12.871,
+      "cover_to_collar": 7.272,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 0.289,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 1.0
+    },
+    {
+      "e": 0.212,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 14.478,
+      "cover_to_collar": 8.805,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 1.951,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 4.0
+    },
+    {
+      "e": 0.23,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.906,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 2.329,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 10.0
+    },
+    {
+      "e": 0.32,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.906,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 4.975,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 40.0
+    },
+    {
+      "e": 0.43,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 5.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.906,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 4.296,
+      "foil_to_inner": 4.182,
+      "foil_to_outer": 4.379,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 26.184,
+      "terminal_x_mm": 0.0,
+      "snap_lift_mm": 76.67
+    },
+    {
+      "e": 0.5,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 3.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.9,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 2.428,
+      "foil_to_inner": 3.164,
+      "foil_to_outer": 6.219,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 29.463,
+      "terminal_x_mm": -2.0,
+      "snap_lift_mm": 80.0
+    },
+    {
+      "e": 0.52,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 2.73,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.9,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 1.632,
+      "foil_to_inner": 2.817,
+      "foil_to_outer": 6.937,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 29.463,
+      "terminal_x_mm": -2.8,
+      "snap_lift_mm": 80.0
+    },
+    {
+      "e": 0.55,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 1.53,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.9,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 0.438,
+      "foil_to_inner": 2.233,
+      "foil_to_outer": 8.011,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 29.463,
+      "terminal_x_mm": -4.0,
+      "snap_lift_mm": 80.0
+    },
+    {
+      "e": 0.57,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 2.754,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.9,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 1.66,
+      "foil_to_inner": 2.233,
+      "foil_to_outer": 8.011,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 29.463,
+      "terminal_x_mm": -4.0,
+      "snap_lift_mm": 80.0
+    },
+    {
+      "e": 0.62,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 8.228,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 15.9,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 3.369,
+      "foil_to_inner": 2.233,
+      "foil_to_outer": 8.011,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 29.463,
+      "terminal_x_mm": -4.0,
+      "snap_lift_mm": 80.0
+    },
+    {
+      "e": 0.74,
+      "plate_to_fork": 0.0,
+      "cable_to_collar": 15.361,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 17.206,
+      "cover_to_collar": 10.187,
+      "base_to_collar": 15.925,
+      "foil_to_inner": 12.599,
+      "foil_to_outer": 13.522,
+      "screw_to_plate": 17.157,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 29.463,
+      "terminal_x_mm": -4.0,
+      "snap_lift_mm": 80.0
+    },
+    {
+      "e": 0.85,
+      "plate_to_fork": 6.0,
+      "cable_to_collar": 17.401,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 17.206,
+      "cover_to_collar": 9.991,
+      "base_to_collar": 19.575,
+      "foil_to_inner": 18.056,
+      "foil_to_outer": 15.986,
+      "screw_to_plate": 23.15,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 33.993,
+      "terminal_x_mm": -4.0,
+      "snap_lift_mm": 80.0
+    },
+    {
+      "e": 1.0,
+      "plate_to_fork": 15.875,
+      "cable_to_collar": 24.08,
+      "cable_to_base": 0.429,
+      "cable_to_lid": 17.206,
+      "cover_to_collar": 13.928,
+      "base_to_collar": 27.525,
+      "foil_to_inner": 27.681,
+      "foil_to_outer": 23.9,
+      "screw_to_plate": 33.587,
+      "rigid_to_collar": 1.779,
+      "soft_to_rigid": 42.04,
+      "terminal_x_mm": -4.0,
+      "snap_lift_mm": 80.0
+    }
+  ],
+  "poses": [
+    [
+      0,
+      -10.0
+    ],
+    [
+      0,
+      -5.0
+    ],
+    [
+      0,
+      0.0
+    ],
+    [
+      0,
+      5.0
+    ],
+    [
+      0,
+      10.0
+    ],
+    [
+      1,
+      -10.0
+    ],
+    [
+      1,
+      -5.0
+    ],
+    [
+      1,
+      0.0
+    ],
+    [
+      1,
+      5.0
+    ],
+    [
+      1,
+      10.0
+    ],
+    [
+      2,
+      -10.0
+    ],
+    [
+      2,
+      -5.0
+    ],
+    [
+      2,
+      0.0
+    ],
+    [
+      2,
+      5.0
+    ],
+    [
+      2,
+      10.0
+    ],
+    [
+      3,
+      -10.0
+    ],
+    [
+      3,
+      -5.0
+    ],
+    [
+      3,
+      0.0
+    ],
+    [
+      3,
+      5.0
+    ],
+    [
+      3,
+      10.0
+    ],
+    [
+      4,
+      -10.0
+    ],
+    [
+      4,
+      -5.0
+    ],
+    [
+      4,
+      0.0
+    ],
+    [
+      4,
+      5.0
+    ],
+    [
+      4,
+      10.0
+    ]
+  ],
+  "motion_min_mm": {
+    "shank": 4.04,
+    "Signál 01 | pata až pohyblivý vývod": 17.887,
+    "Signál 02 | dynamická smyčka kotníku": 29.93,
+    "fork_to_slider": 0.5
+  },
+  "motion_pairs": {
+    "shank": [
+      0,
+      -10,
+      "B47 | vnitřní pevná ploška s boční stojinou",
+      "Pouzdro | vedení lišty a objímka holeně"
+    ],
+    "Signál 01 | pata až pohyblivý vývod": [
+      0,
+      5,
+      "B47 | servisní víko vedení",
+      "Signál 01 | pata až pohyblivý vývod"
+    ],
+    "Signál 02 | dynamická smyčka kotníku": [
+      0,
+      -5,
+      "B47 | pevné vedení přes límec",
+      "Signál 02 | dynamická smyčka kotníku"
+    ],
+    "fork_to_slider": [
+      0,
+      -5
+    ]
+  }
+}

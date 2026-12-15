@@ -1,0 +1,160 @@
+{
+  "protected_source_hashes": {
+    "osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+    "studie-naslapu-eu47.blend": "D1EB0C5D16E3CC749DED2DE91A85110AF1B4ED33A6C1D454AF896AA5915006D8",
+    "studie-naslapu-eu47-bocni.blend": "99545A74556074EA6F439F5BD8FD0FCB8B7D175AF6776128BFF0EB03011CFA57"
+  },
+  "retained_electrical_signatures": 183,
+  "topology": {
+    "pevná patní miska s boční stojinou": [
+      1,
+      0
+    ],
+    "vyjímatelná měkká stélka": [
+      1,
+      0
+    ],
+    "kotníková vidlice": [
+      1,
+      0
+    ],
+    "límec vnější": [
+      1,
+      0
+    ],
+    "límec vnitřní": [
+      1,
+      0
+    ],
+    "řez podlahou boty": [
+      1,
+      0
+    ],
+    "ramenní šroub M4 -40.5": [
+      1,
+      0
+    ],
+    "ramenní šroub M4 -24.5": [
+      1,
+      0
+    ]
+  },
+  "assembly_mm": {
+    "cup_to_outer_collar": 2.782,
+    "cup_to_inner_collar": 2.624,
+    "liner_to_cup": 0.0,
+    "liner_to_outer": 6.855,
+    "liner_to_inner": 3.817,
+    "cup_to_floor": 0.0,
+    "cup_to_fork": 0.0
+  },
+  "outboard_collar_lower_bound_mm": 1.657,
+  "inboard_collar_lower_bound_mm": 1.092,
+  "liner_bedding_mm": {
+    "bottom_vertices": 4935,
+    "max_distance_to_shell": 1.7059845049516298e-05,
+    "min_thickness_z": 2.7999954223632812,
+    "max_thickness_z": 5.493438720703125
+  },
+  "service_samples": [
+    [
+      0,
+      {
+        "soft_rigid": 0.0,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 0.05,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      0.125,
+      {
+        "soft_rigid": 0.0,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 5.672,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      0.25,
+      {
+        "soft_rigid": 0.0,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 17.157,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      0.35,
+      {
+        "soft_rigid": 4.636,
+        "soft_outer": 6.855,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 17.157,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      0.55,
+      {
+        "soft_rigid": 9.588,
+        "soft_outer": 23.02,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 17.157,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      0.72,
+      {
+        "soft_rigid": 27.865,
+        "soft_outer": 48.789,
+        "rigid_fork": 0.0,
+        "bolt_rigid": 17.157,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      0.76,
+      {
+        "soft_rigid": 27.865,
+        "soft_outer": 48.789,
+        "rigid_fork": 2.286,
+        "bolt_rigid": 19.436,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      0.85,
+      {
+        "soft_rigid": 27.865,
+        "soft_outer": 48.789,
+        "rigid_fork": 7.429,
+        "bolt_rigid": 24.579,
+        "rigid_outer": 2.782
+      }
+    ],
+    [
+      1.0,
+      {
+        "soft_rigid": 27.865,
+        "soft_outer": 48.789,
+        "rigid_fork": 15.875,
+        "bolt_rigid": 33.587,
+        "rigid_outer": 2.782
+      }
+    ]
+  ],
+  "bilateral_max_transform_error": 8.940696716308594e-08,
+  "continuous_shank_clearance_lower_bound_mm": {
+    "C47 X+ | pevná patní miska s boční stojinou": 1.005,
+    "C47 X+ | vyjímatelná měkká stélka": 17.648,
+    "C47 X+ | ramenní šroub M4 -40.5": 17.223,
+    "C47 X+ | ramenní šroub M4 -24.5": 4.149,
+    "C47 X+ | kotníková vidlice": 0.321
+  },
+  "observation": "Trojúhelníkové AABB, intervalové krytí −10 až +10°, pět poloh a ověřené zrcadlení. Vidlice a čep tvoří zamýšlený rotační spoj."
+}

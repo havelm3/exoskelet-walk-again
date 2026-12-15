@@ -6,7 +6,7 @@ from mathutils import Vector
 OUT=Path(__file__).resolve().parent
 ROOT=OUT.parents[1];STUDY=ROOT/"cast_study/patni-misky-eu47"
 SOURCE=STUDY/"0.2.0/patni-misky-eu47.blend";FIT=STUDY/"0.6.0/pruchod-oznacenou-stenou.blend"
-MAIN=ROOT/"design/osazena-strana.blend"
+MAIN=ROOT/"design/hlavni-model/osazena-strana.blend"
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest().upper()
 def objects(side):
     return bpy.context.scene.objects["C47 "+side+" | pevná patní miska s boční stojinou"]
@@ -37,7 +37,7 @@ def setup_view(obj,side):
                 s.overlay.show_floor=False;s.shading.color_type="OBJECT"
 def build():
     assert sha(SOURCE)=="341AFA9C721EBC456BA333220CC0F9003D81B9ABA522F265E522693D765DFFED"
-    assert sha(MAIN)=="FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92"
+    assert sha(MAIN)=="E75333A885A45A74022A6976522A6E361B3B9F1C76CC518A3C48954F5A842DE6"
     bpy.ops.wm.open_mainfile(filepath=str(SOURCE));samples={}
     for side in ("X+","X−"):
         ob=objects(side);v,f=extract(ob.data);ob.data.calc_loop_triangles()

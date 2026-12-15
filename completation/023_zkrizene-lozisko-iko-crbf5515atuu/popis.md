@@ -10,6 +10,6 @@ Jeden katalogový montážní celek. Ø55 × Ø120 × 15 mm. Vnitřní 8× M5 na
 
 **Materiál a postup.** Katalogové ložisko IKO CRBF5515ATUU. Nakupovaný celek z katalogu IKO, včetně vnitřních prvků. Digitální model zobrazuje montážní obálku a příklady válečků. Katalog uvádí 960 g pro celé ložisko.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno IKO | IKO pevný vnější kroužek; Koleno IKO | IKO otočný vnitřní kroužek a dalších 32 sítí. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/nosne-klouby.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno IKO | IKO pevný vnější kroužek; Koleno IKO | IKO otočný vnitřní kroužek a dalších 32 sítí. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/nosne-klouby.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART013](../013_holenni-nosnik-s-kolennim-unasecem/README.md) · [ART024](../024_upevneni-krouzku-a-unasece-m5/README.md) · [ART025](../025_vnejsi-viko-pasivniho-kolena/README.md).

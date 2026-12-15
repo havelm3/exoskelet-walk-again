@@ -10,6 +10,6 @@ Patka Ø7 × 3,15 mm, modelové jádro Ø2,1. Lepí se na pevnou čelist a drž�
 
 **Materiál a postup.** Kovová závitová patka, pracovní model z oceli. Obrábět příložnou patku s otvorem pro skutečný závit nebo vložku. Prověřit lepicí plochu a plnou délku závitu. 0,11 cm³ × 7,85 g/cm³ = **0,87 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | patka závitové vložky. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/vnitrni_kryty.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | patka závitové vložky. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/vnitrni_kryty.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART027](../027_vnitrni-clona-kolenniho-dorazu/README.md) · [ART029](../029_lepici-film-kotevni-patky/README.md) · [ART030](../030_sroub-kotevni-patky-clony-m2-5/README.md).

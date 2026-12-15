@@ -10,6 +10,6 @@ Jedna u každého konce zdvihu. Radiální rozsah R39,6 až 60,65 a úhlový vý
 
 **Materiál a postup.** PA12, návrhový materiál vzorku. Tvarová maketa pro kontrolu pohybu, případně SLS PA12. Definitivní technologii spojení, tloušťku a houževnatost ověřit na nárazovém vzorku. 0,21 cm³ × 1,01 g/cm³ = **0,21 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | přepážka zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | přepážka zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART034](../034_zadni-kapsa-dorazu/README.md) · [ART037](../037_stiraci-brit-prepazky/README.md) · [ART039](../039_spoj-prepazky/README.md) · [ART040](../040_sedlo-prepazky/README.md).

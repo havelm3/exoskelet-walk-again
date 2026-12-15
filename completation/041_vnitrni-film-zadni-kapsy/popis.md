@@ -10,6 +10,6 @@ Lepená sektorová vrstva mezi sedlem a protikusem, R60,65 až 60,89. Zkontrolov
 
 **Materiál a postup.** Technický lepicí film, typ a hustota otevřené. Vyříznout z kalibrovaného filmu podle tvaru sedla. Stanovit lepidlo, přípravu materiálu a podmínky vytvrzení. Hmotnost celého dílu vyžaduje hmotnostní specifikaci nebo vážení vzorku.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | vnitřní film zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | vnitřní film zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART040](../040_sedlo-prepazky/README.md).

@@ -134,7 +134,7 @@ def preview(data):
         dr.line((start,y,end,y),fill=color,width=3)
         for x in (start,end): dr.line((x,y-6,x,y+6),fill=color,width=3)
         text(55,y-25,title,17,True,color); text(end+12,y-11,f"{hi-lo:.0f} mm",19,True,color)
-    front=Image.open(ROOT/"design/osazena-strana.png").convert("RGB")
+    front=Image.open(ROOT/"design/nahledy/osazena-strana.png").convert("RGB")
     front=front.crop((0,61,front.width//2,front.height))
     front.thumbnail((289,355),Image.Resampling.LANCZOS)
     im.paste(front,(1225,230))

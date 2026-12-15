@@ -10,7 +10,7 @@ Pružná kruhová obruba tvoří hranu průchodu u rotujícího překryvu. R60,9
 
 **Materiál a postup.** Pružný elastomer, tvrdost a hustota otevřené. Předběžně výsek nebo tvarovaný pružný profil. Tvrdost, tření, upevnění a výrobní tolerance souvisejí s skutečným protikusem. Hmotnost celého dílu vyžaduje hmotnostní specifikaci nebo vážení vzorku.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | měkký lem čelní clony. Tvary a umístění přebírá [studie holeně](../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../design/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | měkký lem čelní clony. Tvary a umístění přebírá [studie holeně](../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../design/skripty/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART027](../../../027_vnitrni-clona-kolenniho-dorazu/README.md) · [ART032](../../../032_rotujici-prekryv-kolena/README.md).
 

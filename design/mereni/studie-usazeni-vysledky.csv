@@ -1,0 +1,172 @@
+﻿scénář;póza těla;póza rámu;koleno ΔY mm;koleno ΔZ mm;koleno ΔYZ mm;kyčel ΔY mm;kyčel ΔZ mm;kyčel ΔYZ mm;druh;díl;nejmenší vzorek mm;vrcholy pod povrchem;vrcholy celkem;křížení trojúhelníků
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Stehenní upínka;-31.321;700;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-23.489;518;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-30.555;637;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální posun ven +10 mm X;Stehenní upínka;-33.423;642;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-30.112;660;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Dolní stehenní upínka;-26.005;776;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Podkolenní upínka;-12.336;549;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Lýtková upínka;-14.468;699;776;
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-15.573;365;729;1
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-16.951;729;729;0
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.073;182;729;1
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-7.789;401;729;1
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;A | napojení na tuhou pánevní výztuhu;29.541;0;2986;0
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;A | stehenní nosník mezi oběma klouby;21.879;0;5016;0
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.537;0;1912;0
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Holeň | zadní díl pláště;21.379;0;421;0
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Holeň | odnímatelné přední víko;21.372;0;266;0
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Plášť X+ | vnitřní díl s okny;7.858;0;4792;0
+stoj;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Plášť X+ | boční víko;32.906;0;5410;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;textil;Stehenní upínka;-31.321;700;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-23.489;518;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-30.555;637;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;virtuální posun ven +10 mm X;Stehenní upínka;-33.423;642;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-30.112;660;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;textil;Dolní stehenní upínka;-26.005;776;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;textil;Podkolenní upínka;-12.336;549;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;textil;Lýtková upínka;-14.468;699;776;
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-15.573;365;729;1
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-16.951;729;729;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.073;182;729;1
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-7.789;401;729;1
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;A | napojení na tuhou pánevní výztuhu;29.556;0;2986;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;A | stehenní nosník mezi oběma klouby;21.879;0;5016;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.537;0;1912;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Holeň | zadní díl pláště;21.379;0;421;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Holeň | odnímatelné přední víko;21.372;0;266;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Plášť X+ | vnitřní díl s okny;7.858;0;4792;0
+mezifáze;1;1;0.0;-0.0;0.0;0.0;-0.0;0.0;pevný díl;Plášť X+ | boční víko;32.906;0;5410;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Stehenní upínka;-31.321;700;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-23.489;518;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-30.555;637;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální posun ven +10 mm X;Stehenní upínka;-33.423;642;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-30.112;660;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Dolní stehenní upínka;-26.005;776;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Podkolenní upínka;-12.336;549;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Lýtková upínka;-14.468;699;776;
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-15.573;365;729;1
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-16.951;729;729;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.073;182;729;1
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-7.789;401;729;1
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;A | napojení na tuhou pánevní výztuhu;29.549;0;2986;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;A | stehenní nosník mezi oběma klouby;17.361;0;5016;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.537;0;1912;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Holeň | zadní díl pláště;21.379;0;421;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Holeň | odnímatelné přední víko;21.372;0;266;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Plášť X+ | vnitřní díl s okny;7.858;0;4792;0
+hlubší;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Plášť X+ | boční víko;0.342;0;5410;0
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;textil;Stehenní upínka;-49.5;515;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-41.672;380;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-49.245;480;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;virtuální posun ven +10 mm X;Stehenní upínka;-49.335;532;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-48.804;513;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;textil;Dolní stehenní upínka;-42.81;655;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;textil;Podkolenní upínka;-14.549;684;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;textil;Lýtková upínka;-12.442;631;776;
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-15.448;365;729;1
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-15.674;662;729;1
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-5.915;191;729;1
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-5.924;205;729;1
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;A | napojení na tuhou pánevní výztuhu;31.01;0;2986;0
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;A | stehenní nosník mezi oběma klouby;20.832;0;5016;0
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.812;0;1912;0
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Holeň | zadní díl pláště;21.417;0;421;0
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Holeň | odnímatelné přední víko;21.411;0;266;0
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Plášť X+ | vnitřní díl s okny;9.213;0;4792;0
+bérec +20;2;2;-3.964;19.603;20.0;-3.964;19.603;20.0;pevný díl;Plášť X+ | boční víko;2.808;0;5410;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;textil;Stehenní upínka;-30.426;684;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-22.58;500;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-30.236;611;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;virtuální posun ven +10 mm X;Stehenní upínka;-31.594;640;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-29.778;634;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;textil;Dolní stehenní upínka;-24.37;776;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;textil;Podkolenní upínka;-12.336;549;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;textil;Lýtková upínka;-14.468;699;776;
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-15.6;365;729;1
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-15.939;729;729;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.073;182;729;1
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-7.789;401;729;1
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;A | napojení na tuhou pánevní výztuhu;11.694;0;2986;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;A | stehenní nosník mezi oběma klouby;16.476;0;5016;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.537;0;1912;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Holeň | zadní díl pláště;21.379;0;421;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Holeň | odnímatelné přední víko;21.372;0;266;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Plášť X+ | vnitřní díl s okny;8.717;0;4792;0
+stehno +20;2;2;0.0;-0.0;0.0;17.234;10.148;20.0;pevný díl;Plášť X+ | boční víko;-1.416;10;5410;1
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;textil;Stehenní upínka;-41.211;674;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-33.385;458;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-40.534;583;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;virtuální posun ven +10 mm X;Stehenní upínka;-42.558;633;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-40.083;626;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;textil;Dolní stehenní upínka;-35.841;776;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;textil;Podkolenní upínka;-12.336;549;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;textil;Lýtková upínka;-14.468;699;776;
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-15.897;365;729;1
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-17.287;729;729;0
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.073;182;729;1
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-7.789;401;729;1
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;A | napojení na tuhou pánevní výztuhu;34.723;0;2986;0
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;A | stehenní nosník mezi oběma klouby;18.583;0;5016;0
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.537;0;1912;0
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Holeň | zadní díl pláště;21.379;0;421;0
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Holeň | odnímatelné přední víko;21.372;0;266;0
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Plášť X+ | vnitřní díl s okny;7.625;0;4792;0
+posun tibie 10;2;2;-5.736;8.191;10.0;-5.736;8.192;10.0;pevný díl;Plášť X+ | boční víko;2.101;0;5410;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Stehenní upínka;-24.868;625;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-17.15;403;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-25.832;547;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální posun ven +10 mm X;Stehenní upínka;-27.883;578;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-22.514;546;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Dolní stehenní upínka;-25.199;776;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Podkolenní upínka;-12.336;549;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;textil;Lýtková upínka;-14.468;699;776;
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-11.416;365;729;1
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-15.29;729;729;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.073;182;729;1
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-7.789;401;729;1
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;A | napojení na tuhou pánevní výztuhu;29.541;0;2986;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;A | stehenní nosník mezi oběma klouby;22.51;0;5016;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.537;0;1912;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Holeň | zadní díl pláště;21.379;0;421;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Holeň | odnímatelné přední víko;21.372;0;266;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Plášť X+ | vnitřní díl s okny;7.858;0;4792;0
+horní obvod -50;0;0;0.0;0.0;0.0;0.0;-0.0;0.0;pevný díl;Plášť X+ | boční víko;35.276;0;5410;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Stehenní upínka;-31.321;700;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální 1.12× v rovině pásu;Stehenní upínka;-23.489;518;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-30.555;637;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální posun ven +10 mm X;Stehenní upínka;-33.423;642;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;virtuální sklon 20° kolem úchytu;Stehenní upínka;-30.112;660;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Dolní stehenní upínka;-26.005;776;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Podkolenní upínka;-12.336;549;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;textil;Lýtková upínka;-14.468;699;776;
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Stehenní upínka | hladká vnitřní deska;-15.698;365;729;1
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-16.951;729;729;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.073;182;729;1
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Lýtková upínka | hladká vnitřní deska;-7.789;401;729;1
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;A | napojení na tuhou pánevní výztuhu;29.549;0;2986;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;A | stehenní nosník mezi oběma klouby;17.361;0;5016;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Holenní spojka X+ | koleno ke kotníku;31.537;0;1912;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Holeň | zadní díl pláště;21.379;0;421;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Holeň | odnímatelné přední víko;21.372;0;266;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Plášť X+ | vnitřní díl s okny;7.858;0;4792;0
+širší pánev +20;2;2;0.0;-0.0;0.0;0.0;0.0;0.0;pevný díl;Plášť X+ | boční víko;0.342;0;5410;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;textil;Stehenní upínka;-66.599;331;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;virtuální 1.12× v rovině pásu;Stehenní upínka;-71.665;316;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;virtuální posun o 20 mm dolů po stehně;Stehenní upínka;-67.932;340;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;virtuální posun ven +10 mm X;Stehenní upínka;-66.51;321;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;virtuální sklon 20° kolem úchytu;Stehenní upínka;-63.778;322;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;textil;Dolní stehenní upínka;-63.256;440;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;textil;Podkolenní upínka;-23.999;260;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;textil;Lýtková upínka;-22.641;495;776;
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Stehenní upínka | hladká vnitřní deska;31.456;0;729;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Dolní stehenní upínka | hladká vnitřní deska;-4.277;99;729;1
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Podkolenní upínka | hladká vnitřní deska;-4.22;95;729;1
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Lýtková upínka | hladká vnitřní deska;-8.098;305;729;1
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;A | napojení na tuhou pánevní výztuhu;83.723;0;2986;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;A | stehenní nosník mezi oběma klouby;29.148;0;5016;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Holenní spojka X+ | koleno ke kotníku;32.008;0;1912;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Holeň | zadní díl pláště;20.949;0;421;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Holeň | odnímatelné přední víko;20.945;0;266;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Plášť X+ | vnitřní díl s okny;9.333;0;4792;0
+odlišné pózy;1;2;20.44;3.579;20.751;-105.631;129.693;167.267;pevný díl;Plášť X+ | boční víko;29.651;0;5410;0

@@ -10,7 +10,7 @@ Nosný pás obepíná měkkou výstelku. P001 předepisuje délku střední lini
 
 **Materiál a postup.** Nosná tkanina, materiál a plošná hmotnost otevřené. Vystřihnout rozvin po zaměření těla, švů a přídavků, obšít hrany a připravit zkušební zakončení. Uváděný model je v sevřeném tvaru. Hmotnost celého dílu vyžaduje hmotnostní specifikaci nebo vážení vzorku.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: FIT X− | bérec | lýtková | textilní nosný pás. Tvary a umístění přebírá [studie holeně](../../../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: FIT X− | bérec | lýtková | textilní nosný pás. Tvary a umístění přebírá [studie holeně](../../../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART019](../../../../../019_mekka-bercova-vystelka/README.md) · [ART020](../../../../../020_hladka-vnitrni-pritlacna-desticka/README.md) · [ART021](../../../../../021_vnejsi-pritlacna-desticka-s-pripojem/README.md) · [ART022](../../../../../022_sroub-pritlacnych-desticek-m2/README.md).
 

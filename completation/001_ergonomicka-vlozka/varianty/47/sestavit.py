@@ -13,7 +13,7 @@ from geometrie import geometry
 
 ARTICLE=HERE.parents[1]
 BUILD=ARTICLE/"manufactory/varianty/47/0.1.0.1"
-MAIN=ARTICLE.parents[1]/"design/osazena-strana.blend"
+MAIN=ARTICLE.parents[1]/"design/hlavni-model/osazena-strana.blend"
 STL=BUILD/"001-47-0.1.0.1-mm.stl"
 DEBUG=Path(sys.argv[sys.argv.index("--")+1]) if "--" in sys.argv else HERE
 DEBUG.mkdir(parents=True,exist_ok=True)

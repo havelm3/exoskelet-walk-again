@@ -10,6 +10,6 @@ Doplňková poddajná patka pouze na konci A, R39,6 až 41,25. Zdroj ji na konci
 
 **Materiál a postup.** Pružný elastomer, tvrdost a hustota otevřené. Předběžně výsek nebo tvarovaný pružný profil. Tvrdost, tření, upevnění a výrobní tolerance souvisejí s skutečným protikusem. Hmotnost celého dílu vyžaduje hmotnostní specifikaci nebo vážení vzorku.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | měkká pata zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | měkká pata zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART036](../036_prepazka-zadni-kapsy/README.md) · [ART037](../037_stiraci-brit-prepazky/README.md).

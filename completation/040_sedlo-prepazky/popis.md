@@ -10,6 +10,6 @@ Podklad na pevné části, rozsah R58,8 až 60,65. Navazuje na samostatný tenk�
 
 **Materiál a postup.** PA12, návrhový materiál vzorku. Tvarová maketa pro kontrolu pohybu, případně SLS PA12. Definitivní technologii spojení, tloušťku a houževnatost ověřit na nárazovém vzorku. 0,09 cm³ × 1,01 g/cm³ = **0,09 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | sedlo přepážky zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | sedlo přepážky zadní kapsy A. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART036](../036_prepazka-zadni-kapsy/README.md) · [ART041](../041_vnitrni-film-zadni-kapsy/README.md).

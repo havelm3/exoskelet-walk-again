@@ -10,7 +10,7 @@ Vyjímatelná měkká vrstva mezi kůží a páskem. Rozměr je pro figurínu P0
 
 **Materiál a postup.** Uzavřená pružná pěna, druh a tvrdost otevřené. Tvarování nebo řezání měkké vrstvy podle fyzického modelu, pro vzorek bez zatížení. Volba musí zohlednit stlačení, tření a čištění. Hmotnost celého dílu vyžaduje hmotnostní specifikaci nebo vážení vzorku.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: FIT X− | bérec | podkolenní | výstelka s měkkým lemem. Tvary a umístění přebírá [studie holeně](../../../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: FIT X− | bérec | podkolenní | výstelka s měkkým lemem. Tvary a umístění přebírá [studie holeně](../../../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART018](../../../../../018_textilni-pas-bercove-manzety/README.md) · [ART020](../../../../../020_hladka-vnitrni-pritlacna-desticka/README.md).
 

@@ -10,6 +10,6 @@ Zadní sektorová stěna přes dráhu 90° včetně bočního přesahu, R60,55 a
 
 **Materiál a postup.** PA12, návrhový materiál vzorku. Tvarová maketa pro kontrolu pohybu, případně SLS PA12. Definitivní technologii spojení, tloušťku a houževnatost ověřit na nárazovém vzorku. 3,48 cm³ × 1,01 g/cm³ = **3,52 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | zadní kapsa. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | zadní kapsa. Tvary a umístění přebírá [studie holeně](../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../design/skripty/bocni_uzaver.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART035](../035_vratny-lem-zadni-kapsy/README.md) · [ART036](../036_prepazka-zadni-kapsy/README.md) · [ART043](../043_vnejsi-patka-zadni-kapsy/README.md).
