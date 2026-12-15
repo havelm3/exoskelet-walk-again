@@ -1,0 +1,21 @@
+{
+  "before": 174,
+  "after": 170,
+  "unchanged": 164,
+  "changed": [
+    "A | napojení na tuhou pánevní výztuhu",
+    "FIT X− | A | napojení na tuhou pánevní výztuhu",
+    "Kyčel L | patka závitové vložky",
+    "Kyčel L | patka závitové vložky.001",
+    "Kyčel P | patka závitové vložky",
+    "Kyčel P | patka závitové vložky.001"
+  ],
+  "removed": [
+    "Kyčel L | lepicí film patky",
+    "Kyčel L | lepicí film patky.001",
+    "Kyčel P | lepicí film patky",
+    "Kyčel P | lepicí film patky.001"
+  ],
+  "source": "31616E4D826728E177505F9E677BE4373D22311923B4E9132160FB45F81D4981",
+  "release": "48512C9AB185F8909C4C7B11373DEC9A103B8A765ECD7A6BC1980108DF90EB1F"
+}

@@ -1,0 +1,3532 @@
+[
+  {
+    "position": 1,
+    "id": "049",
+    "variant": "tvar-01",
+    "name": "Polovina nosného pánevního oblouku",
+    "strana": "X+",
+    "source": [
+      "FIT X+ | polovina pánevní výztuhy"
+    ],
+    "center_mm": [
+      124.9853286743164,
+      107.50001525878906,
+      955.0000610351562
+    ],
+    "size_mm": [
+      241.77064514160156,
+      179.00003051757812,
+      77.9998779296875
+    ],
+    "open_states": [],
+    "object": "ART049 / 001 / Polovina nosného pánevního oblouku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 2,
+    "id": "049",
+    "variant": "tvar-02",
+    "name": "Polovina nosného pánevního oblouku",
+    "strana": "X−",
+    "source": [
+      "FIT X− | polovina pánevní výztuhy"
+    ],
+    "center_mm": [
+      -116.98533630371094,
+      107.50001525878906,
+      955.0000610351562
+    ],
+    "size_mm": [
+      241.77066040039062,
+      179.00003051757812,
+      77.9998779296875
+    ],
+    "open_states": [],
+    "object": "ART049 / 002 / Polovina nosného pánevního oblouku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 3,
+    "id": "050",
+    "variant": "spolecna",
+    "name": "Zadní spojovací příložka pánve",
+    "strana": "střed",
+    "source": [
+      "FIT pánev | zadní spojovací příložka"
+    ],
+    "center_mm": [
+      4.0,
+      199.50001525878906,
+      986.0001220703125
+    ],
+    "size_mm": [
+      80.00000762939453,
+      4.999969482421875,
+      18.0
+    ],
+    "open_states": [],
+    "object": "ART050 / 003 / Zadní spojovací příložka pánve",
+    "version": "0.1.0"
+  },
+  {
+    "position": 4,
+    "id": "051",
+    "variant": "m5x22",
+    "name": "Šroub zadního spoje pánve",
+    "strana": "X−",
+    "source": [
+      "FIT pánev | spoj M5 dřík -10",
+      "FIT pánev | spoj M5 hlava -10"
+    ],
+    "center_mm": [
+      -10.000001907348633,
+      193.5,
+      986.0001220703125
+    ],
+    "size_mm": [
+      8.5,
+      27.0,
+      8.5
+    ],
+    "open_states": [],
+    "object": "ART051 / 004 / Šroub zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 5,
+    "id": "051",
+    "variant": "m5x22",
+    "name": "Šroub zadního spoje pánve",
+    "strana": "X−",
+    "source": [
+      "FIT pánev | spoj M5 dřík -22",
+      "FIT pánev | spoj M5 hlava -22"
+    ],
+    "center_mm": [
+      -22.000003814697266,
+      193.5,
+      986.0001220703125
+    ],
+    "size_mm": [
+      8.5,
+      27.0,
+      8.5
+    ],
+    "open_states": [],
+    "object": "ART051 / 005 / Šroub zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 6,
+    "id": "051",
+    "variant": "m5x22",
+    "name": "Šroub zadního spoje pánve",
+    "strana": "X+",
+    "source": [
+      "FIT pánev | spoj M5 dřík 18",
+      "FIT pánev | spoj M5 hlava 18"
+    ],
+    "center_mm": [
+      18.0,
+      193.5,
+      986.0001220703125
+    ],
+    "size_mm": [
+      8.5,
+      27.0,
+      8.5
+    ],
+    "open_states": [],
+    "object": "ART051 / 006 / Šroub zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 7,
+    "id": "051",
+    "variant": "m5x22",
+    "name": "Šroub zadního spoje pánve",
+    "strana": "X+",
+    "source": [
+      "FIT pánev | spoj M5 dřík 30",
+      "FIT pánev | spoj M5 hlava 30"
+    ],
+    "center_mm": [
+      30.00000762939453,
+      193.5,
+      986.0001220703125
+    ],
+    "size_mm": [
+      8.500001907348633,
+      27.0,
+      8.5
+    ],
+    "open_states": [],
+    "object": "ART051 / 007 / Šroub zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 8,
+    "id": "052",
+    "variant": "m5-pruchozi",
+    "name": "Matice zadního spoje pánve",
+    "strana": "X−",
+    "source": [
+      "FIT pánev | spoj M5 matice -10"
+    ],
+    "center_mm": [
+      -10.000001907348633,
+      183.0,
+      986.0001220703125
+    ],
+    "size_mm": [
+      8.0,
+      4.0,
+      9.2376708984375
+    ],
+    "open_states": [],
+    "object": "ART052 / 008 / Matice zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 9,
+    "id": "052",
+    "variant": "m5-pruchozi",
+    "name": "Matice zadního spoje pánve",
+    "strana": "X−",
+    "source": [
+      "FIT pánev | spoj M5 matice -22"
+    ],
+    "center_mm": [
+      -22.000003814697266,
+      183.0,
+      986.0001220703125
+    ],
+    "size_mm": [
+      8.0,
+      4.0,
+      9.2376708984375
+    ],
+    "open_states": [],
+    "object": "ART052 / 009 / Matice zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 10,
+    "id": "052",
+    "variant": "m5-pruchozi",
+    "name": "Matice zadního spoje pánve",
+    "strana": "X+",
+    "source": [
+      "FIT pánev | spoj M5 matice 18"
+    ],
+    "center_mm": [
+      18.0,
+      183.0,
+      986.0001220703125
+    ],
+    "size_mm": [
+      8.0,
+      4.0,
+      9.2376708984375
+    ],
+    "open_states": [],
+    "object": "ART052 / 010 / Matice zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 11,
+    "id": "052",
+    "variant": "m5-pruchozi",
+    "name": "Matice zadního spoje pánve",
+    "strana": "X+",
+    "source": [
+      "FIT pánev | spoj M5 matice 30"
+    ],
+    "center_mm": [
+      30.000003814697266,
+      183.0,
+      986.0001220703125
+    ],
+    "size_mm": [
+      7.999998092651367,
+      4.0,
+      9.2376708984375
+    ],
+    "open_states": [],
+    "object": "ART052 / 011 / Matice zadního spoje pánve",
+    "version": "0.2.0"
+  },
+  {
+    "position": 12,
+    "id": "053",
+    "variant": "celist-m4",
+    "name": "Objímka zadní stojiny",
+    "strana": "X−",
+    "source": [
+      "Nosič | objímka 0 L"
+    ],
+    "center_mm": [
+      -48.0,
+      185.3000030517578,
+      986.0001220703125
+    ],
+    "size_mm": [
+      11.999996185302734,
+      10.600006103515625,
+      32.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART053 / 012 / Objímka zadní stojiny",
+    "version": "0.2.0"
+  },
+  {
+    "position": 13,
+    "id": "053",
+    "variant": "celist-m4",
+    "name": "Objímka zadní stojiny",
+    "strana": "X+",
+    "source": [
+      "Nosič | objímka 0 P"
+    ],
+    "center_mm": [
+      56.000003814697266,
+      185.3000030517578,
+      986.0001220703125
+    ],
+    "size_mm": [
+      12.000007629394531,
+      10.600006103515625,
+      32.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART053 / 013 / Objímka zadní stojiny",
+    "version": "0.2.0"
+  },
+  {
+    "position": 14,
+    "id": "053",
+    "variant": "tvar-02",
+    "name": "Objímka zadní stojiny",
+    "strana": "X−",
+    "source": [
+      "Nosič | objímka 1 L"
+    ],
+    "center_mm": [
+      -48.0,
+      196.70001220703125,
+      986.0001220703125
+    ],
+    "size_mm": [
+      11.999996185302734,
+      10.5999755859375,
+      32.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART053 / 014 / Objímka zadní stojiny",
+    "version": "0.1.0"
+  },
+  {
+    "position": 15,
+    "id": "053",
+    "variant": "tvar-02",
+    "name": "Objímka zadní stojiny",
+    "strana": "X+",
+    "source": [
+      "Nosič | objímka 1 P"
+    ],
+    "center_mm": [
+      56.000003814697266,
+      196.70001220703125,
+      986.0001220703125
+    ],
+    "size_mm": [
+      12.000007629394531,
+      10.5999755859375,
+      32.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART053 / 015 / Objímka zadní stojiny",
+    "version": "0.1.0"
+  },
+  {
+    "position": 16,
+    "id": "054",
+    "variant": "m4x20",
+    "name": "Šroub objímky zadní stojiny",
+    "strana": "X−",
+    "source": [
+      "Nosič | stahovací M4 L974",
+      "Nosič | hlava M4 L974"
+    ],
+    "center_mm": [
+      -48.0,
+      194.0,
+      974.0
+    ],
+    "size_mm": [
+      7.0,
+      24.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART054 / 016 / Šroub objímky zadní stojiny",
+    "version": "0.2.0"
+  },
+  {
+    "position": 17,
+    "id": "054",
+    "variant": "m4x20",
+    "name": "Šroub objímky zadní stojiny",
+    "strana": "X−",
+    "source": [
+      "Nosič | stahovací M4 L998",
+      "Nosič | hlava M4 L998"
+    ],
+    "center_mm": [
+      -48.0,
+      194.0,
+      998.0
+    ],
+    "size_mm": [
+      7.0,
+      24.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART054 / 017 / Šroub objímky zadní stojiny",
+    "version": "0.2.0"
+  },
+  {
+    "position": 18,
+    "id": "054",
+    "variant": "m4x20",
+    "name": "Šroub objímky zadní stojiny",
+    "strana": "X+",
+    "source": [
+      "Nosič | stahovací M4 P974",
+      "Nosič | hlava M4 P974"
+    ],
+    "center_mm": [
+      56.000003814697266,
+      194.0,
+      974.0
+    ],
+    "size_mm": [
+      7.0,
+      24.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART054 / 018 / Šroub objímky zadní stojiny",
+    "version": "0.2.0"
+  },
+  {
+    "position": 19,
+    "id": "054",
+    "variant": "m4x20",
+    "name": "Šroub objímky zadní stojiny",
+    "strana": "X+",
+    "source": [
+      "Nosič | stahovací M4 P998",
+      "Nosič | hlava M4 P998"
+    ],
+    "center_mm": [
+      56.000003814697266,
+      194.0,
+      998.0
+    ],
+    "size_mm": [
+      7.0,
+      24.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART054 / 019 / Šroub objímky zadní stojiny",
+    "version": "0.2.0"
+  },
+  {
+    "position": 20,
+    "id": "055",
+    "variant": "spolecna",
+    "name": "Zadní stojina pánevního oblouku",
+    "strana": "X−",
+    "source": [
+      "Nosič | stojina oblouku L"
+    ],
+    "center_mm": [
+      -48.0,
+      181.80001831054688,
+      1041.0
+    ],
+    "size_mm": [
+      11.999996185302734,
+      17.599990844726562,
+      77.9998779296875
+    ],
+    "open_states": [],
+    "object": "ART055 / 020 / Zadní stojina pánevního oblouku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 21,
+    "id": "055",
+    "variant": "spolecna",
+    "name": "Zadní stojina pánevního oblouku",
+    "strana": "X+",
+    "source": [
+      "Nosič | stojina oblouku P"
+    ],
+    "center_mm": [
+      56.000003814697266,
+      181.80001831054688,
+      1041.0
+    ],
+    "size_mm": [
+      12.000007629394531,
+      17.599990844726562,
+      77.9998779296875
+    ],
+    "open_states": [],
+    "object": "ART055 / 021 / Zadní stojina pánevního oblouku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 22,
+    "id": "056",
+    "variant": "spolecna",
+    "name": "Nosná deska zadní opory",
+    "strana": "střed",
+    "source": [
+      "Nosič | zádová deska"
+    ],
+    "center_mm": [
+      4.0,
+      177.50001525878906,
+      1131.0
+    ],
+    "size_mm": [
+      152.00001525878906,
+      4.999969482421875,
+      158.0
+    ],
+    "open_states": [],
+    "object": "ART056 / 022 / Nosná deska zadní opory",
+    "version": "0.1.0"
+  },
+  {
+    "position": 23,
+    "id": "057",
+    "variant": "tvar-01",
+    "name": "Tvarované křídlo bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | tvarovaná skořepina L"
+    ],
+    "center_mm": [
+      -34.023406982421875,
+      129.8236846923828,
+      1172.0
+    ],
+    "size_mm": [
+      43.98922348022461,
+      18.009429931640625,
+      184.0
+    ],
+    "open_states": [],
+    "object": "ART057 / 023 / Tvarované křídlo bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 24,
+    "id": "057",
+    "variant": "tvar-02",
+    "name": "Tvarované křídlo bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | tvarovaná skořepina P"
+    ],
+    "center_mm": [
+      42.023414611816406,
+      128.49024963378906,
+      1172.0
+    ],
+    "size_mm": [
+      43.98923110961914,
+      19.33013916015625,
+      184.0
+    ],
+    "open_states": [],
+    "object": "ART057 / 024 / Tvarované křídlo bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 25,
+    "id": "058",
+    "variant": "tvar-01",
+    "name": "Snímatelná bederní výstelka",
+    "strana": "X−",
+    "source": [
+      "Opěrka | odnímatelná výstelka L"
+    ],
+    "center_mm": [
+      -34.025360107421875,
+      123.49139404296875,
+      1172.0
+    ],
+    "size_mm": [
+      38.24809646606445,
+      22.33812713623047,
+      174.0001220703125
+    ],
+    "open_states": [
+      "Vyjmout bederní výstelky"
+    ],
+    "object": "ART058 / 025 / Snímatelná bederní výstelka",
+    "version": "0.1.0"
+  },
+  {
+    "position": 26,
+    "id": "058",
+    "variant": "tvar-02",
+    "name": "Snímatelná bederní výstelka",
+    "strana": "X+",
+    "source": [
+      "Opěrka | odnímatelná výstelka P"
+    ],
+    "center_mm": [
+      42.02536392211914,
+      122.21626281738281,
+      1172.0
+    ],
+    "size_mm": [
+      38.24809265136719,
+      23.43891143798828,
+      174.0001220703125
+    ],
+    "open_states": [
+      "Vyjmout bederní výstelky"
+    ],
+    "object": "ART058 / 026 / Snímatelná bederní výstelka",
+    "version": "0.1.0"
+  },
+  {
+    "position": 27,
+    "id": "059",
+    "variant": "tvar-01",
+    "name": "Kontaktní páska bederní výstelky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | suchý zip L"
+    ],
+    "center_mm": [
+      -33.0,
+      127.03718566894531,
+      1131.000244140625
+    ],
+    "size_mm": [
+      18.000003814697266,
+      7.275428771972656,
+      28.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART059 / 027 / Kontaktní páska bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 28,
+    "id": "059",
+    "variant": "tvar-02",
+    "name": "Kontaktní páska bederní výstelky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | suchý zip L.001"
+    ],
+    "center_mm": [
+      -33.0,
+      132.97439575195312,
+      1226.0
+    ],
+    "size_mm": [
+      18.000003814697266,
+      4.5332794189453125,
+      28.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART059 / 028 / Kontaktní páska bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 29,
+    "id": "059",
+    "variant": "tvar-03",
+    "name": "Kontaktní páska bederní výstelky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | suchý zip P"
+    ],
+    "center_mm": [
+      41.0,
+      125.6767578125,
+      1131.000244140625
+    ],
+    "size_mm": [
+      18.0,
+      8.039306640625,
+      28.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART059 / 029 / Kontaktní páska bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 30,
+    "id": "059",
+    "variant": "tvar-04",
+    "name": "Kontaktní páska bederní výstelky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | suchý zip P.001"
+    ],
+    "center_mm": [
+      41.0,
+      131.87643432617188,
+      1226.0
+    ],
+    "size_mm": [
+      18.0,
+      5.0286712646484375,
+      28.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART059 / 030 / Kontaktní páska bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 31,
+    "id": "060",
+    "variant": "tvar-01",
+    "name": "Příčné žebro bederní opěrky",
+    "strana": "střed",
+    "source": [
+      "Opěrka | zadní spojovací žebro"
+    ],
+    "center_mm": [
+      4.000001907348633,
+      131.63648986816406,
+      1124.0001220703125
+    ],
+    "size_mm": [
+      86.0,
+      8.497337341308594,
+      6.000244140625
+    ],
+    "open_states": [],
+    "object": "ART060 / 031 / Příčné žebro bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 32,
+    "id": "060",
+    "variant": "tvar-02",
+    "name": "Příčné žebro bederní opěrky",
+    "strana": "střed",
+    "source": [
+      "Opěrka | zadní spojovací žebro.001"
+    ],
+    "center_mm": [
+      4.000001907348633,
+      132.48704528808594,
+      1131.0
+    ],
+    "size_mm": [
+      86.0,
+      8.46148681640625,
+      6.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART060 / 032 / Příčné žebro bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 33,
+    "id": "061",
+    "variant": "zavit-33",
+    "name": "Navařovací patka bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | horní navařovací patka L"
+    ],
+    "center_mm": [
+      -27.500003814697266,
+      171.50003051757812,
+      1198.000244140625
+    ],
+    "size_mm": [
+      8.200002670288086,
+      7.0,
+      20.0
+    ],
+    "open_states": [],
+    "object": "ART061 / 033 / Navařovací patka bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 34,
+    "id": "061",
+    "variant": "zavit-34",
+    "name": "Navařovací patka bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | horní navařovací patka P"
+    ],
+    "center_mm": [
+      35.5,
+      171.50003051757812,
+      1198.000244140625
+    ],
+    "size_mm": [
+      8.199995040893555,
+      7.0,
+      20.0
+    ],
+    "open_states": [],
+    "object": "ART061 / 034 / Navařovací patka bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 35,
+    "id": "061",
+    "variant": "zavit-35",
+    "name": "Navařovací patka bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | navařovací patka s pouzdry"
+    ],
+    "center_mm": [
+      -5.5,
+      171.5,
+      1127.0
+    ],
+    "size_mm": [
+      8.600000381469727,
+      7.0,
+      32.0
+    ],
+    "open_states": [],
+    "object": "ART061 / 035 / Navařovací patka bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 36,
+    "id": "061",
+    "variant": "zavit-36",
+    "name": "Navařovací patka bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | navařovací patka s pouzdry.001"
+    ],
+    "center_mm": [
+      13.5,
+      171.5,
+      1127.0
+    ],
+    "size_mm": [
+      8.59999942779541,
+      7.0,
+      32.0
+    ],
+    "open_states": [],
+    "object": "ART061 / 036 / Navařovací patka bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 37,
+    "id": "062",
+    "variant": "tvar-01",
+    "name": "Odnímatelná příruba bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | horní příruba L"
+    ],
+    "center_mm": [
+      -27.500003814697266,
+      166.5,
+      1198.5
+    ],
+    "size_mm": [
+      8.200002670288086,
+      3.0000152587890625,
+      17.0
+    ],
+    "open_states": [],
+    "object": "ART062 / 037 / Odnímatelná příruba bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 38,
+    "id": "062",
+    "variant": "tvar-01",
+    "name": "Odnímatelná příruba bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | horní příruba P"
+    ],
+    "center_mm": [
+      35.5,
+      166.5,
+      1198.5
+    ],
+    "size_mm": [
+      8.199995040893555,
+      3.0000152587890625,
+      17.0
+    ],
+    "open_states": [],
+    "object": "ART062 / 038 / Odnímatelná příruba bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 39,
+    "id": "062",
+    "variant": "tvar-02",
+    "name": "Odnímatelná příruba bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | odnímatelná příruba"
+    ],
+    "center_mm": [
+      -6.231287002563477,
+      166.5,
+      1127.0
+    ],
+    "size_mm": [
+      7.137430191040039,
+      3.0000152587890625,
+      32.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART062 / 039 / Odnímatelná příruba bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 40,
+    "id": "062",
+    "variant": "tvar-03",
+    "name": "Odnímatelná příruba bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | odnímatelná příruba.001"
+    ],
+    "center_mm": [
+      14.229239463806152,
+      166.5,
+      1127.0
+    ],
+    "size_mm": [
+      7.141519546508789,
+      3.0000152587890625,
+      32.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART062 / 040 / Odnímatelná příruba bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 41,
+    "id": "063",
+    "variant": "m4x8",
+    "name": "Šroub příruby bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | horní dřík M4 L",
+      "Opěrka | horní hlava M4 L"
+    ],
+    "center_mm": [
+      -27.500003814697266,
+      167.0,
+      1196.000244140625
+    ],
+    "size_mm": [
+      7.0,
+      12.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART063 / 041 / Šroub příruby bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 42,
+    "id": "063",
+    "variant": "m4x8",
+    "name": "Šroub příruby bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | horní dřík M4 P",
+      "Opěrka | horní hlava M4 P"
+    ],
+    "center_mm": [
+      35.5,
+      167.0,
+      1196.000244140625
+    ],
+    "size_mm": [
+      7.0,
+      12.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART063 / 042 / Šroub příruby bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 43,
+    "id": "063",
+    "variant": "m4x8",
+    "name": "Šroub příruby bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | montážní dřík M4",
+      "Opěrka | hlava M4"
+    ],
+    "center_mm": [
+      -5.500001430511475,
+      167.0,
+      1116.0001220703125
+    ],
+    "size_mm": [
+      7.000000953674316,
+      12.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART063 / 043 / Šroub příruby bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 44,
+    "id": "063",
+    "variant": "m4x8",
+    "name": "Šroub příruby bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | montážní dřík M4.001",
+      "Opěrka | hlava M4.001"
+    ],
+    "center_mm": [
+      -5.500001430511475,
+      167.0,
+      1138.0
+    ],
+    "size_mm": [
+      7.000000953674316,
+      12.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART063 / 044 / Šroub příruby bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 45,
+    "id": "063",
+    "variant": "m4x8",
+    "name": "Šroub příruby bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | montážní dřík M4.002",
+      "Opěrka | hlava M4.002"
+    ],
+    "center_mm": [
+      13.5,
+      167.0,
+      1116.0001220703125
+    ],
+    "size_mm": [
+      6.999999046325684,
+      12.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART063 / 045 / Šroub příruby bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 46,
+    "id": "063",
+    "variant": "m4x8",
+    "name": "Šroub příruby bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | montážní dřík M4.003",
+      "Opěrka | hlava M4.003"
+    ],
+    "center_mm": [
+      13.5,
+      167.0,
+      1138.0
+    ],
+    "size_mm": [
+      6.999999046325684,
+      12.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART063 / 046 / Šroub příruby bederní opěrky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 47,
+    "id": "064",
+    "variant": "tvar-01",
+    "name": "Hloubková konzola bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | hloubková konzola"
+    ],
+    "center_mm": [
+      -5.500001430511475,
+      150.42303466796875,
+      1124.0001220703125
+    ],
+    "size_mm": [
+      5.2000017166137695,
+      29.35394287109375,
+      6.600341796875
+    ],
+    "open_states": [],
+    "object": "ART064 / 047 / Hloubková konzola bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 48,
+    "id": "064",
+    "variant": "tvar-02",
+    "name": "Hloubková konzola bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | hloubková konzola.001"
+    ],
+    "center_mm": [
+      -5.500001430511475,
+      150.8395538330078,
+      1131.0001220703125
+    ],
+    "size_mm": [
+      5.2000017166137695,
+      28.52093505859375,
+      6.600341796875
+    ],
+    "open_states": [],
+    "object": "ART064 / 048 / Hloubková konzola bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 49,
+    "id": "064",
+    "variant": "tvar-03",
+    "name": "Hloubková konzola bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | hloubková konzola.002"
+    ],
+    "center_mm": [
+      13.5,
+      150.2711639404297,
+      1124.0001220703125
+    ],
+    "size_mm": [
+      5.199999809265137,
+      29.65771484375,
+      6.600341796875
+    ],
+    "open_states": [],
+    "object": "ART064 / 049 / Hloubková konzola bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 50,
+    "id": "064",
+    "variant": "tvar-04",
+    "name": "Hloubková konzola bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | hloubková konzola.003"
+    ],
+    "center_mm": [
+      13.5,
+      150.68594360351562,
+      1131.0001220703125
+    ],
+    "size_mm": [
+      5.199999809265137,
+      28.828125,
+      6.600341796875
+    ],
+    "open_states": [],
+    "object": "ART064 / 050 / Hloubková konzola bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 51,
+    "id": "064",
+    "variant": "tvar-05",
+    "name": "Hloubková konzola bederní opěrky",
+    "strana": "X−",
+    "source": [
+      "Opěrka | horní hloubková konzola L"
+    ],
+    "center_mm": [
+      -27.5,
+      151.22598266601562,
+      1203.0001220703125
+    ],
+    "size_mm": [
+      5.200002670288086,
+      27.748031616210938,
+      3.999755859375
+    ],
+    "open_states": [],
+    "object": "ART064 / 051 / Hloubková konzola bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 52,
+    "id": "064",
+    "variant": "tvar-06",
+    "name": "Hloubková konzola bederní opěrky",
+    "strana": "X+",
+    "source": [
+      "Opěrka | horní hloubková konzola P"
+    ],
+    "center_mm": [
+      35.500003814697266,
+      150.71221923828125,
+      1203.0001220703125
+    ],
+    "size_mm": [
+      5.200004577636719,
+      28.775588989257812,
+      3.999755859375
+    ],
+    "open_states": [],
+    "object": "ART064 / 052 / Hloubková konzola bederní opěrky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 53,
+    "id": "065",
+    "variant": "ctyri-pruchody",
+    "name": "Tuhý zadní štít torza",
+    "strana": "střed",
+    "source": [
+      "Trup | pevný zadní štít"
+    ],
+    "center_mm": [
+      1.3484115600585938,
+      107.58380889892578,
+      1262.0
+    ],
+    "size_mm": [
+      332.33074951171875,
+      67.42835998535156,
+      277.9998779296875
+    ],
+    "open_states": [],
+    "object": "ART065 / 053 / Tuhý zadní štít torza",
+    "version": "0.2.0"
+  },
+  {
+    "position": 54,
+    "id": "066",
+    "variant": "podrez-54",
+    "name": "Boční výstelka štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | měkká boční a zádová vložka L"
+    ],
+    "center_mm": [
+      87.9630126953125,
+      106.73249816894531,
+      1262.19140625
+    ],
+    "size_mm": [
+      129.43215942382812,
+      56.792259216308594,
+      260.3822021484375
+    ],
+    "open_states": [],
+    "object": "ART066 / 054 / Boční výstelka štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 55,
+    "id": "066",
+    "variant": "podrez-55",
+    "name": "Boční výstelka štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | měkká boční a zádová vložka P"
+    ],
+    "center_mm": [
+      -82.32715606689453,
+      108.24591064453125,
+      1262.191650390625
+    ],
+    "size_mm": [
+      134.01600646972656,
+      54.929603576660156,
+      260.3826904296875
+    ],
+    "open_states": [],
+    "object": "ART066 / 055 / Boční výstelka štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 56,
+    "id": "067",
+    "variant": "nyt-56",
+    "name": "Čep boční výstelky",
+    "strana": "X+",
+    "source": [
+      "Trup | čep vložky L"
+    ],
+    "center_mm": [
+      121.32621765136719,
+      92.97920989990234,
+      1136.822265625
+    ],
+    "size_mm": [
+      9.55523681640625,
+      9.763351440429688,
+      7.2728271484375
+    ],
+    "open_states": [],
+    "object": "ART067 / 056 / Čep boční výstelky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 57,
+    "id": "067",
+    "variant": "nyt-57",
+    "name": "Čep boční výstelky",
+    "strana": "X+",
+    "source": [
+      "Trup | čep vložky L.001"
+    ],
+    "center_mm": [
+      133.6656951904297,
+      100.44390869140625,
+      1249.866943359375
+    ],
+    "size_mm": [
+      9.37933349609375,
+      9.646461486816406,
+      7.02197265625
+    ],
+    "open_states": [],
+    "object": "ART067 / 057 / Čep boční výstelky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 58,
+    "id": "067",
+    "variant": "nyt-58",
+    "name": "Čep boční výstelky",
+    "strana": "X−",
+    "source": [
+      "Trup | čep vložky P"
+    ],
+    "center_mm": [
+      -117.61590576171875,
+      95.57237243652344,
+      1136.8271484375
+    ],
+    "size_mm": [
+      9.481559753417969,
+      9.714897155761719,
+      7.2554931640625
+    ],
+    "open_states": [],
+    "object": "ART067 / 058 / Čep boční výstelky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 59,
+    "id": "067",
+    "variant": "nyt-59",
+    "name": "Čep boční výstelky",
+    "strana": "X−",
+    "source": [
+      "Trup | čep vložky P.001"
+    ],
+    "center_mm": [
+      -129.6234588623047,
+      102.84976959228516,
+      1249.87939453125
+    ],
+    "size_mm": [
+      9.196937561035156,
+      9.501022338867188,
+      6.9625244140625
+    ],
+    "open_states": [],
+    "object": "ART067 / 059 / Čep boční výstelky",
+    "version": "0.2.0"
+  },
+  {
+    "position": 60,
+    "id": "068",
+    "variant": "spolecna",
+    "name": "Stojina zadního štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | nosná stojina L"
+    ],
+    "center_mm": [
+      73.00001525878906,
+      167.80001831054688,
+      1175.5001220703125
+    ],
+    "size_mm": [
+      8.999992370605469,
+      13.599990844726562,
+      138.999755859375
+    ],
+    "open_states": [],
+    "object": "ART068 / 060 / Stojina zadního štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 61,
+    "id": "068",
+    "variant": "spolecna",
+    "name": "Stojina zadního štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | nosná stojina P"
+    ],
+    "center_mm": [
+      -65.00001525878906,
+      167.80001831054688,
+      1175.5001220703125
+    ],
+    "size_mm": [
+      9.000007629394531,
+      13.599990844726562,
+      138.999755859375
+    ],
+    "open_states": [],
+    "object": "ART068 / 061 / Stojina zadního štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 62,
+    "id": "069",
+    "variant": "tvar-01",
+    "name": "Rameno zadního štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | rameno křídla L"
+    ],
+    "center_mm": [
+      102.03558349609375,
+      133.2322998046875,
+      1150.000244140625
+    ],
+    "size_mm": [
+      64.1816177368164,
+      80.42073059082031,
+      7.7000732421875
+    ],
+    "open_states": [],
+    "object": "ART069 / 062 / Rameno zadního štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 63,
+    "id": "069",
+    "variant": "tvar-02",
+    "name": "Rameno zadního štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | rameno křídla L.001"
+    ],
+    "center_mm": [
+      106.96282958984375,
+      133.02703857421875,
+      1237.000244140625
+    ],
+    "size_mm": [
+      73.20365142822266,
+      69.55239868164062,
+      7.7000732421875
+    ],
+    "open_states": [],
+    "object": "ART069 / 063 / Rameno zadního štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 64,
+    "id": "069",
+    "variant": "tvar-03",
+    "name": "Rameno zadního štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | rameno křídla P"
+    ],
+    "center_mm": [
+      -96.26296997070312,
+      134.51828002929688,
+      1150.000244140625
+    ],
+    "size_mm": [
+      68.3795166015625,
+      78.16602325439453,
+      7.7000732421875
+    ],
+    "open_states": [],
+    "object": "ART069 / 064 / Rameno zadního štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 65,
+    "id": "069",
+    "variant": "tvar-04",
+    "name": "Rameno zadního štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | rameno křídla P.001"
+    ],
+    "center_mm": [
+      -101.09761810302734,
+      134.25955200195312,
+      1237.000244140625
+    ],
+    "size_mm": [
+      77.18754577636719,
+      67.34321594238281,
+      7.7000732421875
+    ],
+    "open_states": [],
+    "object": "ART069 / 065 / Rameno zadního štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 66,
+    "id": "070",
+    "variant": "tvar-01",
+    "name": "Patice bočního ramene štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | patice ramene L"
+    ],
+    "center_mm": [
+      129.6004638671875,
+      94.42448425292969,
+      1150.0003662109375
+    ],
+    "size_mm": [
+      18.266998291015625,
+      13.769508361816406,
+      20.0
+    ],
+    "open_states": [],
+    "object": "ART070 / 066 / Patice bočního ramene štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 67,
+    "id": "070",
+    "variant": "tvar-02",
+    "name": "Patice bočního ramene štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | patice ramene L.001"
+    ],
+    "center_mm": [
+      139.57359313964844,
+      100.03794860839844,
+      1237.0003662109375
+    ],
+    "size_mm": [
+      20.0040283203125,
+      13.87713623046875,
+      20.0
+    ],
+    "open_states": [],
+    "object": "ART070 / 067 / Patice bočního ramene štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 68,
+    "id": "070",
+    "variant": "tvar-03",
+    "name": "Patice bočního ramene štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | patice ramene P"
+    ],
+    "center_mm": [
+      -126.09538269042969,
+      96.99700164794922,
+      1150.0003662109375
+    ],
+    "size_mm": [
+      19.26532745361328,
+      13.833572387695312,
+      20.0
+    ],
+    "open_states": [],
+    "object": "ART070 / 068 / Patice bočního ramene štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 69,
+    "id": "070",
+    "variant": "tvar-04",
+    "name": "Patice bočního ramene štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | patice ramene P.001"
+    ],
+    "center_mm": [
+      -135.78607177734375,
+      102.44425964355469,
+      1237.0003662109375
+    ],
+    "size_mm": [
+      20.908729553222656,
+      13.843086242675781,
+      20.0
+    ],
+    "open_states": [],
+    "object": "ART070 / 069 / Patice bočního ramene štítu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 70,
+    "id": "071",
+    "variant": "zavit-70",
+    "name": "Navařovací patka štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | navařovací patka L"
+    ],
+    "center_mm": [
+      73.00001525878906,
+      172.00003051757812,
+      1116.0001220703125
+    ],
+    "size_mm": [
+      8.999992370605469,
+      6.0000152587890625,
+      16.000244140625
+    ],
+    "open_states": [],
+    "object": "ART071 / 070 / Navařovací patka štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 71,
+    "id": "071",
+    "variant": "zavit-71",
+    "name": "Navařovací patka štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | navařovací patka L.001"
+    ],
+    "center_mm": [
+      73.00001525878906,
+      172.00003051757812,
+      1184.0
+    ],
+    "size_mm": [
+      8.999992370605469,
+      6.0000152587890625,
+      16.0
+    ],
+    "open_states": [],
+    "object": "ART071 / 071 / Navařovací patka štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 72,
+    "id": "071",
+    "variant": "zavit-72",
+    "name": "Navařovací patka štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | navařovací patka P"
+    ],
+    "center_mm": [
+      -65.00001525878906,
+      172.00003051757812,
+      1116.0001220703125
+    ],
+    "size_mm": [
+      9.000007629394531,
+      6.0000152587890625,
+      16.000244140625
+    ],
+    "open_states": [],
+    "object": "ART071 / 072 / Navařovací patka štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 73,
+    "id": "071",
+    "variant": "zavit-73",
+    "name": "Navařovací patka štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | navařovací patka P.001"
+    ],
+    "center_mm": [
+      -65.00001525878906,
+      172.00003051757812,
+      1184.0
+    ],
+    "size_mm": [
+      9.000007629394531,
+      6.0000152587890625,
+      16.0
+    ],
+    "open_states": [],
+    "object": "ART071 / 073 / Navařovací patka štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 74,
+    "id": "072",
+    "variant": "m4x12",
+    "name": "Šroub stojiny štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | šroub M4 L",
+      "Trup | hlava M4 L"
+    ],
+    "center_mm": [
+      73.00001525878906,
+      165.0,
+      1116.0001220703125
+    ],
+    "size_mm": [
+      7.0,
+      16.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART072 / 074 / Šroub stojiny štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 75,
+    "id": "072",
+    "variant": "m4x12",
+    "name": "Šroub stojiny štítu",
+    "strana": "X+",
+    "source": [
+      "Trup | šroub M4 L.001",
+      "Trup | hlava M4 L.001"
+    ],
+    "center_mm": [
+      73.00001525878906,
+      165.0,
+      1184.0
+    ],
+    "size_mm": [
+      7.0,
+      16.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART072 / 075 / Šroub stojiny štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 76,
+    "id": "072",
+    "variant": "m4x12",
+    "name": "Šroub stojiny štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | šroub M4 P",
+      "Trup | hlava M4 P"
+    ],
+    "center_mm": [
+      -65.00000762939453,
+      165.0,
+      1116.0001220703125
+    ],
+    "size_mm": [
+      7.0,
+      16.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART072 / 076 / Šroub stojiny štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 77,
+    "id": "072",
+    "variant": "m4x12",
+    "name": "Šroub stojiny štítu",
+    "strana": "X−",
+    "source": [
+      "Trup | šroub M4 P.001",
+      "Trup | hlava M4 P.001"
+    ],
+    "center_mm": [
+      -65.00000762939453,
+      165.0,
+      1184.0
+    ],
+    "size_mm": [
+      7.0,
+      16.0,
+      7.0
+    ],
+    "open_states": [],
+    "object": "ART072 / 077 / Šroub stojiny štítu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 78,
+    "id": "073",
+    "variant": "knoflik-x-plus",
+    "name": "Přední tvarovaná výstelka trupu",
+    "strana": "X+",
+    "source": [
+      "Trup | přední polstrovaná opora L"
+    ],
+    "center_mm": [
+      76.42176055908203,
+      -60.31483459472656,
+      1175.0
+    ],
+    "size_mm": [
+      103.55897521972656,
+      43.11837387084961,
+      84.0001220703125
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART073 / 078 / Přední tvarovaná výstelka trupu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 79,
+    "id": "073",
+    "variant": "knoflik-x-minus",
+    "name": "Přední tvarovaná výstelka trupu",
+    "strana": "X−",
+    "source": [
+      "Trup | přední polstrovaná opora P"
+    ],
+    "center_mm": [
+      -70.8043212890625,
+      -61.92499542236328,
+      1175.0
+    ],
+    "size_mm": [
+      108.0142822265625,
+      41.24391555786133,
+      84.0001220703125
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART073 / 079 / Přední tvarovaná výstelka trupu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 80,
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-80",
+    "name": "Kotva průvlaku trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | nosný průvlak dolní L"
+    ],
+    "center_mm": [
+      146.6546630859375,
+      73.6555404663086,
+      1139.0491943359375
+    ],
+    "size_mm": [
+      36.60340881347656,
+      38.383663177490234,
+      20.082275390625
+    ],
+    "open_states": [],
+    "object": "ART074 / 080 / Kotva průvlaku trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 81,
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-81",
+    "name": "Kotva průvlaku trupového pásu",
+    "strana": "X−",
+    "source": [
+      "Pás | nosný průvlak dolní P"
+    ],
+    "center_mm": [
+      -144.2642364501953,
+      75.67979431152344,
+      1139.049560546875
+    ],
+    "size_mm": [
+      37.537689208984375,
+      39.49538040161133,
+      20.0836181640625
+    ],
+    "open_states": [],
+    "object": "ART074 / 081 / Kotva průvlaku trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 82,
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-82",
+    "name": "Kotva průvlaku trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | nosný průvlak horní L"
+    ],
+    "center_mm": [
+      155.56854248046875,
+      76.9671859741211,
+      1205.131103515625
+    ],
+    "size_mm": [
+      36.33796691894531,
+      40.713802337646484,
+      10.0455322265625
+    ],
+    "open_states": [],
+    "object": "ART074 / 082 / Kotva průvlaku trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 83,
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-83",
+    "name": "Kotva průvlaku trupového pásu",
+    "strana": "X−",
+    "source": [
+      "Pás | nosný průvlak horní P"
+    ],
+    "center_mm": [
+      -153.1343994140625,
+      78.99628448486328,
+      1205.126953125
+    ],
+    "size_mm": [
+      37.33953857421875,
+      41.76530838012695,
+      10.0362548828125
+    ],
+    "open_states": [],
+    "object": "ART074 / 083 / Kotva průvlaku trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 84,
+    "id": "075",
+    "variant": "prichozi-oko-84",
+    "name": "Větev nastavitelného trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | popruh dolní L",
+      "Pás | vratný konec dolní L"
+    ],
+    "center_mm": [
+      91.84616088867188,
+      -2.2578697204589844,
+      1144.000244140625
+    ],
+    "size_mm": [
+      139.73501586914062,
+      171.79318237304688,
+      28.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART075 / 084 / Větev nastavitelného trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 85,
+    "id": "075",
+    "variant": "prichozi-oko-85",
+    "name": "Větev nastavitelného trupového pásu",
+    "strana": "X−",
+    "source": [
+      "Pás | popruh dolní P",
+      "Pás | vratný konec dolní P"
+    ],
+    "center_mm": [
+      -87.40380096435547,
+      -1.3680763244628906,
+      1144.000244140625
+    ],
+    "size_mm": [
+      146.6372528076172,
+      174.80032348632812,
+      28.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART075 / 085 / Větev nastavitelného trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 86,
+    "id": "075",
+    "variant": "prichozi-oko-86",
+    "name": "Větev nastavitelného trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | popruh horní L",
+      "Pás | vratný konec horní L"
+    ],
+    "center_mm": [
+      98.48786163330078,
+      -1.9344024658203125,
+      1205.000244140625
+    ],
+    "size_mm": [
+      151.17356872558594,
+      178.3626251220703,
+      28.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART075 / 086 / Větev nastavitelného trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 87,
+    "id": "075",
+    "variant": "prichozi-oko-87",
+    "name": "Větev nastavitelného trupového pásu",
+    "strana": "X−",
+    "source": [
+      "Pás | popruh horní P",
+      "Pás | vratný konec horní P"
+    ],
+    "center_mm": [
+      -93.98397064208984,
+      -1.0555992126464844,
+      1205.000244140625
+    ],
+    "size_mm": [
+      157.95750427246094,
+      181.2255859375,
+      28.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART075 / 087 / Větev nastavitelného trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 88,
+    "id": "076",
+    "variant": "sedlo-88",
+    "name": "Čelní polstrování trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | hrudní polstrování dolní L"
+    ],
+    "center_mm": [
+      90.73104095458984,
+      -48.0352668762207,
+      1144.000244140625
+    ],
+    "size_mm": [
+      115.12705993652344,
+      67.3797378540039,
+      32.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART076 / 088 / Čelní polstrování trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 89,
+    "id": "076",
+    "variant": "sedlo-89",
+    "name": "Čelní polstrování trupového pásu",
+    "strana": "X−",
+    "source": [
+      "Pás | hrudní polstrování dolní P"
+    ],
+    "center_mm": [
+      -86.2996826171875,
+      -49.436100006103516,
+      1144.000244140625
+    ],
+    "size_mm": [
+      121.67530059814453,
+      66.5212173461914,
+      32.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART076 / 089 / Čelní polstrování trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 90,
+    "id": "076",
+    "variant": "sedlo-90",
+    "name": "Čelní polstrování trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | hrudní polstrování horní L"
+    ],
+    "center_mm": [
+      96.57038879394531,
+      -50.62879943847656,
+      1205.000244140625
+    ],
+    "size_mm": [
+      123.56490325927734,
+      67.72898864746094,
+      32.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART076 / 090 / Čelní polstrování trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 91,
+    "id": "076",
+    "variant": "sedlo-91",
+    "name": "Čelní polstrování trupového pásu",
+    "strana": "X−",
+    "source": [
+      "Pás | hrudní polstrování horní P"
+    ],
+    "center_mm": [
+      -92.0699691772461,
+      -51.96114730834961,
+      1205.000244140625
+    ],
+    "size_mm": [
+      129.98939514160156,
+      66.75017547607422,
+      32.0003662109375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART076 / 091 / Čelní polstrování trupového pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 92,
+    "id": "077",
+    "variant": "tvar-01",
+    "name": "Polovina přední spony trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | přední spona dolní L",
+      "Pás | horní okraj spony dolní L",
+      "Pás | dolní okraj spony dolní L",
+      "Pás | kryt jazyku dolní L",
+      "Pás | záda spony dolní L",
+      "Pás | stavěcí můstek dolní L"
+    ],
+    "center_mm": [
+      12.500000953674316,
+      -86.97463989257812,
+      1144.0001220703125
+    ],
+    "size_mm": [
+      17.000001907348633,
+      8.000015258789062,
+      23.999755859375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART077 / 092 / Polovina přední spony trupového pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 93,
+    "id": "077",
+    "variant": "tvar-02",
+    "name": "Polovina přední spony trupového pásu",
+    "strana": "střed",
+    "source": [
+      "Pás | přední spona dolní P",
+      "Pás | západkový jazyk dolní P",
+      "Pás | stavěcí můstek dolní P"
+    ],
+    "center_mm": [
+      -0.5,
+      -86.97463989257812,
+      1144.0001220703125
+    ],
+    "size_mm": [
+      25.0,
+      8.000015258789062,
+      23.999755859375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART077 / 093 / Polovina přední spony trupového pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 94,
+    "id": "077",
+    "variant": "tvar-01",
+    "name": "Polovina přední spony trupového pásu",
+    "strana": "X+",
+    "source": [
+      "Pás | přední spona horní L",
+      "Pás | horní okraj spony horní L",
+      "Pás | dolní okraj spony horní L",
+      "Pás | kryt jazyku horní L",
+      "Pás | záda spony horní L",
+      "Pás | stavěcí můstek horní L"
+    ],
+    "center_mm": [
+      12.500000953674316,
+      -90.93952941894531,
+      1205.0001220703125
+    ],
+    "size_mm": [
+      17.000001907348633,
+      7.999992370605469,
+      23.999755859375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART077 / 094 / Polovina přední spony trupového pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 95,
+    "id": "077",
+    "variant": "tvar-02",
+    "name": "Polovina přední spony trupového pásu",
+    "strana": "střed",
+    "source": [
+      "Pás | přední spona horní P",
+      "Pás | západkový jazyk horní P",
+      "Pás | stavěcí můstek horní P"
+    ],
+    "center_mm": [
+      -0.5,
+      -90.93952941894531,
+      1205.0001220703125
+    ],
+    "size_mm": [
+      25.0,
+      7.999992370605469,
+      23.999755859375
+    ],
+    "open_states": [
+      "Trup otevřít"
+    ],
+    "object": "ART077 / 095 / Polovina přední spony trupového pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 96,
+    "id": "078",
+    "variant": "tvar-01",
+    "name": "Dělené sedlo kotvy bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | dělené sedlo L 1"
+    ],
+    "center_mm": [
+      187.00001525878906,
+      137.00003051757812,
+      977.3751220703125
+    ],
+    "size_mm": [
+      41.985565185546875,
+      35.94694519042969,
+      12.75006103515625
+    ],
+    "open_states": [],
+    "object": "ART078 / 096 / Dělené sedlo kotvy bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 97,
+    "id": "078",
+    "variant": "tvar-02",
+    "name": "Dělené sedlo kotvy bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | dělené sedlo L 2"
+    ],
+    "center_mm": [
+      187.00001525878906,
+      137.00003051757812,
+      990.6251220703125
+    ],
+    "size_mm": [
+      41.985565185546875,
+      35.94694519042969,
+      12.75006103515625
+    ],
+    "open_states": [],
+    "object": "ART078 / 097 / Dělené sedlo kotvy bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 98,
+    "id": "078",
+    "variant": "tvar-03",
+    "name": "Dělené sedlo kotvy bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | dělené sedlo P 1"
+    ],
+    "center_mm": [
+      -179.00001525878906,
+      137.00003051757812,
+      977.3751220703125
+    ],
+    "size_mm": [
+      41.985565185546875,
+      35.94694519042969,
+      12.75006103515625
+    ],
+    "open_states": [],
+    "object": "ART078 / 098 / Dělené sedlo kotvy bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 99,
+    "id": "078",
+    "variant": "tvar-04",
+    "name": "Dělené sedlo kotvy bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | dělené sedlo P 2"
+    ],
+    "center_mm": [
+      -179.00001525878906,
+      137.00003051757812,
+      990.6251220703125
+    ],
+    "size_mm": [
+      41.985565185546875,
+      35.94694519042969,
+      12.75006103515625
+    ],
+    "open_states": [],
+    "object": "ART078 / 099 / Dělené sedlo kotvy bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 100,
+    "id": "079",
+    "variant": "m4x32",
+    "name": "Šroub sedla bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | svorník sedla L",
+      "Bedra | hlava sedla L"
+    ],
+    "center_mm": [
+      173.44313049316406,
+      127.59466552734375,
+      983.0
+    ],
+    "size_mm": [
+      7.0,
+      7.0,
+      36.00006103515625
+    ],
+    "open_states": [],
+    "object": "ART079 / 100 / Šroub sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 101,
+    "id": "079",
+    "variant": "m4x32",
+    "name": "Šroub sedla bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | svorník sedla L.001",
+      "Bedra | hlava sedla L.001"
+    ],
+    "center_mm": [
+      200.55690002441406,
+      146.4053497314453,
+      983.0
+    ],
+    "size_mm": [
+      7.0,
+      7.0,
+      36.00006103515625
+    ],
+    "open_states": [],
+    "object": "ART079 / 101 / Šroub sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 102,
+    "id": "079",
+    "variant": "m4x32",
+    "name": "Šroub sedla bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | svorník sedla P",
+      "Bedra | hlava sedla P"
+    ],
+    "center_mm": [
+      -165.443115234375,
+      127.59466552734375,
+      983.0
+    ],
+    "size_mm": [
+      7.0,
+      7.0,
+      36.00006103515625
+    ],
+    "open_states": [],
+    "object": "ART079 / 102 / Šroub sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 103,
+    "id": "079",
+    "variant": "m4x32",
+    "name": "Šroub sedla bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | svorník sedla P.001",
+      "Bedra | hlava sedla P.001"
+    ],
+    "center_mm": [
+      -192.55690002441406,
+      146.4053497314453,
+      983.0
+    ],
+    "size_mm": [
+      7.0,
+      7.0,
+      36.00006103515625
+    ],
+    "open_states": [],
+    "object": "ART079 / 103 / Šroub sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 104,
+    "id": "080",
+    "variant": "m4-pruchozi",
+    "name": "Matice sedla bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | matice sedla L"
+    ],
+    "center_mm": [
+      173.44313049316406,
+      127.59466552734375,
+      969.0
+    ],
+    "size_mm": [
+      7.0,
+      8.082893371582031,
+      4.0
+    ],
+    "open_states": [],
+    "object": "ART080 / 104 / Matice sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 105,
+    "id": "080",
+    "variant": "m4-pruchozi",
+    "name": "Matice sedla bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | matice sedla L.001"
+    ],
+    "center_mm": [
+      200.55690002441406,
+      146.4053497314453,
+      969.0
+    ],
+    "size_mm": [
+      7.0,
+      8.082916259765625,
+      4.0
+    ],
+    "open_states": [],
+    "object": "ART080 / 105 / Matice sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 106,
+    "id": "080",
+    "variant": "m4-pruchozi",
+    "name": "Matice sedla bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | matice sedla P"
+    ],
+    "center_mm": [
+      -165.443115234375,
+      127.59466552734375,
+      969.0
+    ],
+    "size_mm": [
+      7.0,
+      8.082893371582031,
+      4.0
+    ],
+    "open_states": [],
+    "object": "ART080 / 106 / Matice sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 107,
+    "id": "080",
+    "variant": "m4-pruchozi",
+    "name": "Matice sedla bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | matice sedla P.001"
+    ],
+    "center_mm": [
+      -192.55690002441406,
+      146.4053497314453,
+      969.0
+    ],
+    "size_mm": [
+      7.0,
+      8.082916259765625,
+      4.0
+    ],
+    "open_states": [],
+    "object": "ART080 / 107 / Matice sedla bederního pásu",
+    "version": "0.2.0"
+  },
+  {
+    "position": 108,
+    "id": "081",
+    "variant": "tvar-01",
+    "name": "Oblouková vodicí deska bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | pevná oblouková vodicí deska L"
+    ],
+    "center_mm": [
+      207.50003051757812,
+      5.660552978515625,
+      941.507568359375
+    ],
+    "size_mm": [
+      5.0,
+      107.25027465820312,
+      50.96856689453125
+    ],
+    "open_states": [],
+    "object": "ART081 / 108 / Oblouková vodicí deska bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 109,
+    "id": "081",
+    "variant": "tvar-02",
+    "name": "Oblouková vodicí deska bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | pevná oblouková vodicí deska P"
+    ],
+    "center_mm": [
+      -199.50001525878906,
+      5.660552978515625,
+      941.507568359375
+    ],
+    "size_mm": [
+      4.999969482421875,
+      107.25027465820312,
+      50.96856689453125
+    ],
+    "open_states": [],
+    "object": "ART081 / 109 / Oblouková vodicí deska bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 110,
+    "id": "082",
+    "variant": "tvar-01",
+    "name": "Ohnutá vzpěra bederního vedení",
+    "strana": "X+",
+    "source": [
+      "Bedra | žebro pevné kotvy L",
+      "Bedra | žebro pevné kotvy L.001",
+      "Bedra | žebro pevné kotvy L.002",
+      "Bedra | žebro pevné kotvy L.003"
+    ],
+    "center_mm": [
+      204.45068359375,
+      60.48432922363281,
+      979.7847290039062
+    ],
+    "size_mm": [
+      35.49870300292969,
+      175.62796020507812,
+      65.8306884765625
+    ],
+    "open_states": [],
+    "object": "ART082 / 110 / Ohnutá vzpěra bederního vedení",
+    "version": "0.1.0"
+  },
+  {
+    "position": 111,
+    "id": "082",
+    "variant": "tvar-02",
+    "name": "Ohnutá vzpěra bederního vedení",
+    "strana": "X+",
+    "source": [
+      "Bedra | žebro pevné kotvy L.004",
+      "Bedra | žebro pevné kotvy L.005",
+      "Bedra | žebro pevné kotvy L.006",
+      "Bedra | žebro pevné kotvy L.007"
+    ],
+    "center_mm": [
+      201.54937744140625,
+      86.46460723876953,
+      985.487548828125
+    ],
+    "size_mm": [
+      41.30131530761719,
+      91.27421569824219,
+      54.42510986328125
+    ],
+    "open_states": [],
+    "object": "ART082 / 111 / Ohnutá vzpěra bederního vedení",
+    "version": "0.1.0"
+  },
+  {
+    "position": 112,
+    "id": "082",
+    "variant": "tvar-03",
+    "name": "Ohnutá vzpěra bederního vedení",
+    "strana": "X−",
+    "source": [
+      "Bedra | žebro pevné kotvy P",
+      "Bedra | žebro pevné kotvy P.001",
+      "Bedra | žebro pevné kotvy P.002",
+      "Bedra | žebro pevné kotvy P.003"
+    ],
+    "center_mm": [
+      -196.45066833496094,
+      60.48432922363281,
+      979.7847290039062
+    ],
+    "size_mm": [
+      35.498687744140625,
+      175.62796020507812,
+      65.8306884765625
+    ],
+    "open_states": [],
+    "object": "ART082 / 112 / Ohnutá vzpěra bederního vedení",
+    "version": "0.1.0"
+  },
+  {
+    "position": 113,
+    "id": "082",
+    "variant": "tvar-04",
+    "name": "Ohnutá vzpěra bederního vedení",
+    "strana": "X−",
+    "source": [
+      "Bedra | žebro pevné kotvy P.004",
+      "Bedra | žebro pevné kotvy P.005",
+      "Bedra | žebro pevné kotvy P.006",
+      "Bedra | žebro pevné kotvy P.007"
+    ],
+    "center_mm": [
+      -193.5493621826172,
+      86.46460723876953,
+      985.487548828125
+    ],
+    "size_mm": [
+      41.301300048828125,
+      91.27421569824219,
+      54.42510986328125
+    ],
+    "open_states": [],
+    "object": "ART082 / 113 / Ohnutá vzpěra bederního vedení",
+    "version": "0.1.0"
+  },
+  {
+    "position": 114,
+    "id": "083",
+    "variant": "tvar-01",
+    "name": "Bočnice bederního vozíku",
+    "strana": "X+",
+    "source": [
+      "Bedra | pohyblivá příložka L vnitřní"
+    ],
+    "center_mm": [
+      202.6500244140625,
+      32.0,
+      949.5596923828125
+    ],
+    "size_mm": [
+      3.699981689453125,
+      32.66098403930664,
+      16.87847900390625
+    ],
+    "open_states": [],
+    "object": "ART083 / 114 / Bočnice bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 115,
+    "id": "083",
+    "variant": "tvar-02",
+    "name": "Bočnice bederního vozíku",
+    "strana": "X+",
+    "source": [
+      "Bedra | pohyblivá příložka L vnější"
+    ],
+    "center_mm": [
+      211.85000610351562,
+      32.0,
+      949.5596923828125
+    ],
+    "size_mm": [
+      2.6999664306640625,
+      32.66098403930664,
+      16.87847900390625
+    ],
+    "open_states": [],
+    "object": "ART083 / 115 / Bočnice bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 116,
+    "id": "083",
+    "variant": "tvar-03",
+    "name": "Bočnice bederního vozíku",
+    "strana": "X−",
+    "source": [
+      "Bedra | pohyblivá příložka P vnitřní"
+    ],
+    "center_mm": [
+      -194.6500244140625,
+      32.0,
+      949.5596923828125
+    ],
+    "size_mm": [
+      3.699981689453125,
+      32.66098403930664,
+      16.87847900390625
+    ],
+    "open_states": [],
+    "object": "ART083 / 116 / Bočnice bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 117,
+    "id": "083",
+    "variant": "tvar-04",
+    "name": "Bočnice bederního vozíku",
+    "strana": "X−",
+    "source": [
+      "Bedra | pohyblivá příložka P vnější"
+    ],
+    "center_mm": [
+      -203.85000610351562,
+      32.0,
+      949.5596923828125
+    ],
+    "size_mm": [
+      2.6999664306640625,
+      32.66098403930664,
+      16.87847900390625
+    ],
+    "open_states": [],
+    "object": "ART083 / 117 / Bočnice bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 118,
+    "id": "084",
+    "variant": "spolecna",
+    "name": "Kladka bederního vozíku",
+    "strana": "X+",
+    "source": [
+      "Bedra | nosná kladka L"
+    ],
+    "center_mm": [
+      207.50003051757812,
+      23.21068572998047,
+      949.693115234375
+    ],
+    "size_mm": [
+      5.29998779296875,
+      7.999998092651367,
+      8.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART084 / 118 / Kladka bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 119,
+    "id": "084",
+    "variant": "spolecna",
+    "name": "Kladka bederního vozíku",
+    "strana": "X+",
+    "source": [
+      "Bedra | nosná kladka L.001"
+    ],
+    "center_mm": [
+      207.50003051757812,
+      40.78932189941406,
+      949.693115234375
+    ],
+    "size_mm": [
+      5.29998779296875,
+      8.0,
+      8.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART084 / 119 / Kladka bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 120,
+    "id": "084",
+    "variant": "spolecna",
+    "name": "Kladka bederního vozíku",
+    "strana": "X−",
+    "source": [
+      "Bedra | nosná kladka P"
+    ],
+    "center_mm": [
+      -199.50003051757812,
+      23.21068572998047,
+      949.693115234375
+    ],
+    "size_mm": [
+      5.29998779296875,
+      7.999998092651367,
+      8.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART084 / 120 / Kladka bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 121,
+    "id": "084",
+    "variant": "spolecna",
+    "name": "Kladka bederního vozíku",
+    "strana": "X−",
+    "source": [
+      "Bedra | nosná kladka P.001"
+    ],
+    "center_mm": [
+      -199.50003051757812,
+      40.78932189941406,
+      949.693115234375
+    ],
+    "size_mm": [
+      5.29998779296875,
+      8.0,
+      8.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART084 / 121 / Kladka bederního vozíku",
+    "version": "0.1.0"
+  },
+  {
+    "position": 122,
+    "id": "085",
+    "variant": "hlava-drazka-4",
+    "name": "Čep kladky bederního vozíku",
+    "strana": "X+",
+    "source": [
+      "Bedra | čep kladky L"
+    ],
+    "center_mm": [
+      206.7949981689453,
+      23.21068572998047,
+      949.693115234375
+    ],
+    "size_mm": [
+      15.510009765625,
+      6.599998474121094,
+      6.5999755859375
+    ],
+    "open_states": [],
+    "object": "ART085 / 122 / Čep kladky bederního vozíku",
+    "version": "0.2.0"
+  },
+  {
+    "position": 123,
+    "id": "085",
+    "variant": "hlava-drazka-4",
+    "name": "Čep kladky bederního vozíku",
+    "strana": "X+",
+    "source": [
+      "Bedra | čep kladky L.001"
+    ],
+    "center_mm": [
+      206.7949981689453,
+      40.78932189941406,
+      949.693115234375
+    ],
+    "size_mm": [
+      15.510009765625,
+      6.599998474121094,
+      6.5999755859375
+    ],
+    "open_states": [],
+    "object": "ART085 / 123 / Čep kladky bederního vozíku",
+    "version": "0.2.0"
+  },
+  {
+    "position": 124,
+    "id": "085",
+    "variant": "hlava-drazka-4",
+    "name": "Čep kladky bederního vozíku",
+    "strana": "X−",
+    "source": [
+      "Bedra | čep kladky P"
+    ],
+    "center_mm": [
+      -198.7949981689453,
+      23.21068572998047,
+      949.693115234375
+    ],
+    "size_mm": [
+      15.510009765625,
+      6.599998474121094,
+      6.5999755859375
+    ],
+    "open_states": [],
+    "object": "ART085 / 124 / Čep kladky bederního vozíku",
+    "version": "0.2.0"
+  },
+  {
+    "position": 125,
+    "id": "085",
+    "variant": "hlava-drazka-4",
+    "name": "Čep kladky bederního vozíku",
+    "strana": "X−",
+    "source": [
+      "Bedra | čep kladky P.001"
+    ],
+    "center_mm": [
+      -198.7949981689453,
+      40.78932189941406,
+      949.693115234375
+    ],
+    "size_mm": [
+      15.510009765625,
+      6.599998474121094,
+      6.5999755859375
+    ],
+    "open_states": [],
+    "object": "ART085 / 125 / Čep kladky bederního vozíku",
+    "version": "0.2.0"
+  },
+  {
+    "position": 126,
+    "id": "086",
+    "variant": "tvar-01",
+    "name": "Pevná výztuha bederního křídla",
+    "strana": "X+",
+    "source": [
+      "Bedra | pevná výztuha křídla L"
+    ],
+    "center_mm": [
+      98.29239654541016,
+      28.660301208496094,
+      945.6793823242188
+    ],
+    "size_mm": [
+      185.10606384277344,
+      209.25950622558594,
+      94.977294921875
+    ],
+    "open_states": [],
+    "object": "ART086 / 126 / Pevná výztuha bederního křídla",
+    "version": "0.1.0"
+  },
+  {
+    "position": 127,
+    "id": "086",
+    "variant": "tvar-02",
+    "name": "Pevná výztuha bederního křídla",
+    "strana": "X−",
+    "source": [
+      "Bedra | pevná výztuha křídla P"
+    ],
+    "center_mm": [
+      -94.27503967285156,
+      28.131168365478516,
+      945.6793823242188
+    ],
+    "size_mm": [
+      193.06884765625,
+      210.45767211914062,
+      94.977294921875
+    ],
+    "open_states": [],
+    "object": "ART086 / 127 / Pevná výztuha bederního křídla",
+    "version": "0.1.0"
+  },
+  {
+    "position": 128,
+    "id": "087",
+    "variant": "tvar-01",
+    "name": "Polstrované křídlo bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | odnímatelné polstrované křídlo L"
+    ],
+    "center_mm": [
+      97.34208679199219,
+      28.87750244140625,
+      945.7036743164062
+    ],
+    "size_mm": [
+      180.14266967773438,
+      202.18548583984375,
+      90.328369140625
+    ],
+    "open_states": [],
+    "object": "ART087 / 128 / Polstrované křídlo bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 129,
+    "id": "087",
+    "variant": "tvar-02",
+    "name": "Polstrované křídlo bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | odnímatelné polstrované křídlo P"
+    ],
+    "center_mm": [
+      -93.34242248535156,
+      28.302745819091797,
+      945.7036743164062
+    ],
+    "size_mm": [
+      188.134521484375,
+      203.54452514648438,
+      90.328369140625
+    ],
+    "open_states": [],
+    "object": "ART087 / 129 / Polstrované křídlo bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 130,
+    "id": "088",
+    "variant": "spolecna",
+    "name": "Kontaktní plocha bederní výstelky",
+    "strana": "X+",
+    "source": [
+      "Bedra | plocha spoje výstelky L"
+    ],
+    "center_mm": [
+      115.72439575195312,
+      100.23027038574219,
+      947.767333984375
+    ],
+    "size_mm": [
+      9.094970703125,
+      12.213768005371094,
+      14.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART088 / 130 / Kontaktní plocha bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 131,
+    "id": "088",
+    "variant": "spolecna",
+    "name": "Kontaktní plocha bederní výstelky",
+    "strana": "X+",
+    "source": [
+      "Bedra | plocha spoje výstelky L.001"
+    ],
+    "center_mm": [
+      148.1362762451172,
+      -30.461320877075195,
+      942.4688720703125
+    ],
+    "size_mm": [
+      6.009857177734375,
+      13.600322723388672,
+      14.00006103515625
+    ],
+    "open_states": [],
+    "object": "ART088 / 131 / Kontaktní plocha bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 132,
+    "id": "088",
+    "variant": "spolecna",
+    "name": "Kontaktní plocha bederní výstelky",
+    "strana": "X−",
+    "source": [
+      "Bedra | plocha spoje výstelky P"
+    ],
+    "center_mm": [
+      -110.9148941040039,
+      102.46427917480469,
+      947.767333984375
+    ],
+    "size_mm": [
+      9.094985961914062,
+      12.213768005371094,
+      14.0001220703125
+    ],
+    "open_states": [],
+    "object": "ART088 / 132 / Kontaktní plocha bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 133,
+    "id": "088",
+    "variant": "spolecna",
+    "name": "Kontaktní plocha bederní výstelky",
+    "strana": "X−",
+    "source": [
+      "Bedra | plocha spoje výstelky P.001"
+    ],
+    "center_mm": [
+      -145.61424255371094,
+      -32.45512771606445,
+      942.4688720703125
+    ],
+    "size_mm": [
+      6.009857177734375,
+      13.600324630737305,
+      14.00006103515625
+    ],
+    "open_states": [],
+    "object": "ART088 / 133 / Kontaktní plocha bederní výstelky",
+    "version": "0.1.0"
+  },
+  {
+    "position": 134,
+    "id": "089",
+    "variant": "tvar-01",
+    "name": "Přípoj bederního křídla na vozík",
+    "strana": "X+",
+    "source": [
+      "Bedra | pevné spojení křídla s vozíkem L"
+    ],
+    "center_mm": [
+      188.21160888671875,
+      32.96906661987305,
+      949.5001220703125
+    ],
+    "size_mm": [
+      27.773483276367188,
+      11.912452697753906,
+      10.9930419921875
+    ],
+    "open_states": [],
+    "object": "ART089 / 134 / Přípoj bederního křídla na vozík",
+    "version": "0.1.0"
+  },
+  {
+    "position": 135,
+    "id": "089",
+    "variant": "tvar-02",
+    "name": "Přípoj bederního křídla na vozík",
+    "strana": "X−",
+    "source": [
+      "Bedra | pevné spojení křídla s vozíkem P"
+    ],
+    "center_mm": [
+      -184.16134643554688,
+      33.245262145996094,
+      949.5
+    ],
+    "size_mm": [
+      20.466842651367188,
+      12.40660285949707,
+      10.98626708984375
+    ],
+    "open_states": [],
+    "object": "ART089 / 135 / Přípoj bederního křídla na vozík",
+    "version": "0.1.0"
+  },
+  {
+    "position": 136,
+    "id": "090",
+    "variant": "spolecna",
+    "name": "Kotvicí nášivka bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | přední kotvicí nášivka L"
+    ],
+    "center_mm": [
+      71.71263122558594,
+      -71.19844055175781,
+      954.5615234375
+    ],
+    "size_mm": [
+      9.455970764160156,
+      8.283424377441406,
+      8.99993896484375
+    ],
+    "open_states": [],
+    "object": "ART090 / 136 / Kotvicí nášivka bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 137,
+    "id": "090",
+    "variant": "spolecna",
+    "name": "Kotvicí nášivka bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | přední kotvicí nášivka P"
+    ],
+    "center_mm": [
+      -64.8304443359375,
+      -72.73698425292969,
+      954.5615234375
+    ],
+    "size_mm": [
+      9.455955505371094,
+      8.283439636230469,
+      8.99993896484375
+    ],
+    "open_states": [],
+    "object": "ART090 / 137 / Kotvicí nášivka bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 138,
+    "id": "090",
+    "variant": "spolecna",
+    "name": "Kotvicí nášivka bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | zadní kotvicí nášivka L"
+    ],
+    "center_mm": [
+      13.398488998413086,
+      129.42523193359375,
+      950.887451171875
+    ],
+    "size_mm": [
+      9.288229942321777,
+      4.470314025878906,
+      8.99993896484375
+    ],
+    "open_states": [],
+    "object": "ART090 / 138 / Kotvicí nášivka bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 139,
+    "id": "090",
+    "variant": "spolecna",
+    "name": "Kotvicí nášivka bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | zadní kotvicí nášivka P"
+    ],
+    "center_mm": [
+      -5.41588830947876,
+      129.6240997314453,
+      950.887451171875
+    ],
+    "size_mm": [
+      9.288229942321777,
+      4.470314025878906,
+      8.99993896484375
+    ],
+    "open_states": [],
+    "object": "ART090 / 139 / Kotvicí nášivka bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 140,
+    "id": "091",
+    "variant": "tvar-01",
+    "name": "Přední tahová větev bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | přední tahový popruh L",
+      "Bedra | vratný konec L"
+    ],
+    "center_mm": [
+      46.881080627441406,
+      -78.65930938720703,
+      954.5614013671875
+    ],
+    "size_mm": [
+      53.667205810546875,
+      18.2645263671875,
+      35.9998779296875
+    ],
+    "open_states": [
+      "Bederní pás otevřít"
+    ],
+    "object": "ART091 / 140 / Přední tahová větev bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 141,
+    "id": "091",
+    "variant": "tvar-02",
+    "name": "Přední tahová větev bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | přední tahový popruh P",
+      "Bedra | vratný konec P"
+    ],
+    "center_mm": [
+      -39.44314956665039,
+      -79.6864013671875,
+      954.5614013671875
+    ],
+    "size_mm": [
+      54.65732955932617,
+      16.907737731933594,
+      35.9998779296875
+    ],
+    "open_states": [
+      "Bederní pás otevřít"
+    ],
+    "object": "ART091 / 141 / Přední tahová větev bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 142,
+    "id": "092",
+    "variant": "tvar-01",
+    "name": "Zadní spojovací větev bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | zadní spojovací popruh L"
+    ],
+    "center_mm": [
+      11.88337516784668,
+      129.7318572998047,
+      950.891357421875
+    ],
+    "size_mm": [
+      15.76675033569336,
+      9.779487609863281,
+      38.21734619140625
+    ],
+    "open_states": [],
+    "object": "ART092 / 142 / Zadní spojovací větev bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 143,
+    "id": "092",
+    "variant": "tvar-02",
+    "name": "Zadní spojovací větev bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | zadní spojovací popruh P"
+    ],
+    "center_mm": [
+      -3.8978066444396973,
+      129.91802978515625,
+      950.891357421875
+    ],
+    "size_mm": [
+      15.795613288879395,
+      9.4393310546875,
+      38.21734619140625
+    ],
+    "open_states": [],
+    "object": "ART092 / 143 / Zadní spojovací větev bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 144,
+    "id": "093",
+    "variant": "tvar-01",
+    "name": "Polovina přezky bederního pásu",
+    "strana": "X+",
+    "source": [
+      "Bedra | spona L",
+      "Bedra | horní okraj L",
+      "Bedra | dolní okraj L",
+      "Bedra | čelo spony L",
+      "Bedra | záda spony L",
+      "Bedra | okraj průvleku L",
+      "Bedra | okraj průvleku L.001",
+      "Bedra | stavěcí můstek L",
+      "Bedra | stavěcí můstek L.001"
+    ],
+    "center_mm": [
+      19.0,
+      -83.2874755859375,
+      954.5614013671875
+    ],
+    "size_mm": [
+      29.999998092651367,
+      11.000007629394531,
+      41.20001220703125
+    ],
+    "open_states": [
+      "Bederní pás otevřít"
+    ],
+    "object": "ART093 / 144 / Polovina přezky bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 145,
+    "id": "093",
+    "variant": "tvar-02",
+    "name": "Polovina přezky bederního pásu",
+    "strana": "X−",
+    "source": [
+      "Bedra | spona P",
+      "Bedra | jazyk P",
+      "Bedra | okraj průvleku P",
+      "Bedra | okraj průvleku P.001",
+      "Bedra | stavěcí můstek P",
+      "Bedra | stavěcí můstek P.001"
+    ],
+    "center_mm": [
+      -6.5,
+      -83.2874755859375,
+      954.5614013671875
+    ],
+    "size_mm": [
+      39.0,
+      11.000007629394531,
+      41.20001220703125
+    ],
+    "open_states": [
+      "Bederní pás otevřít"
+    ],
+    "object": "ART093 / 145 / Polovina přezky bederního pásu",
+    "version": "0.1.0"
+  },
+  {
+    "position": 146,
+    "id": "094",
+    "name": "Pružná pojistka čepu bederní kladky",
+    "source": [
+      "Nová radiálně nasouvaná pojistka čepu"
+    ],
+    "strana": "X+",
+    "object": "ART094 / 146 / Pružná pojistka kladky",
+    "variant": "drazka-308",
+    "version": "0.2.0",
+    "center_mm": [
+      200.30999755859375,
+      22.5935001373291,
+      949.693115234375
+    ],
+    "size_mm": [
+      0.6000213623046875,
+      4.965625762939453,
+      6.199951171875
+    ]
+  },
+  {
+    "position": 147,
+    "id": "094",
+    "name": "Pružná pojistka čepu bederní kladky",
+    "source": [
+      "Nová radiálně nasouvaná pojistka čepu"
+    ],
+    "strana": "X+",
+    "object": "ART094 / 147 / Pružná pojistka kladky",
+    "variant": "drazka-308",
+    "version": "0.2.0",
+    "center_mm": [
+      200.30999755859375,
+      41.40650939941406,
+      949.693115234375
+    ],
+    "size_mm": [
+      0.6000213623046875,
+      4.965625762939453,
+      6.199951171875
+    ]
+  },
+  {
+    "position": 148,
+    "id": "094",
+    "name": "Pružná pojistka čepu bederní kladky",
+    "source": [
+      "Nová radiálně nasouvaná pojistka čepu"
+    ],
+    "strana": "X−",
+    "object": "ART094 / 148 / Pružná pojistka kladky",
+    "variant": "drazka-308",
+    "version": "0.2.0",
+    "center_mm": [
+      -192.30999755859375,
+      22.5935001373291,
+      949.693115234375
+    ],
+    "size_mm": [
+      0.6000213623046875,
+      4.965625762939453,
+      6.199951171875
+    ]
+  },
+  {
+    "position": 149,
+    "id": "094",
+    "name": "Pružná pojistka čepu bederní kladky",
+    "source": [
+      "Nová radiálně nasouvaná pojistka čepu"
+    ],
+    "strana": "X−",
+    "object": "ART094 / 149 / Pružná pojistka kladky",
+    "variant": "drazka-308",
+    "version": "0.2.0",
+    "center_mm": [
+      -192.30999755859375,
+      41.40650939941406,
+      949.693115234375
+    ],
+    "size_mm": [
+      0.6000213623046875,
+      4.965625762939453,
+      6.199951171875
+    ]
+  }
+]

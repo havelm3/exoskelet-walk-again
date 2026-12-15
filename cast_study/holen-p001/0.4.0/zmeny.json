@@ -1,0 +1,202 @@
+{
+ "film": {
+  "ART033 X+ | lepené sedlo překryvu": [
+   320,
+   0.01,
+   0.01
+  ],
+  "ART041 X+ | vnitřní film zadní kapsy A": [
+   18,
+   0.0064,
+   0.009
+  ],
+  "ART041 X+ | vnitřní film zadní kapsy B": [
+   18,
+   0.0063,
+   0.0089
+  ],
+  "ART044 X+ | film zadní kapsy A": [
+   22,
+   0.03,
+   0.0341
+  ],
+  "ART044 X+ | film zadní kapsy B": [
+   22,
+   0.0301,
+   0.0341
+  ],
+  "ART033 X− | lepené sedlo překryvu": [
+   320,
+   0.01,
+   0.01
+  ],
+  "ART041 X− | vnitřní film zadní kapsy A": [
+   18,
+   0.0064,
+   0.009
+  ],
+  "ART041 X− | vnitřní film zadní kapsy B": [
+   18,
+   0.0063,
+   0.0089
+  ],
+  "ART044 X− | film zadní kapsy A": [
+   22,
+   0.03,
+   0.0341
+  ],
+  "ART044 X− | film zadní kapsy B": [
+   22,
+   0.0301,
+   0.0341
+  ]
+ },
+ "manzeta": {
+  "ART018 X+ | textilní nosný pás": {
+   "prekryti_mm": 36.547,
+   "sevrene_body": 174,
+   "cep_podlozky": [
+    [
+     -0.096,
+     1.347
+    ],
+    [
+     -0.1,
+     1.403
+    ]
+   ],
+   "pero_sevreni_mm": 2.14,
+   "volna_hloubka_mm": 0.35
+  },
+  "ART018 X+ | textilní nosný pás.001": {
+   "prekryti_mm": 36.568,
+   "sevrene_body": 165,
+   "cep_podlozky": [
+    [
+     -0.097,
+     1.358
+    ],
+    [
+     -0.1,
+     1.401
+    ]
+   ],
+   "pero_sevreni_mm": 2.14,
+   "volna_hloubka_mm": 0.35
+  },
+  "ART018 X− | textilní nosný pás": {
+   "prekryti_mm": 36.547,
+   "sevrene_body": 176,
+   "cep_podlozky": [
+    [
+     -0.096,
+     1.347
+    ],
+    [
+     -0.1,
+     1.403
+    ]
+   ],
+   "pero_sevreni_mm": 2.14,
+   "volna_hloubka_mm": 0.35
+  },
+  "ART018 X− | textilní nosný pás.001": {
+   "prekryti_mm": 36.637,
+   "sevrene_body": 171,
+   "cep_podlozky": [
+    [
+     -0.097,
+     1.358
+    ],
+    [
+     -0.1,
+     1.401
+    ]
+   ],
+   "pero_sevreni_mm": 2.14,
+   "volna_hloubka_mm": 0.35
+  }
+ },
+ "m2": {
+  "ART022 X+ | šroub M2 -39 -15.3": {
+   "pocet_vrcholu_jadra": 75,
+   "pocatek_jadra_mm": 3.567,
+   "dno_mm": 5.21
+  },
+  "ART022 X+ | šroub M2 -39 15.3": {
+   "pocet_vrcholu_jadra": 71,
+   "pocatek_jadra_mm": 3.57,
+   "dno_mm": 5.21
+  },
+  "ART022 X+ | šroub M2 -56 -15.3": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.565,
+   "dno_mm": 5.21
+  },
+  "ART022 X+ | šroub M2 -56 15.3": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.57,
+   "dno_mm": 5.21
+  },
+  "ART022 X+ | šroub M2 -39 -15.001": {
+   "pocet_vrcholu_jadra": 72,
+   "pocatek_jadra_mm": 3.57,
+   "dno_mm": 5.21
+  },
+  "ART022 X+ | šroub M2 -39 15.001": {
+   "pocet_vrcholu_jadra": 74,
+   "pocatek_jadra_mm": 3.571,
+   "dno_mm": 5.21
+  },
+  "ART022 X+ | šroub M2 -56 -15.001": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.571,
+   "dno_mm": 5.21
+  },
+  "ART022 X+ | šroub M2 -56 15.001": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.574,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -39 -15.3": {
+   "pocet_vrcholu_jadra": 75,
+   "pocatek_jadra_mm": 3.567,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -39 15.3": {
+   "pocet_vrcholu_jadra": 71,
+   "pocatek_jadra_mm": 3.57,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -56 -15.3": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.565,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -56 15.3": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.57,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -39 -15.001": {
+   "pocet_vrcholu_jadra": 72,
+   "pocatek_jadra_mm": 3.57,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -39 15.001": {
+   "pocet_vrcholu_jadra": 73,
+   "pocatek_jadra_mm": 3.571,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -56 -15.001": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.571,
+   "dno_mm": 5.21
+  },
+  "ART022 X− | šroub M2 -56 15.001": {
+   "pocet_vrcholu_jadra": 70,
+   "pocatek_jadra_mm": 3.574,
+   "dno_mm": 5.21
+  }
+ }
+}

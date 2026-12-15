@@ -1,0 +1,748 @@
+{
+  "cases": [
+    {
+      "side": "X+",
+      "bolt": "Kyčel P | zapuštěná hlava",
+      "standoff": "Kyčel P | patka závitové vložky",
+      "head_seat_mm": 0.0,
+      "face_seat_mm": -0.0,
+      "shoulder_seat_mm": 0.0,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 5.0,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2722,
+      "threads": [
+        {
+          "male": "Kyčel P | zapuštěná hlava",
+          "female": "Kyčel P | patka závitové vložky",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0334,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03783
+            ],
+            [
+              0.1125,
+              0.03686
+            ],
+            [
+              0.225,
+              0.0346
+            ],
+            [
+              0.45,
+              0.03921
+            ],
+            [
+              0.58,
+              0.03505
+            ],
+            [
+              0.70818,
+              0.03628
+            ],
+            [
+              0.83636,
+              0.03831
+            ],
+            [
+              0.96455,
+              0.03652
+            ],
+            [
+              1.09273,
+              0.03995
+            ],
+            [
+              1.22091,
+              0.04085
+            ],
+            [
+              1.34909,
+              0.03506
+            ],
+            [
+              1.47727,
+              0.03903
+            ],
+            [
+              1.60545,
+              0.03802
+            ],
+            [
+              1.73364,
+              0.04232
+            ],
+            [
+              1.86182,
+              0.13797
+            ],
+            [
+              1.99,
+              0.26606
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "Kyčel P | patka závitové vložky",
+          "female": "A | napojení na tuhou pánevní výztuhu",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.364,
+          "unscrew": [
+            [
+              0.0875,
+              0.06147
+            ],
+            [
+              0.175,
+              0.06397
+            ],
+            [
+              0.35,
+              0.05894
+            ],
+            [
+              0.7,
+              0.06488
+            ],
+            [
+              0.83,
+              0.06366
+            ],
+            [
+              1.2,
+              0.06218
+            ],
+            [
+              1.57,
+              0.05879
+            ],
+            [
+              1.94,
+              0.06023
+            ],
+            [
+              2.31,
+              0.06161
+            ],
+            [
+              2.68,
+              0.0575
+            ],
+            [
+              3.05,
+              0.05643
+            ],
+            [
+              3.42,
+              0.06089
+            ],
+            [
+              3.79,
+              0.06321
+            ],
+            [
+              4.16,
+              0.06206
+            ],
+            [
+              4.53,
+              0.12061
+            ],
+            [
+              4.9,
+              0.48954
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    },
+    {
+      "side": "X+",
+      "bolt": "Kyčel P | zapuštěná hlava.001",
+      "standoff": "Kyčel P | patka závitové vložky.001",
+      "head_seat_mm": 0.0,
+      "face_seat_mm": -0.0,
+      "shoulder_seat_mm": 0.0,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 5.0,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2675,
+      "threads": [
+        {
+          "male": "Kyčel P | zapuštěná hlava.001",
+          "female": "Kyčel P | patka závitové vložky.001",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0334,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03783
+            ],
+            [
+              0.1125,
+              0.03686
+            ],
+            [
+              0.225,
+              0.0346
+            ],
+            [
+              0.45,
+              0.03922
+            ],
+            [
+              0.58,
+              0.03504
+            ],
+            [
+              0.70818,
+              0.03628
+            ],
+            [
+              0.83636,
+              0.03832
+            ],
+            [
+              0.96455,
+              0.03655
+            ],
+            [
+              1.09273,
+              0.03995
+            ],
+            [
+              1.22091,
+              0.04091
+            ],
+            [
+              1.34909,
+              0.03506
+            ],
+            [
+              1.47727,
+              0.03898
+            ],
+            [
+              1.60545,
+              0.03802
+            ],
+            [
+              1.73364,
+              0.04233
+            ],
+            [
+              1.86182,
+              0.13799
+            ],
+            [
+              1.99,
+              0.26606
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "Kyčel P | patka závitové vložky.001",
+          "female": "A | napojení na tuhou pánevní výztuhu",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.364,
+          "unscrew": [
+            [
+              0.0875,
+              0.06148
+            ],
+            [
+              0.175,
+              0.06402
+            ],
+            [
+              0.35,
+              0.05894
+            ],
+            [
+              0.7,
+              0.06488
+            ],
+            [
+              0.83,
+              0.06368
+            ],
+            [
+              1.2,
+              0.06218
+            ],
+            [
+              1.57,
+              0.05875
+            ],
+            [
+              1.94,
+              0.06023
+            ],
+            [
+              2.31,
+              0.06159
+            ],
+            [
+              2.68,
+              0.05745
+            ],
+            [
+              3.05,
+              0.05642
+            ],
+            [
+              3.42,
+              0.06082
+            ],
+            [
+              3.79,
+              0.06322
+            ],
+            [
+              4.16,
+              0.06206
+            ],
+            [
+              4.53,
+              0.1206
+            ],
+            [
+              4.9,
+              0.48951
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    },
+    {
+      "side": "X−",
+      "bolt": "Kyčel L | zapuštěná hlava",
+      "standoff": "Kyčel L | patka závitové vložky",
+      "head_seat_mm": 0.0001,
+      "face_seat_mm": -0.0001,
+      "shoulder_seat_mm": 0.0001,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 4.9999,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2386,
+      "threads": [
+        {
+          "male": "Kyčel L | zapuštěná hlava",
+          "female": "Kyčel L | patka závitové vložky",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0335,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03774
+            ],
+            [
+              0.1125,
+              0.03685
+            ],
+            [
+              0.225,
+              0.03466
+            ],
+            [
+              0.45,
+              0.03921
+            ],
+            [
+              0.58,
+              0.03505
+            ],
+            [
+              0.70818,
+              0.0363
+            ],
+            [
+              0.83636,
+              0.03831
+            ],
+            [
+              0.96455,
+              0.03655
+            ],
+            [
+              1.09273,
+              0.03994
+            ],
+            [
+              1.22091,
+              0.04084
+            ],
+            [
+              1.34909,
+              0.03512
+            ],
+            [
+              1.47727,
+              0.03903
+            ],
+            [
+              1.60545,
+              0.03802
+            ],
+            [
+              1.73364,
+              0.04231
+            ],
+            [
+              1.86182,
+              0.13799
+            ],
+            [
+              1.99,
+              0.266
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "Kyčel L | patka závitové vložky",
+          "female": "FIT X− | A | napojení na tuhou pánevní výztuhu",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.364,
+          "unscrew": [
+            [
+              0.0875,
+              0.06149
+            ],
+            [
+              0.175,
+              0.06403
+            ],
+            [
+              0.35,
+              0.05889
+            ],
+            [
+              0.7,
+              0.06482
+            ],
+            [
+              0.83,
+              0.06364
+            ],
+            [
+              1.2,
+              0.06218
+            ],
+            [
+              1.57,
+              0.05874
+            ],
+            [
+              1.94,
+              0.06024
+            ],
+            [
+              2.31,
+              0.06162
+            ],
+            [
+              2.68,
+              0.05746
+            ],
+            [
+              3.05,
+              0.05642
+            ],
+            [
+              3.42,
+              0.06095
+            ],
+            [
+              3.79,
+              0.0632
+            ],
+            [
+              4.16,
+              0.06201
+            ],
+            [
+              4.53,
+              0.12062
+            ],
+            [
+              4.9,
+              0.48951
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    },
+    {
+      "side": "X−",
+      "bolt": "Kyčel L | zapuštěná hlava.001",
+      "standoff": "Kyčel L | patka závitové vložky.001",
+      "head_seat_mm": 0.0001,
+      "face_seat_mm": -0.0001,
+      "shoulder_seat_mm": 0.0001,
+      "inner_engagement_mm": 2.09,
+      "inner_floor_margin_mm": 0.8,
+      "outer_engagement_mm": 4.9999,
+      "outer_floor_margin_mm": 1.5,
+      "carrier_floor_remaining_mm": 21.1,
+      "min_radial_wall_sample_mm": 2.2372,
+      "threads": [
+        {
+          "male": "Kyčel L | zapuštěná hlava.001",
+          "female": "Kyčel L | patka závitové vložky.001",
+          "pitch_mm": 0.45,
+          "radial_gap_min_mm": 0.0335,
+          "radial_gap_max_mm": 0.0862,
+          "blocked_axial_half_pitch_mm": -0.2344,
+          "unscrew": [
+            [
+              0.05625,
+              0.03774
+            ],
+            [
+              0.1125,
+              0.03686
+            ],
+            [
+              0.225,
+              0.03466
+            ],
+            [
+              0.45,
+              0.03922
+            ],
+            [
+              0.58,
+              0.03505
+            ],
+            [
+              0.70818,
+              0.0363
+            ],
+            [
+              0.83636,
+              0.03832
+            ],
+            [
+              0.96455,
+              0.0366
+            ],
+            [
+              1.09273,
+              0.03995
+            ],
+            [
+              1.22091,
+              0.04085
+            ],
+            [
+              1.34909,
+              0.03512
+            ],
+            [
+              1.47727,
+              0.03898
+            ],
+            [
+              1.60545,
+              0.03802
+            ],
+            [
+              1.73364,
+              0.04237
+            ],
+            [
+              1.86182,
+              0.13799
+            ],
+            [
+              1.99,
+              0.26606
+            ]
+          ],
+          "complete_common_profile_mm": 1.47,
+          "nominal_turns_of_complete_profile": 3.267
+        },
+        {
+          "male": "Kyčel L | patka závitové vložky.001",
+          "female": "FIT X− | A | napojení na tuhou pánevní výztuhu",
+          "pitch_mm": 0.7,
+          "radial_gap_min_mm": 0.0575,
+          "radial_gap_max_mm": 0.0733,
+          "blocked_axial_half_pitch_mm": -0.364,
+          "unscrew": [
+            [
+              0.0875,
+              0.0615
+            ],
+            [
+              0.175,
+              0.06402
+            ],
+            [
+              0.35,
+              0.05889
+            ],
+            [
+              0.7,
+              0.06482
+            ],
+            [
+              0.83,
+              0.06366
+            ],
+            [
+              1.2,
+              0.06218
+            ],
+            [
+              1.57,
+              0.05873
+            ],
+            [
+              1.94,
+              0.06024
+            ],
+            [
+              2.31,
+              0.0616
+            ],
+            [
+              2.68,
+              0.05743
+            ],
+            [
+              3.05,
+              0.0564
+            ],
+            [
+              3.42,
+              0.06082
+            ],
+            [
+              3.79,
+              0.0632
+            ],
+            [
+              4.16,
+              0.06201
+            ],
+            [
+              4.53,
+              0.12062
+            ],
+            [
+              4.9,
+              0.48945
+            ]
+          ],
+          "complete_common_profile_mm": 4.02,
+          "nominal_turns_of_complete_profile": 5.743
+        }
+      ]
+    }
+  ],
+  "wrench": [
+    {
+      "pad": "Kyčel P | patka závitové vložky",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    },
+    {
+      "pad": "Kyčel P | patka závitové vložky.001",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    },
+    {
+      "pad": "Kyčel L | patka závitové vložky",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    },
+    {
+      "pad": "Kyčel L | patka závitové vložky.001",
+      "tool_outer_diameter_mm": 8.4,
+      "length_mm": 27,
+      "prunik": []
+    }
+  ],
+  "angles": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "pairs_tested": 12766,
+  "contacts": [
+    [
+      0,
+      "X+",
+      "A | napojení na tuhou pánevní výztuhu",
+      "A | stehenní nosník mezi oběma klouby"
+    ],
+    [
+      0,
+      "X−",
+      "FIT X− | A | napojení na tuhou pánevní výztuhu",
+      "FIT X− | A | stehenní nosník mezi oběma klouby"
+    ],
+    [
+      60,
+      "X+",
+      "A | napojení na tuhou pánevní výztuhu",
+      "A | stehenní nosník mezi oběma klouby"
+    ],
+    [
+      60,
+      "X−",
+      "FIT X− | A | napojení na tuhou pánevní výztuhu",
+      "FIT X− | A | stehenní nosník mezi oběma klouby"
+    ]
+  ],
+  "old_sha": "31616E4D826728E177505F9E677BE4373D22311923B4E9132160FB45F81D4981",
+  "new_sha": "48512C9AB185F8909C4C7B11373DEC9A103B8A765ECD7A6BC1980108DF90EB1F",
+  "main_sha": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+  "personal_sha": "707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE"
+}

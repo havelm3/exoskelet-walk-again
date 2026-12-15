@@ -1,0 +1,1466 @@
+{
+  "source_sha256": {
+    "patni-misky-eu47.blend": "341AFA9C721EBC456BA333220CC0F9003D81B9ABA522F265E522693D765DFFED",
+    "osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+    "Nike_Air_Max_95_Sneakers.stl": "C4C535362DA87F1D7E7FCAEE8FD3EC187A416D3A015EBAE402D97B3A502A8476"
+  },
+  "sides": {
+    "X+": {
+      "part_signatures": {
+        "pevná patní miska s boční stojinou": {
+          "vertices": 15137,
+          "faces": 14918,
+          "sha256": "9B02FB976223694AAED49C29FB91FC155DE68F934DBAF7CCF2B77153B1036B11",
+          "pose": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.17699970304965973
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "měkká stélka": {
+          "vertices": 9870,
+          "faces": 19388,
+          "sha256": "79760D3134E30A303708CA038E6B0D8E9776ED765C838B379EBF77E38CACD61E",
+          "pose": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.17699970304965973
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "kotníková vidlice": {
+          "vertices": 1013,
+          "faces": 580,
+          "sha256": "FCD299FA5EB4A6E0B37D4EB94BB9A8CF89916DE944EC678D320C5BBCB9D58DF3",
+          "pose": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.17699970304965973
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "zápustný šroub M4 přední": {
+          "vertices": 268,
+          "faces": 202,
+          "sha256": "20DC17E8EC7E62D2C3B764BEBAFD567B10D6F6EFA2966152FDD9FF7F05F9BE60",
+          "pose": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.17699970304965973
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "zápustný šroub M4 zadní": {
+          "vertices": 268,
+          "faces": 202,
+          "sha256": "13ECB3CB9AC40126D6F68C96E5159037D537DBBDAFD80976BB247908D6E8BB62",
+          "pose": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.17699970304965973
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      },
+      "external_shoe_xyz_bounds": [
+        [
+          -110.854,
+          -279.986,
+          0.009
+        ],
+        [
+          15.661,
+          60.003,
+          177.058
+        ]
+      ],
+      "alignment_stations": [
+        {
+          "y": 16.0,
+          "external_tread_median": 1.7304458618164062,
+          "external_tread_range": [
+            0.4540061950683594,
+            3.6051998138427734
+          ],
+          "working_stack": 39.0,
+          "exterior_search_band": [
+            36.0,
+            44.0
+          ],
+          "plateau": [
+            38.0,
+            40.0
+          ],
+          "estimated_bed": 40.730445861816406,
+          "sidewall_widths": {
+            "10": 99.99,
+            "12": 98.94,
+            "14": 97.83,
+            "16": 93.64,
+            "18": 96.21,
+            "20": 98.04,
+            "22": 99.07,
+            "24": 99.36,
+            "26": 98.8,
+            "28": 97.39,
+            "30": 95.08,
+            "32": 91.88,
+            "34": 89.13,
+            "36": 92.5,
+            "38": 95.05,
+            "40": 95.13,
+            "42": 94.22,
+            "44": 92.82,
+            "46": 91.03,
+            "48": 89.0,
+            "50": 86.81,
+            "52": 84.44,
+            "54": 81.69
+          }
+        },
+        {
+          "y": -167.0,
+          "external_tread_median": 1.9126129150390625,
+          "external_tread_range": [
+            0.0560760498046875,
+            3.44378662109375
+          ],
+          "working_stack": 22.0,
+          "exterior_search_band": [
+            18.0,
+            28.0
+          ],
+          "plateau": [
+            20.0,
+            22.0,
+            24.0
+          ],
+          "estimated_bed": 23.912612915039062,
+          "sidewall_widths": {
+            "10": 124.23,
+            "12": 120.14,
+            "14": 122.19,
+            "16": 121.57,
+            "18": 120.37,
+            "20": 124.19,
+            "22": 124.31,
+            "24": 124.14,
+            "26": 123.89,
+            "28": 123.7,
+            "30": 123.1,
+            "32": 119.11,
+            "34": 118.02,
+            "36": 114.21,
+            "38": 114.27,
+            "40": 115.05,
+            "42": 115.14,
+            "44": 114.64,
+            "46": 113.49,
+            "48": 112.96,
+            "50": 110.11,
+            "52": 108.79,
+            "54": 106.95
+          }
+        }
+      ],
+      "inclination_deg": 5.2508,
+      "exterior_candidate_facets": 14370,
+      "face_samples": 763,
+      "sensitivity": {
+        "-8": {
+          "native_ankle_axis": [
+            0.0,
+            -3.868000030517578,
+            74.08599853515625
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.1,
+              75.14
+            ],
+            "outer_x": -3.675,
+            "outer_minus_mating_face": 2.825,
+            "screw_head_minus_outer": 2.455
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.15,
+              76.239
+            ],
+            "outer_x": -4.576,
+            "outer_minus_mating_face": 1.924,
+            "screw_head_minus_outer": 3.356
+          },
+          "face_behind_external_x_range": [
+            0.724,
+            4.574
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 1086,
+              "points": 2172,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.323,
+                  46.101
+                ],
+                [
+                  -1.918,
+                  10.553,
+                  85.086
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 153,
+              "points": 306,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.964,
+                  -38.1,
+                  73.141
+                ],
+                [
+                  -2.755,
+                  -33.767,
+                  77.14
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 153,
+              "points": 306,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.822,
+                  -26.15,
+                  74.239
+                ],
+                [
+                  -4.141,
+                  -22.15,
+                  78.239
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": -9.981,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": [
+              293.0,
+              321.75
+            ],
+            "samples": 367
+          }
+        },
+        "-4": {
+          "native_ankle_axis": [
+            0.0,
+            -3.868000030517578,
+            78.08599853515625
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.1,
+              79.14
+            ],
+            "outer_x": -3.102,
+            "outer_minus_mating_face": 3.398,
+            "screw_head_minus_outer": 1.882
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.15,
+              80.239
+            ],
+            "outer_x": -4.053,
+            "outer_minus_mating_face": 2.447,
+            "screw_head_minus_outer": 2.833
+          },
+          "face_behind_external_x_range": [
+            0.87,
+            4.583
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 1014,
+              "points": 2028,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.323,
+                  50.101
+                ],
+                [
+                  -1.925,
+                  6.029,
+                  89.086
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 196,
+              "points": 392,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.883,
+                  -38.119,
+                  77.141
+                ],
+                [
+                  -1.925,
+                  -33.404,
+                  82.089
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 143,
+              "points": 286,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.488,
+                  -26.15,
+                  78.239
+                ],
+                [
+                  -3.764,
+                  -22.15,
+                  82.239
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": -5.981,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": [
+              307.75,
+              321.75
+            ],
+            "samples": 367
+          }
+        },
+        "0": {
+          "native_ankle_axis": [
+            0.0,
+            -3.868000030517578,
+            82.08599853515625
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.1,
+              83.141
+            ],
+            "outer_x": -3.885,
+            "outer_minus_mating_face": 2.615,
+            "screw_head_minus_outer": 2.665
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.15,
+              84.239
+            ],
+            "outer_x": -2.878,
+            "outer_minus_mating_face": 3.622,
+            "screw_head_minus_outer": 1.658
+          },
+          "face_behind_external_x_range": [
+            1.678,
+            4.59
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 976,
+              "points": 1952,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.323,
+                  54.337
+                ],
+                [
+                  -2.047,
+                  3.481,
+                  93.086
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 196,
+              "points": 392,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.998,
+                  -38.1,
+                  80.556
+                ],
+                [
+                  -2.043,
+                  -33.087,
+                  85.14
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 208,
+              "points": 416,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.426,
+                  -26.378,
+                  82.239
+                ],
+                [
+                  -2.736,
+                  -22.022,
+                  86.239
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": -1.981,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": [
+              318.5,
+              321.75
+            ],
+            "samples": 367
+          }
+        },
+        "4": {
+          "native_ankle_axis": [
+            0.0,
+            -3.868000030517578,
+            86.08599853515625
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.1,
+              87.141
+            ],
+            "outer_x": -3.55,
+            "outer_minus_mating_face": 2.95,
+            "screw_head_minus_outer": 2.33
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.15,
+              88.239
+            ],
+            "outer_x": -4.138,
+            "outer_minus_mating_face": 2.362,
+            "screw_head_minus_outer": 2.918
+          },
+          "face_behind_external_x_range": [
+            1.622,
+            4.595
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 855,
+              "points": 1710,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.323,
+                  58.101
+                ],
+                [
+                  -2.426,
+                  3.481,
+                  97.077
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 139,
+              "points": 278,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.689,
+                  -38.1,
+                  85.141
+                ],
+                [
+                  -3.506,
+                  -34.1,
+                  89.14
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 136,
+              "points": 272,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.47,
+                  -26.15,
+                  86.239
+                ],
+                [
+                  -3.933,
+                  -22.15,
+                  90.239
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": 2.019,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": null,
+            "samples": 367
+          }
+        },
+        "8": {
+          "native_ankle_axis": [
+            0.0,
+            -3.868000030517578,
+            90.08599853515625
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.1,
+              91.14
+            ],
+            "outer_x": -3.559,
+            "outer_minus_mating_face": 2.941,
+            "screw_head_minus_outer": 2.339
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.15,
+              92.239
+            ],
+            "outer_x": -4.178,
+            "outer_minus_mating_face": 2.322,
+            "screw_head_minus_outer": 2.958
+          },
+          "face_behind_external_x_range": [
+            0.915,
+            4.588
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 800,
+              "points": 1600,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.323,
+                  62.101
+                ],
+                [
+                  -1.897,
+                  2.34,
+                  100.877
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 138,
+              "points": 276,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.716,
+                  -38.1,
+                  89.141
+                ],
+                [
+                  -3.501,
+                  -34.1,
+                  93.14
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 141,
+              "points": 282,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.447,
+                  -26.15,
+                  90.239
+                ],
+                [
+                  -3.975,
+                  -22.15,
+                  94.239
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": 6.019,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": null,
+            "samples": 367
+          }
+        }
+      }
+    },
+    "X−": {
+      "part_signatures": {
+        "pevná patní miska s boční stojinou": {
+          "vertices": 15137,
+          "faces": 14918,
+          "sha256": "9B02FB976223694AAED49C29FB91FC155DE68F934DBAF7CCF2B77153B1036B11",
+          "pose": [
+            [
+              -1.0,
+              0.0,
+              0.0,
+              -0.16899970173835754
+            ],
+            [
+              0.0,
+              1.0,
+              -1.0000000116860974e-07,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              1.0000000116860974e-07,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "měkká stélka": {
+          "vertices": 9870,
+          "faces": 19388,
+          "sha256": "79760D3134E30A303708CA038E6B0D8E9776ED765C838B379EBF77E38CACD61E",
+          "pose": [
+            [
+              -1.0,
+              0.0,
+              0.0,
+              -0.16899970173835754
+            ],
+            [
+              0.0,
+              1.0,
+              -1.0000000116860974e-07,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              1.0000000116860974e-07,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "kotníková vidlice": {
+          "vertices": 1013,
+          "faces": 580,
+          "sha256": "FCD299FA5EB4A6E0B37D4EB94BB9A8CF89916DE944EC678D320C5BBCB9D58DF3",
+          "pose": [
+            [
+              -1.0,
+              0.0,
+              0.0,
+              -0.16899970173835754
+            ],
+            [
+              0.0,
+              1.0,
+              -1.0000000116860974e-07,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              1.0000000116860974e-07,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "zápustný šroub M4 přední": {
+          "vertices": 268,
+          "faces": 202,
+          "sha256": "20DC17E8EC7E62D2C3B764BEBAFD567B10D6F6EFA2966152FDD9FF7F05F9BE60",
+          "pose": [
+            [
+              -1.0,
+              0.0,
+              0.0,
+              -0.16899970173835754
+            ],
+            [
+              0.0,
+              1.0,
+              -1.0000000116860974e-07,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              1.0000000116860974e-07,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "zápustný šroub M4 zadní": {
+          "vertices": 268,
+          "faces": 202,
+          "sha256": "13ECB3CB9AC40126D6F68C96E5159037D537DBBDAFD80976BB247908D6E8BB62",
+          "pose": [
+            [
+              -1.0,
+              0.0,
+              0.0,
+              -0.16899970173835754
+            ],
+            [
+              0.0,
+              1.0,
+              -1.0000000116860974e-07,
+              0.02081659995019436
+            ],
+            [
+              0.0,
+              1.0000000116860974e-07,
+              1.0,
+              0.0729999989271164
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      },
+      "external_shoe_xyz_bounds": [
+        [
+          -110.774,
+          -280.014,
+          0.0
+        ],
+        [
+          15.683,
+          59.997,
+          177.035
+        ]
+      ],
+      "alignment_stations": [
+        {
+          "y": 16.0,
+          "external_tread_median": 1.4824333190917969,
+          "external_tread_range": [
+            0.45068359375,
+            3.6219215393066406
+          ],
+          "working_stack": 40.0,
+          "exterior_search_band": [
+            36.0,
+            44.0
+          ],
+          "plateau": [
+            40.0
+          ],
+          "estimated_bed": 41.4824333190918,
+          "sidewall_widths": {
+            "10": 100.03,
+            "12": 98.98,
+            "14": 97.93,
+            "16": 93.19,
+            "18": 95.86,
+            "20": 97.83,
+            "22": 98.95,
+            "24": 99.3,
+            "26": 98.84,
+            "28": 97.55,
+            "30": 95.32,
+            "32": 92.17,
+            "34": 89.22,
+            "36": 92.03,
+            "38": 94.84,
+            "40": 95.19,
+            "42": 94.34,
+            "44": 92.98,
+            "46": 91.26,
+            "48": 89.28,
+            "50": 87.14,
+            "52": 84.86,
+            "54": 81.76
+          }
+        },
+        {
+          "y": -167.0,
+          "external_tread_median": 1.8324718475341797,
+          "external_tread_range": [
+            0.059963226318359375,
+            3.4338817596435547
+          ],
+          "working_stack": 22.0,
+          "exterior_search_band": [
+            18.0,
+            28.0
+          ],
+          "plateau": [
+            20.0,
+            22.0,
+            24.0
+          ],
+          "estimated_bed": 23.83247184753418,
+          "sidewall_widths": {
+            "10": 124.09,
+            "12": 119.86,
+            "14": 122.07,
+            "16": 122.17,
+            "18": 120.02,
+            "20": 124.02,
+            "22": 124.27,
+            "24": 124.07,
+            "26": 123.82,
+            "28": 123.63,
+            "30": 123.09,
+            "32": 119.42,
+            "34": 118.51,
+            "36": 114.04,
+            "38": 114.3,
+            "40": 115.09,
+            "42": 115.17,
+            "44": 114.71,
+            "46": 113.61,
+            "48": 113.02,
+            "50": 110.31,
+            "52": 108.99,
+            "54": 107.16
+          }
+        }
+      ],
+      "inclination_deg": 5.509,
+      "exterior_candidate_facets": 14292,
+      "face_samples": 763,
+      "sensitivity": {
+        "-8": {
+          "native_ankle_axis": [
+            0.0,
+            -4.053999900817871,
+            74.74800109863281
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.29,
+              75.657
+            ],
+            "outer_x": -3.573,
+            "outer_minus_mating_face": 2.927,
+            "screw_head_minus_outer": 2.353
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.346,
+              76.809
+            ],
+            "outer_x": -4.416,
+            "outer_minus_mating_face": 2.084,
+            "screw_head_minus_outer": 3.196
+          },
+          "face_behind_external_x_range": [
+            0.811,
+            4.581
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 1057,
+              "points": 2114,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.528,
+                  46.72
+                ],
+                [
+                  -1.921,
+                  10.482,
+                  85.748
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 154,
+              "points": 308,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.843,
+                  -38.29,
+                  73.657
+                ],
+                [
+                  -2.69,
+                  -33.857,
+                  77.693
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 152,
+              "points": 304,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.625,
+                  -26.346,
+                  74.809
+                ],
+                [
+                  -4.001,
+                  -22.346,
+                  78.809
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": -10.451,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": [
+              293.0,
+              321.75
+            ],
+            "samples": 367
+          }
+        },
+        "-4": {
+          "native_ankle_axis": [
+            0.0,
+            -4.053999900817871,
+            78.74800109863281
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.29,
+              79.657
+            ],
+            "outer_x": -3.094,
+            "outer_minus_mating_face": 3.406,
+            "screw_head_minus_outer": 1.874
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.346,
+              80.809
+            ],
+            "outer_x": -3.933,
+            "outer_minus_mating_face": 2.567,
+            "screw_head_minus_outer": 2.713
+          },
+          "face_behind_external_x_range": [
+            1.14,
+            4.596
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 974,
+              "points": 1948,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.528,
+                  50.72
+                ],
+                [
+                  -1.922,
+                  4.073,
+                  89.748
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 202,
+              "points": 404,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.812,
+                  -38.526,
+                  77.631
+                ],
+                [
+                  -1.922,
+                  -33.618,
+                  82.305
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 144,
+              "points": 288,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.335,
+                  -26.346,
+                  78.809
+                ],
+                [
+                  -3.655,
+                  -22.346,
+                  82.809
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": -6.451,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": [
+              307.25,
+              321.75
+            ],
+            "samples": 367
+          }
+        },
+        "0": {
+          "native_ankle_axis": [
+            0.0,
+            -4.053999900817871,
+            82.74800109863281
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.29,
+              83.657
+            ],
+            "outer_x": -3.77,
+            "outer_minus_mating_face": 2.73,
+            "screw_head_minus_outer": 2.55
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.346,
+              84.809
+            ],
+            "outer_x": -2.719,
+            "outer_minus_mating_face": 3.781,
+            "screw_head_minus_outer": 1.499
+          },
+          "face_behind_external_x_range": [
+            1.749,
+            4.604
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 1001,
+              "points": 2002,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.528,
+                  54.72
+                ],
+                [
+                  -1.945,
+                  4.073,
+                  93.748
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 182,
+              "points": 364,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.919,
+                  -38.29,
+                  80.785
+                ],
+                [
+                  -1.945,
+                  -33.36,
+                  85.657
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 200,
+              "points": 400,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.387,
+                  -26.53,
+                  82.809
+                ],
+                [
+                  -2.7,
+                  -22.0,
+                  86.809
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": -2.451,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": [
+              311.75,
+              321.75
+            ],
+            "samples": 367
+          }
+        },
+        "4": {
+          "native_ankle_axis": [
+            0.0,
+            -4.053999900817871,
+            86.74800109863281
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.29,
+              87.657
+            ],
+            "outer_x": -3.467,
+            "outer_minus_mating_face": 3.033,
+            "screw_head_minus_outer": 2.247
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.346,
+              88.809
+            ],
+            "outer_x": -4.0,
+            "outer_minus_mating_face": 2.5,
+            "screw_head_minus_outer": 2.78
+          },
+          "face_behind_external_x_range": [
+            1.688,
+            4.626
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 911,
+              "points": 1822,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.528,
+                  58.72
+                ],
+                [
+                  -2.438,
+                  4.073,
+                  97.748
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 138,
+              "points": 276,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.549,
+                  -38.29,
+                  85.657
+                ],
+                [
+                  -3.414,
+                  -34.29,
+                  89.657
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 141,
+              "points": 282,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.278,
+                  -26.346,
+                  86.809
+                ],
+                [
+                  -3.828,
+                  -22.346,
+                  90.809
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": 1.549,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": null,
+            "samples": 367
+          }
+        },
+        "8": {
+          "native_ankle_axis": [
+            0.0,
+            -4.053999900817871,
+            90.74800109863281
+          ],
+          "axis_front": {
+            "shoe_yz": [
+              -36.29,
+              91.657
+            ],
+            "outer_x": -3.538,
+            "outer_minus_mating_face": 2.962,
+            "screw_head_minus_outer": 2.318
+          },
+          "axis_rear": {
+            "shoe_yz": [
+              -24.346,
+              92.809
+            ],
+            "outer_x": -4.132,
+            "outer_minus_mating_face": 2.368,
+            "screw_head_minus_outer": 2.912
+          },
+          "face_behind_external_x_range": [
+            0.887,
+            4.432
+          ],
+          "face_covered_samples": 763,
+          "surface_crossings": {
+            "pevná patní miska s boční stojinou": {
+              "pairs": 0,
+              "points": 0,
+              "shoe_xyz_bounds_mm": null
+            },
+            "kotníková vidlice": {
+              "pairs": 807,
+              "points": 1614,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -8.5,
+                  -42.528,
+                  62.72
+                ],
+                [
+                  -2.005,
+                  2.681,
+                  101.132
+                ]
+              ]
+            },
+            "zápustný šroub M4 přední": {
+              "pairs": 137,
+              "points": 274,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -3.712,
+                  -38.29,
+                  89.657
+                ],
+                [
+                  -3.442,
+                  -34.29,
+                  93.657
+                ]
+              ]
+            },
+            "zápustný šroub M4 zadní": {
+              "pairs": 137,
+              "points": 274,
+              "shoe_xyz_bounds_mm": [
+                [
+                  -4.411,
+                  -26.346,
+                  90.809
+                ],
+                [
+                  -3.903,
+                  -22.346,
+                  94.809
+                ]
+              ]
+            }
+          },
+          "toe_centerline": {
+            "minimum_above_external_tread_mm": 5.549,
+            "at_mm_forward_from_heel": 321.5,
+            "negative_range_from_heel_mm": null,
+            "samples": 367
+          }
+        }
+      }
+    }
+  }
+}

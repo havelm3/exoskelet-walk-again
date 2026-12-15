@@ -1,0 +1,548 @@
+[
+ {
+  "i": "022",
+  "k": "spolecna",
+  "path": "completation/022_sroub-pritlacnych-desticek-m2",
+  "count": 16,
+  "example": "ART022 X+ | šroub M2 -39 -15.3",
+  "volume_cm3": 0.030431,
+  "size_mm": [
+   6.415,
+   5.358,
+   4.088
+  ]
+ },
+ {
+  "i": "030",
+  "k": "spolecna",
+  "path": "completation/030_sroub-kotevni-patky-clony-m2-5",
+  "count": 4,
+  "example": "ART030 X+ | zapuštěná hlava",
+  "volume_cm3": 0.024754,
+  "size_mm": [
+   4.08,
+   4.4,
+   4.4
+  ]
+ },
+ {
+  "i": "018",
+  "k": "lytkova-prava",
+  "path": "completation/018_textilni-pas-bercove-manzety/varianty/lytkova-prava",
+  "count": 1,
+  "example": "ART018 X+ | textilní nosný pás",
+  "volume_cm3": 18.265108,
+  "size_mm": [
+   138.404,
+   170.908,
+   27.338
+  ]
+ },
+ {
+  "i": "018",
+  "k": "podkolenni-prava",
+  "path": "completation/018_textilni-pas-bercove-manzety/varianty/podkolenni-prava",
+  "count": 1,
+  "example": "ART018 X+ | textilní nosný pás.001",
+  "volume_cm3": 18.058814,
+  "size_mm": [
+   132.501,
+   160.577,
+   29.075
+  ]
+ },
+ {
+  "i": "018",
+  "k": "lytkova-leva",
+  "path": "completation/018_textilni-pas-bercove-manzety/varianty/lytkova-leva",
+  "count": 1,
+  "example": "ART018 X− | textilní nosný pás",
+  "volume_cm3": 18.269676,
+  "size_mm": [
+   138.404,
+   170.908,
+   27.384
+  ]
+ },
+ {
+  "i": "018",
+  "k": "podkolenni-leva",
+  "path": "completation/018_textilni-pas-bercove-manzety/varianty/podkolenni-leva",
+  "count": 1,
+  "example": "ART018 X− | textilní nosný pás.001",
+  "volume_cm3": 18.068744,
+  "size_mm": [
+   132.501,
+   160.577,
+   29.075
+  ]
+ },
+ {
+  "i": "019",
+  "k": "lytkova-prava",
+  "path": "completation/019_mekka-bercova-vystelka/varianty/lytkova-prava",
+  "count": 1,
+  "example": "ART019 X+ | výstelka s měkkým lemem",
+  "volume_cm3": 57.136158,
+  "size_mm": [
+   136.55,
+   169.171,
+   38.097
+  ]
+ },
+ {
+  "i": "019",
+  "k": "podkolenni-prava",
+  "path": "completation/019_mekka-bercova-vystelka/varianty/podkolenni-prava",
+  "count": 1,
+  "example": "ART019 X+ | výstelka s měkkým lemem.001",
+  "volume_cm3": 57.761292,
+  "size_mm": [
+   131.122,
+   159.146,
+   39.128
+  ]
+ },
+ {
+  "i": "019",
+  "k": "lytkova-leva",
+  "path": "completation/019_mekka-bercova-vystelka/varianty/lytkova-leva",
+  "count": 1,
+  "example": "ART019 X− | výstelka s měkkým lemem",
+  "volume_cm3": 57.143763,
+  "size_mm": [
+   136.55,
+   169.171,
+   38.097
+  ]
+ },
+ {
+  "i": "019",
+  "k": "podkolenni-leva",
+  "path": "completation/019_mekka-bercova-vystelka/varianty/podkolenni-leva",
+  "count": 1,
+  "example": "ART019 X− | výstelka s měkkým lemem.001",
+  "volume_cm3": 57.778477,
+  "size_mm": [
+   131.122,
+   159.146,
+   39.128
+  ]
+ },
+ {
+  "i": "020",
+  "k": "lytkova-prava",
+  "path": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-prava",
+  "count": 1,
+  "example": "ART020 X+ | hladká přítlačná destička",
+  "volume_cm3": 2.475517,
+  "size_mm": [
+   26.365,
+   30.042,
+   35.736
+  ]
+ },
+ {
+  "i": "020",
+  "k": "podkolenni-prava",
+  "path": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-prava",
+  "count": 1,
+  "example": "ART020 X+ | hladká přítlačná destička.001",
+  "volume_cm3": 2.617692,
+  "size_mm": [
+   25.788,
+   30.18,
+   38.746
+  ]
+ },
+ {
+  "i": "021",
+  "k": "lytkova-prava",
+  "path": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/lytkova-prava",
+  "count": 1,
+  "example": "ART021 X+ | vnější destička s nosným přípojem",
+  "volume_cm3": 5.553834,
+  "size_mm": [
+   38.551,
+   78.317,
+   36.118
+  ]
+ },
+ {
+  "i": "021",
+  "k": "podkolenni-prava",
+  "path": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/podkolenni-prava",
+  "count": 1,
+  "example": "ART021 X+ | vnější destička s nosným přípojem.001",
+  "volume_cm3": 7.451798,
+  "size_mm": [
+   54.13,
+   76.51,
+   40.41
+  ]
+ },
+ {
+  "i": "020",
+  "k": "lytkova-leva",
+  "path": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-leva",
+  "count": 1,
+  "example": "ART020 X− | hladká přítlačná destička",
+  "volume_cm3": 2.473455,
+  "size_mm": [
+   26.365,
+   30.042,
+   35.736
+  ]
+ },
+ {
+  "i": "020",
+  "k": "podkolenni-leva",
+  "path": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-leva",
+  "count": 1,
+  "example": "ART020 X− | hladká přítlačná destička.001",
+  "volume_cm3": 2.616288,
+  "size_mm": [
+   25.788,
+   30.18,
+   38.746
+  ]
+ },
+ {
+  "i": "021",
+  "k": "lytkova-leva",
+  "path": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/lytkova-leva",
+  "count": 1,
+  "example": "ART021 X− | vnější destička s nosným přípojem",
+  "volume_cm3": 5.562544,
+  "size_mm": [
+   38.551,
+   78.317,
+   36.118
+  ]
+ },
+ {
+  "i": "021",
+  "k": "podkolenni-leva",
+  "path": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/podkolenni-leva",
+  "count": 1,
+  "example": "ART021 X− | vnější destička s nosným přípojem.001",
+  "volume_cm3": 7.459874,
+  "size_mm": [
+   54.13,
+   76.51,
+   40.41
+  ]
+ },
+ {
+  "i": "027",
+  "k": "prava",
+  "path": "completation/027_vnitrni-clona-kolenniho-dorazu/varianty/prava",
+  "count": 1,
+  "example": "ART027 X+ | vnitřní clona",
+  "volume_cm3": 30.883433,
+  "size_mm": [
+   13.8,
+   135.0,
+   133.659
+  ]
+ },
+ {
+  "i": "034",
+  "k": "prava",
+  "path": "completation/034_zadni-kapsa-dorazu/varianty/prava",
+  "count": 1,
+  "example": "ART034 X+ | zadní kapsa",
+  "volume_cm3": 4.967217,
+  "size_mm": [
+   15.2,
+   61.409,
+   122.593
+  ]
+ },
+ {
+  "i": "027",
+  "k": "leva",
+  "path": "completation/027_vnitrni-clona-kolenniho-dorazu/varianty/leva",
+  "count": 1,
+  "example": "ART027 X− | vnitřní clona",
+  "volume_cm3": 30.883313,
+  "size_mm": [
+   13.8,
+   135.0,
+   133.659
+  ]
+ },
+ {
+  "i": "034",
+  "k": "leva",
+  "path": "completation/034_zadni-kapsa-dorazu/varianty/leva",
+  "count": 1,
+  "example": "ART034 X− | zadní kapsa",
+  "volume_cm3": 4.967217,
+  "size_mm": [
+   15.2,
+   61.409,
+   122.593
+  ]
+ },
+ {
+  "i": "033",
+  "k": "spolecna",
+  "path": "completation/033_lepene-prstencove-sedlo-prekryvu",
+  "count": 2,
+  "example": "ART033 X+ | lepené sedlo překryvu",
+  "volume_cm3": 0.40596,
+  "size_mm": [
+   0.55,
+   52.0,
+   52.0
+  ]
+ },
+ {
+  "i": "041",
+  "k": "konec-a-prava",
+  "path": "completation/041_vnitrni-film-zadni-kapsy/varianty/konec-a-prava",
+  "count": 1,
+  "example": "ART041 X+ | vnitřní film zadní kapsy A",
+  "volume_cm3": 0.01257,
+  "size_mm": [
+   6.65,
+   4.795,
+   6.239
+  ]
+ },
+ {
+  "i": "041",
+  "k": "konec-b-prava",
+  "path": "completation/041_vnitrni-film-zadni-kapsy/varianty/konec-b-prava",
+  "count": 1,
+  "example": "ART041 X+ | vnitřní film zadní kapsy B",
+  "volume_cm3": 0.012567,
+  "size_mm": [
+   6.65,
+   7.299,
+   2.711
+  ]
+ },
+ {
+  "i": "044",
+  "k": "konec-a-prava",
+  "path": "completation/044_film-vnejsi-patky/varianty/konec-a-prava",
+  "count": 1,
+  "example": "ART044 X+ | film zadní kapsy A",
+  "volume_cm3": 0.004862,
+  "size_mm": [
+   1.75,
+   6.87,
+   8.883
+  ]
+ },
+ {
+  "i": "044",
+  "k": "konec-b-prava",
+  "path": "completation/044_film-vnejsi-patky/varianty/konec-b-prava",
+  "count": 1,
+  "example": "ART044 X+ | film zadní kapsy B",
+  "volume_cm3": 0.004862,
+  "size_mm": [
+   1.75,
+   10.491,
+   3.748
+  ]
+ },
+ {
+  "i": "041",
+  "k": "konec-a-leva",
+  "path": "completation/041_vnitrni-film-zadni-kapsy/varianty/konec-a-leva",
+  "count": 1,
+  "example": "ART041 X− | vnitřní film zadní kapsy A",
+  "volume_cm3": 0.01257,
+  "size_mm": [
+   6.65,
+   4.795,
+   6.239
+  ]
+ },
+ {
+  "i": "041",
+  "k": "konec-b-leva",
+  "path": "completation/041_vnitrni-film-zadni-kapsy/varianty/konec-b-leva",
+  "count": 1,
+  "example": "ART041 X− | vnitřní film zadní kapsy B",
+  "volume_cm3": 0.012567,
+  "size_mm": [
+   6.65,
+   7.299,
+   2.711
+  ]
+ },
+ {
+  "i": "044",
+  "k": "konec-a-leva",
+  "path": "completation/044_film-vnejsi-patky/varianty/konec-a-leva",
+  "count": 1,
+  "example": "ART044 X− | film zadní kapsy A",
+  "volume_cm3": 0.004862,
+  "size_mm": [
+   1.75,
+   6.87,
+   8.883
+  ]
+ },
+ {
+  "i": "044",
+  "k": "konec-b-leva",
+  "path": "completation/044_film-vnejsi-patky/varianty/konec-b-leva",
+  "count": 1,
+  "example": "ART044 X− | film zadní kapsy B",
+  "volume_cm3": 0.004862,
+  "size_mm": [
+   1.75,
+   10.491,
+   3.748
+  ]
+ },
+ {
+  "i": "031",
+  "k": "spolecna",
+  "path": "completation/031_mekky-lem-celni-clony",
+  "count": 2,
+  "example": "ART031 X+ | měkký lem čelní clony",
+  "volume_cm3": 0.672488,
+  "size_mm": [
+   4.513,
+   123.32,
+   123.32
+  ]
+ },
+ {
+  "i": "037",
+  "k": "konec-a-prava",
+  "path": "completation/037_stiraci-brit-prepazky/varianty/konec-a-prava",
+  "count": 1,
+  "example": "ART037 X+ | stírací břit zadní kapsy A",
+  "volume_cm3": 0.00623,
+  "size_mm": [
+   6.8,
+   1.704,
+   1.61
+  ]
+ },
+ {
+  "i": "037",
+  "k": "konec-b-prava",
+  "path": "completation/037_stiraci-brit-prepazky/varianty/konec-b-prava",
+  "count": 1,
+  "example": "ART037 X+ | stírací břit zadní kapsy B",
+  "volume_cm3": 0.00623,
+  "size_mm": [
+   6.8,
+   1.451,
+   1.65
+  ]
+ },
+ {
+  "i": "038",
+  "k": "konec-a-prava",
+  "path": "completation/038_tesneni-prepazky/varianty/konec-a-prava",
+  "count": 1,
+  "example": "ART038 X+ | těsnění zadní kapsy A",
+  "volume_cm3": 0.007514,
+  "size_mm": [
+   1.25,
+   7.567,
+   5.036
+  ]
+ },
+ {
+  "i": "038",
+  "k": "konec-b-prava",
+  "path": "completation/038_tesneni-prepazky/varianty/konec-b-prava",
+  "count": 1,
+  "example": "ART038 X+ | těsnění zadní kapsy B",
+  "volume_cm3": 0.007514,
+  "size_mm": [
+   1.25,
+   3.936,
+   8.104
+  ]
+ },
+ {
+  "i": "042",
+  "k": "prava",
+  "path": "completation/042_mekka-pata-zadni-kapsy/varianty/prava",
+  "count": 1,
+  "example": "ART042 X+ | měkká pata zadní kapsy A",
+  "volume_cm3": 0.083631,
+  "size_mm": [
+   7.1,
+   6.426,
+   6.455
+  ]
+ },
+ {
+  "i": "037",
+  "k": "konec-a-leva",
+  "path": "completation/037_stiraci-brit-prepazky/varianty/konec-a-leva",
+  "count": 1,
+  "example": "ART037 X− | stírací břit zadní kapsy A",
+  "volume_cm3": 0.00623,
+  "size_mm": [
+   6.8,
+   1.704,
+   1.61
+  ]
+ },
+ {
+  "i": "037",
+  "k": "konec-b-leva",
+  "path": "completation/037_stiraci-brit-prepazky/varianty/konec-b-leva",
+  "count": 1,
+  "example": "ART037 X− | stírací břit zadní kapsy B",
+  "volume_cm3": 0.00623,
+  "size_mm": [
+   6.8,
+   1.451,
+   1.65
+  ]
+ },
+ {
+  "i": "038",
+  "k": "konec-a-leva",
+  "path": "completation/038_tesneni-prepazky/varianty/konec-a-leva",
+  "count": 1,
+  "example": "ART038 X− | těsnění zadní kapsy A",
+  "volume_cm3": 0.007514,
+  "size_mm": [
+   1.25,
+   7.567,
+   5.036
+  ]
+ },
+ {
+  "i": "038",
+  "k": "konec-b-leva",
+  "path": "completation/038_tesneni-prepazky/varianty/konec-b-leva",
+  "count": 1,
+  "example": "ART038 X− | těsnění zadní kapsy B",
+  "volume_cm3": 0.007514,
+  "size_mm": [
+   1.25,
+   3.936,
+   8.104
+  ]
+ },
+ {
+  "i": "042",
+  "k": "leva",
+  "path": "completation/042_mekka-pata-zadni-kapsy/varianty/leva",
+  "count": 1,
+  "example": "ART042 X− | měkká pata zadní kapsy A",
+  "volume_cm3": 0.083631,
+  "size_mm": [
+   7.1,
+   6.426,
+   6.455
+  ]
+ }
+]

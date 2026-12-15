@@ -1,0 +1,4540 @@
+{
+ "ART013 X+ | nosná holenní kost": {
+  "id": "013",
+  "side": "X+",
+  "source": "S08 X+ | nosná holenní kost",
+  "links": {
+   "005": [
+    [
+     "ART005 X+ | referenční pouzdro",
+     0.0,
+     true
+    ]
+   ],
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "024": [
+    [
+     "ART024 X+ | unášeč M5 1 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 2 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 3 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 4 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 5 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 6 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 7 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 8 | M5×12",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART013 X− | nosná holenní kost": {
+  "id": "013",
+  "side": "X−",
+  "source": "S08 X− | nosná holenní kost",
+  "links": {
+   "005": [
+    [
+     "ART005 X− | referenční pouzdro",
+     0.0,
+     true
+    ]
+   ],
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "024": [
+    [
+     "ART024 X− | unášeč M5 1 | M5×12",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | unášeč M5 2 | M5×12",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | unášeč M5 3 | M5×12",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | unášeč M5 4 | M5×12",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | unášeč M5 5 | M5×12",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | unášeč M5 6 | M5×12",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | unášeč M5 7 | M5×12",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | unášeč M5 8 | M5×12",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART014 X+ | nosná čelist vnitřní": {
+  "id": "014",
+  "side": "X+",
+  "source": "Pod kolenem | nosná čelist vnitřní",
+  "links": {
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X+ | nosná čelist vnější",
+     0.797,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X+ | šroub dělené objímky +1",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X+ | šroub dělené objímky -1",
+     0.0,
+     true
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X+ | přípoj M4 +8.001",
+     0.0,
+     true
+    ],
+    [
+     "ART017 X+ | přípoj M4 -8.001",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.0122,
+     false
+    ]
+   ]
+  }
+ },
+ "ART014 X+ | nosná čelist s kratším jazýčkem": {
+  "id": "014",
+  "side": "X+",
+  "source": "S08 X+ | nosná čelist s kratším jazýčkem",
+  "links": {
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X+ | nosná čelist vnější.001",
+     0.7597,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X+ | šroub dělené objímky +1.001",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X+ | šroub dělené objímky -1.001",
+     0.0,
+     true
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X+ | přípoj M4 +8",
+     0.0,
+     true
+    ],
+    [
+     "ART017 X+ | přípoj M4 -8",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART015 X+ | nosná čelist vnější": {
+  "id": "015",
+  "side": "X+",
+  "source": "Pod kolenem | nosná čelist vnější",
+  "links": {
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "014": [
+    [
+     "ART014 X+ | nosná čelist vnitřní",
+     0.797,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X+ | šroub dělené objímky +1",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X+ | šroub dělené objímky -1",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART015 X+ | nosná čelist vnější.001": {
+  "id": "015",
+  "side": "X+",
+  "source": "S08 X+ | nosná čelist vnější",
+  "links": {
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "014": [
+    [
+     "ART014 X+ | nosná čelist s kratším jazýčkem",
+     0.7597,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X+ | šroub dělené objímky +1.001",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X+ | šroub dělené objímky -1.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART014 X− | nosná čelist vnitřní": {
+  "id": "014",
+  "side": "X−",
+  "source": "FIT X− | Pod kolenem | nosná čelist vnitřní",
+  "links": {
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X− | nosná čelist vnější",
+     0.797,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X− | šroub dělené objímky +1",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X− | šroub dělené objímky -1",
+     0.0,
+     true
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X− | přípoj M4 +8",
+     0.0,
+     true
+    ],
+    [
+     "ART017 X− | přípoj M4 -8",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.0122,
+     false
+    ]
+   ]
+  }
+ },
+ "ART014 X− | nosná čelist s kratším jazýčkem": {
+  "id": "014",
+  "side": "X−",
+  "source": "S08 X− | držák lýtka | nosná čelist s kratším jazýčkem",
+  "links": {
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X− | nosná čelist vnější.001",
+     0.7597,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X− | šroub dělené objímky +1.001",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X− | šroub dělené objímky -1.001",
+     0.0,
+     true
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X− | přípoj M4 +8.001",
+     0.0,
+     true
+    ],
+    [
+     "ART017 X− | přípoj M4 -8.001",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART015 X− | nosná čelist vnější": {
+  "id": "015",
+  "side": "X−",
+  "source": "FIT X− | Pod kolenem | nosná čelist vnější",
+  "links": {
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "014": [
+    [
+     "ART014 X− | nosná čelist vnitřní",
+     0.797,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X− | šroub dělené objímky +1",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X− | šroub dělené objímky -1",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART015 X− | nosná čelist vnější.001": {
+  "id": "015",
+  "side": "X−",
+  "source": "S08 X− | Lýtko | nosná čelist vnější",
+  "links": {
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "014": [
+    [
+     "ART014 X− | nosná čelist s kratším jazýčkem",
+     0.7597,
+     false
+    ]
+   ],
+   "016": [
+    [
+     "ART016 X− | šroub dělené objímky +1.001",
+     0.0,
+     true
+    ],
+    [
+     "ART016 X− | šroub dělené objímky -1.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X+ | šroub dělené objímky +1": {
+  "id": "016",
+  "side": "X+",
+  "source": "Pod kolenem | šroub dělené objímky +1",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X+ | nosná čelist vnější",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X+ | šroub dělené objímky -1": {
+  "id": "016",
+  "side": "X+",
+  "source": "Pod kolenem | šroub dělené objímky -1",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X+ | nosná čelist vnější",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X+ | šroub dělené objímky +1.001": {
+  "id": "016",
+  "side": "X+",
+  "source": "S08 X+ | šroub dělené objímky +1",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X+ | nosná čelist vnější.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X+ | šroub dělené objímky -1.001": {
+  "id": "016",
+  "side": "X+",
+  "source": "S08 X+ | šroub dělené objímky -1",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X+ | nosná čelist vnější.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART017 X+ | přípoj M4 +8": {
+  "id": "017",
+  "side": "X+",
+  "source": "FIT držák lýtka | přípoj M4 +8",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.0119,
+     false
+    ]
+   ]
+  }
+ },
+ "ART017 X+ | přípoj M4 -8": {
+  "id": "017",
+  "side": "X+",
+  "source": "FIT držák lýtka | přípoj M4 -8",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.0119,
+     false
+    ]
+   ]
+  }
+ },
+ "ART017 X+ | přípoj M4 +8.001": {
+  "id": "017",
+  "side": "X+",
+  "source": "Podkolenní upínka | přípoj M4 +8",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.0118,
+     false
+    ]
+   ]
+  }
+ },
+ "ART017 X+ | přípoj M4 -8.001": {
+  "id": "017",
+  "side": "X+",
+  "source": "Podkolenní upínka | přípoj M4 -8",
+  "links": {
+   "014": [
+    [
+     "ART014 X+ | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.0118,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -39 -15.3": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | šroub M2 -39 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -39 15.3": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | šroub M2 -39 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -56 -15.3": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | šroub M2 -56 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -56 15.3": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | šroub M2 -56 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -39 -15.001": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | šroub M2 -39 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -39 15.001": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | šroub M2 -39 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.0199,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -56 -15.001": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | šroub M2 -56 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X+ | šroub M2 -56 15.001": {
+  "id": "022",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | šroub M2 -56 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART030 X+ | zapuštěná hlava": {
+  "id": "030",
+  "side": "X+",
+  "source": "Koleno P | zapuštěná hlava",
+  "links": {
+   "027": [
+    [
+     "ART027 X+ | vnitřní clona",
+     0.02,
+     false
+    ]
+   ],
+   "028": [
+    [
+     "ART028 X+ | patka závitové vložky",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART030 X+ | zapuštěná hlava.001": {
+  "id": "030",
+  "side": "X+",
+  "source": "Koleno P | zapuštěná hlava.001",
+  "links": {
+   "027": [
+    [
+     "ART027 X+ | vnitřní clona",
+     0.02,
+     false
+    ]
+   ],
+   "028": [
+    [
+     "ART028 X+ | patka závitové vložky.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X− | šroub dělené objímky +1": {
+  "id": "016",
+  "side": "X−",
+  "source": "FIT X− | Pod kolenem | šroub dělené objímky +1",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X− | nosná čelist vnější",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X− | šroub dělené objímky -1": {
+  "id": "016",
+  "side": "X−",
+  "source": "FIT X− | Pod kolenem | šroub dělené objímky -1",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X− | nosná čelist vnější",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X− | šroub dělené objímky +1.001": {
+  "id": "016",
+  "side": "X−",
+  "source": "S08 X− | Lýtko | šroub dělené objímky +1",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X− | nosná čelist vnější.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART016 X− | šroub dělené objímky -1.001": {
+  "id": "016",
+  "side": "X−",
+  "source": "S08 X− | Lýtko | šroub dělené objímky -1",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "015": [
+    [
+     "ART015 X− | nosná čelist vnější.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART017 X− | přípoj M4 +8": {
+  "id": "017",
+  "side": "X−",
+  "source": "FIT X− | Podkolenní upínka | přípoj M4 +8",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.0118,
+     false
+    ]
+   ]
+  }
+ },
+ "ART017 X− | přípoj M4 -8": {
+  "id": "017",
+  "side": "X−",
+  "source": "FIT X− | Podkolenní upínka | přípoj M4 -8",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist vnitřní",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.0118,
+     false
+    ]
+   ]
+  }
+ },
+ "ART017 X− | přípoj M4 +8.001": {
+  "id": "017",
+  "side": "X−",
+  "source": "FIT X− | držák lýtka | přípoj M4 +8",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.0119,
+     false
+    ]
+   ]
+  }
+ },
+ "ART017 X− | přípoj M4 -8.001": {
+  "id": "017",
+  "side": "X−",
+  "source": "FIT X− | držák lýtka | přípoj M4 -8",
+  "links": {
+   "014": [
+    [
+     "ART014 X− | nosná čelist s kratším jazýčkem",
+     0.0,
+     true
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.0119,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -39 -15.3": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | šroub M2 -39 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -39 15.3": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | šroub M2 -39 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.0199,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -56 -15.3": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | šroub M2 -56 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -56 15.3": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | šroub M2 -56 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -39 -15.001": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | šroub M2 -39 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -39 15.001": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | šroub M2 -39 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.0199,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -56 -15.001": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | šroub M2 -56 -15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART022 X− | šroub M2 -56 15.001": {
+  "id": "022",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | šroub M2 -56 15.3",
+  "links": {
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička.001",
+     0.0497,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART030 X− | zapuštěná hlava": {
+  "id": "030",
+  "side": "X−",
+  "source": "Koleno L | zapuštěná hlava",
+  "links": {
+   "027": [
+    [
+     "ART027 X− | vnitřní clona",
+     0.02,
+     false
+    ]
+   ],
+   "028": [
+    [
+     "ART028 X− | patka závitové vložky",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART030 X− | zapuštěná hlava.001": {
+  "id": "030",
+  "side": "X−",
+  "source": "Koleno L | zapuštěná hlava.001",
+  "links": {
+   "027": [
+    [
+     "ART027 X− | vnitřní clona",
+     0.02,
+     false
+    ]
+   ],
+   "028": [
+    [
+     "ART028 X− | patka závitové vložky.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART018 X+ | textilní nosný pás": {
+  "id": "018",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | textilní nosný pás",
+  "links": {
+   "019": [
+    [
+     "ART019 X+ | výstelka s měkkým lemem",
+     0.083,
+     false
+    ]
+   ],
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička",
+     0.0805,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     0.1607,
+     false
+    ]
+   ]
+  }
+ },
+ "ART018 X+ | textilní nosný pás.001": {
+  "id": "018",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | textilní nosný pás",
+  "links": {
+   "019": [
+    [
+     "ART019 X+ | výstelka s měkkým lemem.001",
+     0.0766,
+     false
+    ]
+   ],
+   "020": [
+    [
+     "ART020 X+ | hladká přítlačná destička.001",
+     0.0771,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     0.1245,
+     false
+    ]
+   ]
+  }
+ },
+ "ART018 X− | textilní nosný pás": {
+  "id": "018",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | textilní nosný pás",
+  "links": {
+   "019": [
+    [
+     "ART019 X− | výstelka s měkkým lemem",
+     0.0837,
+     false
+    ]
+   ],
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička",
+     0.0805,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     0.1705,
+     false
+    ]
+   ]
+  }
+ },
+ "ART018 X− | textilní nosný pás.001": {
+  "id": "018",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | textilní nosný pás",
+  "links": {
+   "019": [
+    [
+     "ART019 X− | výstelka s měkkým lemem.001",
+     0.0879,
+     false
+    ]
+   ],
+   "020": [
+    [
+     "ART020 X− | hladká přítlačná destička.001",
+     0.0774,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     0.1272,
+     false
+    ]
+   ]
+  }
+ },
+ "ART019 X+ | výstelka s měkkým lemem": {
+  "id": "019",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | výstelka s měkkým lemem",
+  "links": {
+   "018": [
+    [
+     "ART018 X+ | textilní nosný pás",
+     0.083,
+     false
+    ]
+   ]
+  }
+ },
+ "ART019 X+ | výstelka s měkkým lemem.001": {
+  "id": "019",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | výstelka s měkkým lemem",
+  "links": {
+   "018": [
+    [
+     "ART018 X+ | textilní nosný pás.001",
+     0.0766,
+     false
+    ]
+   ]
+  }
+ },
+ "ART019 X− | výstelka s měkkým lemem": {
+  "id": "019",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | výstelka s měkkým lemem",
+  "links": {
+   "018": [
+    [
+     "ART018 X− | textilní nosný pás",
+     0.0837,
+     false
+    ]
+   ]
+  }
+ },
+ "ART019 X− | výstelka s měkkým lemem.001": {
+  "id": "019",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | výstelka s měkkým lemem",
+  "links": {
+   "018": [
+    [
+     "ART018 X− | textilní nosný pás.001",
+     0.0879,
+     false
+    ]
+   ]
+  }
+ },
+ "ART020 X+ | hladká přítlačná destička": {
+  "id": "020",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | hladká přítlačná destička",
+  "links": {
+   "018": [
+    [
+     "ART018 X+ | textilní nosný pás",
+     0.0805,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem",
+     1.5119,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X+ | šroub M2 -39 -15.3",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -39 15.3",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 -15.3",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 15.3",
+     0.0497,
+     false
+    ]
+   ]
+  }
+ },
+ "ART020 X+ | hladká přítlačná destička.001": {
+  "id": "020",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | hladká přítlačná destička",
+  "links": {
+   "018": [
+    [
+     "ART018 X+ | textilní nosný pás.001",
+     0.0771,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X+ | vnější destička s nosným přípojem.001",
+     1.5925,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X+ | šroub M2 -39 -15.001",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -39 15.001",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 -15.001",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 15.001",
+     0.0497,
+     false
+    ]
+   ]
+  }
+ },
+ "ART021 X+ | vnější destička s nosným přípojem": {
+  "id": "021",
+  "side": "X+",
+  "source": "FIT bérec | lýtková | vnější destička s nosným přípojem",
+  "links": {
+   "018": [
+    [
+     "ART018 X+ | textilní nosný pás",
+     0.1607,
+     false
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X+ | přípoj M4 +8",
+     0.0119,
+     false
+    ],
+    [
+     "ART017 X+ | přípoj M4 -8",
+     0.0119,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X+ | šroub M2 -39 -15.3",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -39 15.3",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 -15.3",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 15.3",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART021 X+ | vnější destička s nosným přípojem.001": {
+  "id": "021",
+  "side": "X+",
+  "source": "FIT bérec | podkolenní | vnější destička s nosným přípojem",
+  "links": {
+   "018": [
+    [
+     "ART018 X+ | textilní nosný pás.001",
+     0.1245,
+     false
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X+ | přípoj M4 +8.001",
+     0.0118,
+     false
+    ],
+    [
+     "ART017 X+ | přípoj M4 -8.001",
+     0.0118,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X+ | šroub M2 -39 -15.001",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -39 15.001",
+     0.0199,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 -15.001",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X+ | šroub M2 -56 15.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART020 X− | hladká přítlačná destička": {
+  "id": "020",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | hladká přítlačná destička",
+  "links": {
+   "018": [
+    [
+     "ART018 X− | textilní nosný pás",
+     0.0805,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem",
+     1.5118,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X− | šroub M2 -39 -15.3",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -39 15.3",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 -15.3",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 15.3",
+     0.0497,
+     false
+    ]
+   ]
+  }
+ },
+ "ART020 X− | hladká přítlačná destička.001": {
+  "id": "020",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | hladká přítlačná destička",
+  "links": {
+   "018": [
+    [
+     "ART018 X− | textilní nosný pás.001",
+     0.0774,
+     false
+    ]
+   ],
+   "021": [
+    [
+     "ART021 X− | vnější destička s nosným přípojem.001",
+     1.5836,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X− | šroub M2 -39 -15.001",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -39 15.001",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 -15.001",
+     0.0497,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 15.001",
+     0.0497,
+     false
+    ]
+   ]
+  }
+ },
+ "ART021 X− | vnější destička s nosným přípojem": {
+  "id": "021",
+  "side": "X−",
+  "source": "FIT X− | bérec | lýtková | vnější destička s nosným přípojem",
+  "links": {
+   "018": [
+    [
+     "ART018 X− | textilní nosný pás",
+     0.1705,
+     false
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X− | přípoj M4 +8.001",
+     0.0119,
+     false
+    ],
+    [
+     "ART017 X− | přípoj M4 -8.001",
+     0.0119,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X− | šroub M2 -39 -15.3",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -39 15.3",
+     0.0199,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 -15.3",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 15.3",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART021 X− | vnější destička s nosným přípojem.001": {
+  "id": "021",
+  "side": "X−",
+  "source": "FIT X− | bérec | podkolenní | vnější destička s nosným přípojem",
+  "links": {
+   "018": [
+    [
+     "ART018 X− | textilní nosný pás.001",
+     0.1272,
+     false
+    ]
+   ],
+   "017": [
+    [
+     "ART017 X− | přípoj M4 +8",
+     0.0118,
+     false
+    ],
+    [
+     "ART017 X− | přípoj M4 -8",
+     0.0118,
+     false
+    ]
+   ],
+   "022": [
+    [
+     "ART022 X− | šroub M2 -39 -15.001",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -39 15.001",
+     0.0199,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 -15.001",
+     0.02,
+     false
+    ],
+    [
+     "ART022 X− | šroub M2 -56 15.001",
+     0.02,
+     false
+    ]
+   ]
+  }
+ },
+ "ART023 X+ | IKO pevný vnější kroužek": {
+  "id": "023",
+  "side": "X+",
+  "source": "Koleno IKO | IKO pevný vnější kroužek",
+  "links": {
+   "024": [
+    [
+     "ART024 X+ | vnější kroužek M5 1 | M5×16",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | vnější kroužek M5 2 | M5×16",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | vnější kroužek M5 3 | M5×16",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | vnější kroužek M5 4 | M5×16",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | vnější kroužek M5 5 | M5×16",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | vnější kroužek M5 6 | M5×16",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | vnější kroužek M5 7 | M5×16",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | vnější kroužek M5 8 | M5×16",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     2.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART023 X+ | IKO otočný vnitřní kroužek": {
+  "id": "023",
+  "side": "X+",
+  "source": "Koleno IKO | IKO otočný vnitřní kroužek",
+  "links": {
+   "024": [
+    [
+     "ART024 X+ | unášeč M5 1 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 2 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 3 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 4 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 5 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 6 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 7 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X+ | unášeč M5 8 | M5×12",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     4.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART023 X− | IKO pevný vnější kroužek": {
+  "id": "023",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | IKO pevný vnější kroužek",
+  "links": {
+   "024": [
+    [
+     "ART024 X− | vnější kroužek M5 1 | M5×16",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | vnější kroužek M5 2 | M5×16",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | vnější kroužek M5 3 | M5×16",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | vnější kroužek M5 4 | M5×16",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | vnější kroužek M5 5 | M5×16",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | vnější kroužek M5 6 | M5×16",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | vnější kroužek M5 7 | M5×16",
+     0.0,
+     false
+    ],
+    [
+     "ART024 X− | vnější kroužek M5 8 | M5×16",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     2.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART023 X− | IKO otočný vnitřní kroužek": {
+  "id": "023",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | IKO otočný vnitřní kroužek",
+  "links": {
+   "024": [
+    [
+     "ART024 X− | unášeč M5 1 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X− | unášeč M5 2 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X− | unášeč M5 3 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X− | unášeč M5 4 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X− | unášeč M5 5 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X− | unášeč M5 6 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X− | unášeč M5 7 | M5×12",
+     0.0,
+     true
+    ],
+    [
+     "ART024 X− | unášeč M5 8 | M5×12",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     4.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 1 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 1",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8792,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 2 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 2",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8165,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 3 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 3",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 4 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 4",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 5 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 5",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 6 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 6",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 7 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 7",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | unášeč M5 8 | M5×12": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | unášeč M5 8",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 1 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 1",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     11.3011,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 2 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 2",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     10.5055,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 3 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 3",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     2.4,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 4 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 4",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     9.4086,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 5 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 5",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     10.8141,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 6 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 6",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     7.9957,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 7 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 7",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     9.0733,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X+ | vnější kroužek M5 8 | M5×16": {
+  "id": "024",
+  "side": "X+",
+  "source": "Koleno IKO | vnější kroužek M5 8",
+  "links": {
+   "023": [
+    [
+     "ART023 X+ | IKO pevný vnější kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     9.4085,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 1": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 1",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 2": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 2",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 3": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 3",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 4": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 4",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 5": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 5",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 6": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 6",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 7": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 7",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X+ | M4×8 víka 8": {
+  "id": "026",
+  "side": "X+",
+  "source": "Koleno IKO | hlava M4 pro pasivní víko 8",
+  "links": {
+   "025": [
+    [
+     "ART025 X+ | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 1 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 1",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 2 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 2",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 3 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 3",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 4 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 4",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8166,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 5 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 5",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8635,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 6 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 6",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8153,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 7 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 7",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | unášeč M5 8 | M5×12": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | unášeč M5 8",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO otočný vnitřní kroužek",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     9.8,
+     false
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 1 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 1",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     10.8141,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 2 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 2",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     11.1645,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 3 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 3",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     2.4,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 4 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 4",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     9.4085,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 5 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 5",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     11.301,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 6 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 6",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     7.9957,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 7 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 7",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     9.0733,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART024 X− | vnější kroužek M5 8 | M5×16": {
+  "id": "024",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | vnější kroužek M5 8",
+  "links": {
+   "023": [
+    [
+     "ART023 X− | IKO pevný vnější kroužek",
+     0.0,
+     false
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     9.4084,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 1": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 1",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 2": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 2",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 3": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 3",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 4": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 4",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 5": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 5",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 6": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 6",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 7": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 7",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART026 X− | M4×8 víka 8": {
+  "id": "026",
+  "side": "X−",
+  "source": "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 8",
+  "links": {
+   "025": [
+    [
+     "ART025 X− | vnější pasivní víko",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     false
+    ]
+   ]
+  }
+ },
+ "ART025 X+ | vnější pasivní víko": {
+  "id": "025",
+  "side": "X+",
+  "source": "Koleno X+ | vnější pasivní víko",
+  "links": {
+   "026": [
+    [
+     "ART026 X+ | M4×8 víka 1",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X+ | M4×8 víka 2",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X+ | M4×8 víka 3",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X+ | M4×8 víka 4",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X+ | M4×8 víka 5",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X+ | M4×8 víka 6",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X+ | M4×8 víka 7",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X+ | M4×8 víka 8",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART025 X− | vnější pasivní víko": {
+  "id": "025",
+  "side": "X−",
+  "source": "Koleno X− | vnější pasivní víko",
+  "links": {
+   "026": [
+    [
+     "ART026 X− | M4×8 víka 1",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X− | M4×8 víka 2",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X− | M4×8 víka 3",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X− | M4×8 víka 4",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X− | M4×8 víka 5",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X− | M4×8 víka 6",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X− | M4×8 víka 7",
+     0.0,
+     true
+    ],
+    [
+     "ART026 X− | M4×8 víka 8",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART027 X+ | vnitřní clona": {
+  "id": "027",
+  "side": "X+",
+  "source": "Koleno P | vnitřní clona",
+  "links": {
+   "028": [
+    [
+     "ART028 X+ | patka závitové vložky",
+     0.0,
+     true
+    ],
+    [
+     "ART028 X+ | patka závitové vložky.001",
+     0.0,
+     true
+    ]
+   ],
+   "030": [
+    [
+     "ART030 X+ | zapuštěná hlava",
+     0.02,
+     false
+    ],
+    [
+     "ART030 X+ | zapuštěná hlava.001",
+     0.02,
+     false
+    ]
+   ],
+   "031": [
+    [
+     "ART031 X+ | měkký lem čelní clony",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART032 X+ | rotující překryv": {
+  "id": "032",
+  "side": "X+",
+  "source": "Koleno P | rotující překryv",
+  "links": {
+   "033": [
+    [
+     "ART033 X+ | lepené sedlo překryvu",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART034 X+ | zadní kapsa": {
+  "id": "034",
+  "side": "X+",
+  "source": "Koleno P | zadní kapsa",
+  "links": {
+   "035": [
+    [
+     "ART035 X+ | vratný lem zadní kapsy",
+     0.0,
+     true
+    ]
+   ],
+   "039": [
+    [
+     "ART039 X+ | spoj přepážky zadní kapsy A",
+     0.0,
+     true
+    ],
+    [
+     "ART039 X+ | spoj přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "043": [
+    [
+     "ART043 X+ | patka zadní kapsy A",
+     0.0,
+     true
+    ],
+    [
+     "ART043 X+ | patka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART035 X+ | vratný lem zadní kapsy": {
+  "id": "035",
+  "side": "X+",
+  "source": "Koleno P | vratný lem zadní kapsy",
+  "links": {
+   "034": [
+    [
+     "ART034 X+ | zadní kapsa",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART036 X+ | přepážka zadní kapsy A": {
+  "id": "036",
+  "side": "X+",
+  "source": "Koleno P | přepážka zadní kapsy A",
+  "links": {
+   "039": [
+    [
+     "ART039 X+ | spoj přepážky zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "040": [
+    [
+     "ART040 X+ | sedlo přepážky zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "037": [
+    [
+     "ART037 X+ | stírací břit zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART036 X+ | přepážka zadní kapsy B": {
+  "id": "036",
+  "side": "X+",
+  "source": "Koleno P | přepážka zadní kapsy B",
+  "links": {
+   "039": [
+    [
+     "ART039 X+ | spoj přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "040": [
+    [
+     "ART040 X+ | sedlo přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "037": [
+    [
+     "ART037 X+ | stírací břit zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART039 X+ | spoj přepážky zadní kapsy A": {
+  "id": "039",
+  "side": "X+",
+  "source": "Koleno P | spoj přepážky zadní kapsy A",
+  "links": {
+   "034": [
+    [
+     "ART034 X+ | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "036": [
+    [
+     "ART036 X+ | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART039 X+ | spoj přepážky zadní kapsy B": {
+  "id": "039",
+  "side": "X+",
+  "source": "Koleno P | spoj přepážky zadní kapsy B",
+  "links": {
+   "034": [
+    [
+     "ART034 X+ | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "036": [
+    [
+     "ART036 X+ | přepážka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART040 X+ | sedlo přepážky zadní kapsy A": {
+  "id": "040",
+  "side": "X+",
+  "source": "Koleno P | sedlo přepážky zadní kapsy A",
+  "links": {
+   "036": [
+    [
+     "ART036 X+ | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "041": [
+    [
+     "ART041 X+ | vnitřní film zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART040 X+ | sedlo přepážky zadní kapsy B": {
+  "id": "040",
+  "side": "X+",
+  "source": "Koleno P | sedlo přepážky zadní kapsy B",
+  "links": {
+   "036": [
+    [
+     "ART036 X+ | přepážka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "041": [
+    [
+     "ART041 X+ | vnitřní film zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART043 X+ | patka zadní kapsy A": {
+  "id": "043",
+  "side": "X+",
+  "source": "Koleno P | patka zadní kapsy A",
+  "links": {
+   "034": [
+    [
+     "ART034 X+ | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "044": [
+    [
+     "ART044 X+ | film zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART043 X+ | patka zadní kapsy B": {
+  "id": "043",
+  "side": "X+",
+  "source": "Koleno P | patka zadní kapsy B",
+  "links": {
+   "034": [
+    [
+     "ART034 X+ | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "044": [
+    [
+     "ART044 X+ | film zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART027 X− | vnitřní clona": {
+  "id": "027",
+  "side": "X−",
+  "source": "Koleno L | vnitřní clona",
+  "links": {
+   "028": [
+    [
+     "ART028 X− | patka závitové vložky",
+     0.0,
+     true
+    ],
+    [
+     "ART028 X− | patka závitové vložky.001",
+     0.0,
+     true
+    ]
+   ],
+   "030": [
+    [
+     "ART030 X− | zapuštěná hlava",
+     0.02,
+     false
+    ],
+    [
+     "ART030 X− | zapuštěná hlava.001",
+     0.02,
+     false
+    ]
+   ],
+   "031": [
+    [
+     "ART031 X− | měkký lem čelní clony",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART032 X− | rotující překryv": {
+  "id": "032",
+  "side": "X−",
+  "source": "Koleno L | rotující překryv",
+  "links": {
+   "033": [
+    [
+     "ART033 X− | lepené sedlo překryvu",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART034 X− | zadní kapsa": {
+  "id": "034",
+  "side": "X−",
+  "source": "Koleno L | zadní kapsa",
+  "links": {
+   "035": [
+    [
+     "ART035 X− | vratný lem zadní kapsy",
+     0.0,
+     true
+    ]
+   ],
+   "039": [
+    [
+     "ART039 X− | spoj přepážky zadní kapsy A",
+     0.0,
+     true
+    ],
+    [
+     "ART039 X− | spoj přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "043": [
+    [
+     "ART043 X− | patka zadní kapsy A",
+     0.0,
+     true
+    ],
+    [
+     "ART043 X− | patka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART035 X− | vratný lem zadní kapsy": {
+  "id": "035",
+  "side": "X−",
+  "source": "Koleno L | vratný lem zadní kapsy",
+  "links": {
+   "034": [
+    [
+     "ART034 X− | zadní kapsa",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART036 X− | přepážka zadní kapsy A": {
+  "id": "036",
+  "side": "X−",
+  "source": "Koleno L | přepážka zadní kapsy A",
+  "links": {
+   "039": [
+    [
+     "ART039 X− | spoj přepážky zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "040": [
+    [
+     "ART040 X− | sedlo přepážky zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "037": [
+    [
+     "ART037 X− | stírací břit zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART036 X− | přepážka zadní kapsy B": {
+  "id": "036",
+  "side": "X−",
+  "source": "Koleno L | přepážka zadní kapsy B",
+  "links": {
+   "039": [
+    [
+     "ART039 X− | spoj přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "040": [
+    [
+     "ART040 X− | sedlo přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "037": [
+    [
+     "ART037 X− | stírací břit zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART039 X− | spoj přepážky zadní kapsy A": {
+  "id": "039",
+  "side": "X−",
+  "source": "Koleno L | spoj přepážky zadní kapsy A",
+  "links": {
+   "034": [
+    [
+     "ART034 X− | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "036": [
+    [
+     "ART036 X− | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART039 X− | spoj přepážky zadní kapsy B": {
+  "id": "039",
+  "side": "X−",
+  "source": "Koleno L | spoj přepážky zadní kapsy B",
+  "links": {
+   "034": [
+    [
+     "ART034 X− | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "036": [
+    [
+     "ART036 X− | přepážka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART040 X− | sedlo přepážky zadní kapsy A": {
+  "id": "040",
+  "side": "X−",
+  "source": "Koleno L | sedlo přepážky zadní kapsy A",
+  "links": {
+   "036": [
+    [
+     "ART036 X− | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "041": [
+    [
+     "ART041 X− | vnitřní film zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART040 X− | sedlo přepážky zadní kapsy B": {
+  "id": "040",
+  "side": "X−",
+  "source": "Koleno L | sedlo přepážky zadní kapsy B",
+  "links": {
+   "036": [
+    [
+     "ART036 X− | přepážka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "041": [
+    [
+     "ART041 X− | vnitřní film zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART043 X− | patka zadní kapsy A": {
+  "id": "043",
+  "side": "X−",
+  "source": "Koleno L | patka zadní kapsy A",
+  "links": {
+   "034": [
+    [
+     "ART034 X− | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "044": [
+    [
+     "ART044 X− | film zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART043 X− | patka zadní kapsy B": {
+  "id": "043",
+  "side": "X−",
+  "source": "Koleno L | patka zadní kapsy B",
+  "links": {
+   "034": [
+    [
+     "ART034 X− | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "044": [
+    [
+     "ART044 X− | film zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART028 X+ | patka závitové vložky": {
+  "id": "028",
+  "side": "X+",
+  "source": "Koleno P | patka závitové vložky",
+  "links": {
+   "029": [
+    [
+     "ART029 X+ | lepicí film patky",
+     0.0,
+     false
+    ]
+   ],
+   "030": [
+    [
+     "ART030 X+ | zapuštěná hlava",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART028 X+ | patka závitové vložky.001": {
+  "id": "028",
+  "side": "X+",
+  "source": "Koleno P | patka závitové vložky.001",
+  "links": {
+   "029": [
+    [
+     "ART029 X+ | lepicí film patky.001",
+     0.0,
+     false
+    ]
+   ],
+   "030": [
+    [
+     "ART030 X+ | zapuštěná hlava.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART028 X− | patka závitové vložky": {
+  "id": "028",
+  "side": "X−",
+  "source": "Koleno L | patka závitové vložky",
+  "links": {
+   "029": [
+    [
+     "ART029 X− | lepicí film patky",
+     0.0,
+     false
+    ]
+   ],
+   "030": [
+    [
+     "ART030 X− | zapuštěná hlava",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART028 X− | patka závitové vložky.001": {
+  "id": "028",
+  "side": "X−",
+  "source": "Koleno L | patka závitové vložky.001",
+  "links": {
+   "029": [
+    [
+     "ART029 X− | lepicí film patky.001",
+     0.0,
+     false
+    ]
+   ],
+   "030": [
+    [
+     "ART030 X− | zapuštěná hlava.001",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART029 X+ | lepicí film patky": {
+  "id": "029",
+  "side": "X+",
+  "source": "Koleno P | lepicí film patky",
+  "links": {
+   "028": [
+    [
+     "ART028 X+ | patka závitové vložky",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART029 X+ | lepicí film patky.001": {
+  "id": "029",
+  "side": "X+",
+  "source": "Koleno P | lepicí film patky.001",
+  "links": {
+   "028": [
+    [
+     "ART028 X+ | patka závitové vložky.001",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART033 X+ | lepené sedlo překryvu": {
+  "id": "033",
+  "side": "X+",
+  "source": "Koleno P | lepené sedlo překryvu",
+  "links": {
+   "032": [
+    [
+     "ART032 X+ | rotující překryv",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.01,
+     false
+    ]
+   ]
+  }
+ },
+ "ART041 X+ | vnitřní film zadní kapsy A": {
+  "id": "041",
+  "side": "X+",
+  "source": "Koleno P | vnitřní film zadní kapsy A",
+  "links": {
+   "040": [
+    [
+     "ART040 X+ | sedlo přepážky zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0064,
+     false
+    ]
+   ]
+  }
+ },
+ "ART041 X+ | vnitřní film zadní kapsy B": {
+  "id": "041",
+  "side": "X+",
+  "source": "Koleno P | vnitřní film zadní kapsy B",
+  "links": {
+   "040": [
+    [
+     "ART040 X+ | sedlo přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0063,
+     false
+    ]
+   ]
+  }
+ },
+ "ART044 X+ | film zadní kapsy A": {
+  "id": "044",
+  "side": "X+",
+  "source": "Koleno P | film zadní kapsy A",
+  "links": {
+   "043": [
+    [
+     "ART043 X+ | patka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0285,
+     false
+    ]
+   ]
+  }
+ },
+ "ART044 X+ | film zadní kapsy B": {
+  "id": "044",
+  "side": "X+",
+  "source": "Koleno P | film zadní kapsy B",
+  "links": {
+   "043": [
+    [
+     "ART043 X+ | patka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0286,
+     false
+    ]
+   ]
+  }
+ },
+ "ART029 X− | lepicí film patky": {
+  "id": "029",
+  "side": "X−",
+  "source": "Koleno L | lepicí film patky",
+  "links": {
+   "028": [
+    [
+     "ART028 X− | patka závitové vložky",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART029 X− | lepicí film patky.001": {
+  "id": "029",
+  "side": "X−",
+  "source": "Koleno L | lepicí film patky.001",
+  "links": {
+   "028": [
+    [
+     "ART028 X− | patka závitové vložky.001",
+     0.0,
+     false
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART033 X− | lepené sedlo překryvu": {
+  "id": "033",
+  "side": "X−",
+  "source": "Koleno L | lepené sedlo překryvu",
+  "links": {
+   "032": [
+    [
+     "ART032 X− | rotující překryv",
+     0.0,
+     true
+    ]
+   ],
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.01,
+     false
+    ]
+   ]
+  }
+ },
+ "ART041 X− | vnitřní film zadní kapsy A": {
+  "id": "041",
+  "side": "X−",
+  "source": "Koleno L | vnitřní film zadní kapsy A",
+  "links": {
+   "040": [
+    [
+     "ART040 X− | sedlo přepážky zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0064,
+     false
+    ]
+   ]
+  }
+ },
+ "ART041 X− | vnitřní film zadní kapsy B": {
+  "id": "041",
+  "side": "X−",
+  "source": "Koleno L | vnitřní film zadní kapsy B",
+  "links": {
+   "040": [
+    [
+     "ART040 X− | sedlo přepážky zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0063,
+     false
+    ]
+   ]
+  }
+ },
+ "ART044 X− | film zadní kapsy A": {
+  "id": "044",
+  "side": "X−",
+  "source": "Koleno L | film zadní kapsy A",
+  "links": {
+   "043": [
+    [
+     "ART043 X− | patka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0285,
+     false
+    ]
+   ]
+  }
+ },
+ "ART044 X− | film zadní kapsy B": {
+  "id": "044",
+  "side": "X−",
+  "source": "Koleno L | film zadní kapsy B",
+  "links": {
+   "043": [
+    [
+     "ART043 X− | patka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0286,
+     false
+    ]
+   ]
+  }
+ },
+ "ART031 X+ | měkký lem čelní clony": {
+  "id": "031",
+  "side": "X+",
+  "source": "Koleno P | měkký lem čelní clony",
+  "links": {
+   "027": [
+    [
+     "ART027 X+ | vnitřní clona",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART037 X+ | stírací břit zadní kapsy A": {
+  "id": "037",
+  "side": "X+",
+  "source": "Koleno P | stírací břit zadní kapsy A",
+  "links": {
+   "036": [
+    [
+     "ART036 X+ | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART037 X+ | stírací břit zadní kapsy B": {
+  "id": "037",
+  "side": "X+",
+  "source": "Koleno P | stírací břit zadní kapsy B",
+  "links": {
+   "036": [
+    [
+     "ART036 X+ | přepážka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART038 X+ | těsnění zadní kapsy A": {
+  "id": "038",
+  "side": "X+",
+  "source": "Koleno P | těsnění zadní kapsy A",
+  "links": {
+   "034": [
+    [
+     "ART034 X+ | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0056,
+     false
+    ]
+   ]
+  }
+ },
+ "ART038 X+ | těsnění zadní kapsy B": {
+  "id": "038",
+  "side": "X+",
+  "source": "Koleno P | těsnění zadní kapsy B",
+  "links": {
+   "034": [
+    [
+     "ART034 X+ | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     0.0055,
+     false
+    ]
+   ]
+  }
+ },
+ "ART042 X+ | měkká pata zadní kapsy A": {
+  "id": "042",
+  "side": "X+",
+  "source": "Koleno P | měkká pata zadní kapsy A",
+  "links": {
+   "036": [
+    [
+     "ART036 X+ | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X+ | referenční řez nosičem pevných dorazů",
+     16.2043,
+     false
+    ]
+   ]
+  }
+ },
+ "ART031 X− | měkký lem čelní clony": {
+  "id": "031",
+  "side": "X−",
+  "source": "Koleno L | měkký lem čelní clony",
+  "links": {
+   "027": [
+    [
+     "ART027 X− | vnitřní clona",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART037 X− | stírací břit zadní kapsy A": {
+  "id": "037",
+  "side": "X−",
+  "source": "Koleno L | stírací břit zadní kapsy A",
+  "links": {
+   "036": [
+    [
+     "ART036 X− | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART037 X− | stírací břit zadní kapsy B": {
+  "id": "037",
+  "side": "X−",
+  "source": "Koleno L | stírací břit zadní kapsy B",
+  "links": {
+   "036": [
+    [
+     "ART036 X− | přepážka zadní kapsy B",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART038 X− | těsnění zadní kapsy A": {
+  "id": "038",
+  "side": "X−",
+  "source": "Koleno L | těsnění zadní kapsy A",
+  "links": {
+   "034": [
+    [
+     "ART034 X− | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0056,
+     false
+    ]
+   ]
+  }
+ },
+ "ART038 X− | těsnění zadní kapsy B": {
+  "id": "038",
+  "side": "X−",
+  "source": "Koleno L | těsnění zadní kapsy B",
+  "links": {
+   "034": [
+    [
+     "ART034 X− | zadní kapsa",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     0.0055,
+     false
+    ]
+   ]
+  }
+ },
+ "ART042 X− | měkká pata zadní kapsy A": {
+  "id": "042",
+  "side": "X−",
+  "source": "Koleno L | měkká pata zadní kapsy A",
+  "links": {
+   "036": [
+    [
+     "ART036 X− | přepážka zadní kapsy A",
+     0.0,
+     true
+    ]
+   ],
+   "REF": [
+    [
+     "X− | referenční řez nosičem pevných dorazů",
+     16.2044,
+     false
+    ]
+   ]
+  }
+ },
+ "ART005 X+ | referenční pouzdro": {
+  "id": "005",
+  "side": "X+",
+  "source": "S08 X+ | Pouzdro | vedení lišty a objímka holeně",
+  "links": {
+   "013": [
+    [
+     "ART013 X+ | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ]
+  }
+ },
+ "ART005 X− | referenční pouzdro": {
+  "id": "005",
+  "side": "X−",
+  "source": "S08 X− | Pouzdro | vedení lišty a objímka holeně",
+  "links": {
+   "013": [
+    [
+     "ART013 X− | nosná holenní kost",
+     0.0,
+     true
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "002": {
+    "site": 168,
+    "poloh": 23,
+    "porovnane_transformace": 3864,
+    "max_abs_odchylka_matice": 0.0,
+    "sha256": "689C76465E03DEE9C64A7BEAB7D42335B55937D93084CB9CD421410D74D2BA6B"
+  },
+  "003": {
+    "site": 28,
+    "poloh": 23,
+    "porovnane_transformace": 644,
+    "max_abs_odchylka_matice": 0.0,
+    "sha256": "3400AF26707F876209D8D608D1392EC42EC680F0A1EB1F092359A91E835586AB"
+  },
+  "004": {
+    "site": 28,
+    "poloh": 23,
+    "porovnane_transformace": 644,
+    "max_abs_odchylka_matice": 0.0,
+    "sha256": "852318821929C41D031932A8CDC1CEDA60C877665AD538DC335E499322520C11"
+  },
+  "vstup": {
+    "site": 224,
+    "sha256": "10E941B28BC4E01F32BCA39584200F4D3FB1088DE0FAB4AF85CD75FC278BCEA6",
+    "hlavni_sha256": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+    "osobni_sha256": "707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE"
+  }
+}

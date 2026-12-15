@@ -29,6 +29,7 @@ Projekt zkoumá aktivní exoskelet s poháněnými kyčlemi a koleny. Pro koncep
 
 | Co hledáš | Kam se podívat |
 |---|---|
+| Úplnost přenosu ze starší pracovní kopie | [Audit chybějících celků a doporučený postup doplnění](docs/audit-prenosu-projektu-2026-12-15.md) |
 | Počítačové tréninkové studio | [Aplikace a implementační etapy](trenink/README.md) |
 | Kompletace setu podle měr a funkčních požadavků | [Skill exoskelet-kompletace](skills/exoskelet-kompletace/SKILL.md) |
 | Osobní konfigurace v životní velikosti | [Lokální adresář produktů](product/) · osobní profily a balíčky zůstávají mimo veřejný repozitář. |

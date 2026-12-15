@@ -1,0 +1,42 @@
+[
+  {
+    "i": "REF",
+    "k": "prava",
+    "side": "X+",
+    "file": "completation/sestava-002-holen-s08/0.6.0/rozhrani/stehno/prava/0.2.0/model.blend",
+    "world_center_mm": [
+      241.70003509521484,
+      4.0,
+      517.210205078125
+    ],
+    "size": [
+      32.60005187988281,
+      126.0,
+      149.5797119140625
+    ],
+    "vol_cm3": 87.08186009637109,
+    "example": "X+ | referenční řez nosičem pevných dorazů",
+    "name": "Dolní rozhraní stehenního nosníku",
+    "role": "nosník"
+  },
+  {
+    "i": "REF",
+    "k": "leva",
+    "side": "X−",
+    "file": "completation/sestava-002-holen-s08/0.6.0/rozhrani/stehno/leva/0.2.0/model.blend",
+    "world_center_mm": [
+      -233.6999969482422,
+      3.9999542236328125,
+      517.210205078125
+    ],
+    "size": [
+      32.600006103515625,
+      126.0,
+      149.5797119140625
+    ],
+    "vol_cm3": 87.0813709216946,
+    "example": "X− | referenční řez nosičem pevných dorazů",
+    "name": "Dolní rozhraní stehenního nosníku",
+    "role": "nosník"
+  }
+]

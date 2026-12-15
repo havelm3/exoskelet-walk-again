@@ -1,0 +1,2981 @@
+{
+ "article": [
+  {
+   "i": "013",
+   "k": "prava",
+   "file": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/prava/model.blend",
+   "count": 1,
+   "size": [
+    47.56269836425781,
+    102.01860046386719,
+    353.65399169921875
+   ],
+   "vol_cm3": 87.45645,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "S08 X+ | nosná holenní kost",
+   "source": [
+    "S08 X+ | nosná holenní kost"
+   ]
+  },
+  {
+   "i": "013",
+   "k": "leva",
+   "file": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/leva/model.blend",
+   "count": 1,
+   "size": [
+    47.56269836425781,
+    102.01860046386719,
+    353.65399169921875
+   ],
+   "vol_cm3": 87.43125,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "S08 X− | nosná holenní kost",
+   "source": [
+    "S08 X− | nosná holenní kost"
+   ]
+  },
+  {
+   "i": "014",
+   "k": "podkolenni-prava",
+   "file": "completation/014_vnitrni-celist-bercove-manzety/varianty/podkolenni-prava/model.blend",
+   "count": 1,
+   "size": [
+    37.69449996948242,
+    44.23509979248047,
+    28.0
+   ],
+   "vol_cm3": 13.49206,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Pod kolenem | nosná čelist vnitřní",
+   "source": [
+    "Pod kolenem | nosná čelist vnitřní"
+   ]
+  },
+  {
+   "i": "014",
+   "k": "lytkova-prava",
+   "file": "completation/014_vnitrni-celist-bercove-manzety/varianty/lytkova-prava/model.blend",
+   "count": 1,
+   "size": [
+    34.71099853515625,
+    49.55080032348633,
+    30.704700469970703
+   ],
+   "vol_cm3": 12.1771,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "S08 X+ | nosná čelist s kratším jazýčkem",
+   "source": [
+    "S08 X+ | nosná čelist s kratším jazýčkem"
+   ]
+  },
+  {
+   "i": "014",
+   "k": "podkolenni-leva",
+   "file": "completation/014_vnitrni-celist-bercove-manzety/varianty/podkolenni-leva/model.blend",
+   "count": 1,
+   "size": [
+    37.694400787353516,
+    44.23509979248047,
+    28.0
+   ],
+   "vol_cm3": 13.49205,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | Pod kolenem | nosná čelist vnitřní",
+   "source": [
+    "FIT X− | Pod kolenem | nosná čelist vnitřní"
+   ]
+  },
+  {
+   "i": "014",
+   "k": "lytkova-leva",
+   "file": "completation/014_vnitrni-celist-bercove-manzety/varianty/lytkova-leva/model.blend",
+   "count": 1,
+   "size": [
+    34.71099853515625,
+    49.55080032348633,
+    30.704700469970703
+   ],
+   "vol_cm3": 12.01647,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "S08 X− | držák lýtka | nosná čelist s kratším jazýčkem",
+   "source": [
+    "S08 X− | držák lýtka | nosná čelist s kratším jazýčkem"
+   ]
+  },
+  {
+   "i": "015",
+   "k": "podkolenni-prava",
+   "file": "completation/015_vnejsi-celist-objimky-berce/varianty/podkolenni-prava/model.blend",
+   "count": 1,
+   "size": [
+    10.398699760437012,
+    42.64099884033203,
+    22.0
+   ],
+   "vol_cm3": 6.64226,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Pod kolenem | nosná čelist vnější",
+   "source": [
+    "Pod kolenem | nosná čelist vnější"
+   ]
+  },
+  {
+   "i": "015",
+   "k": "lytkova-prava",
+   "file": "completation/015_vnejsi-celist-objimky-berce/varianty/lytkova-prava/model.blend",
+   "count": 1,
+   "size": [
+    16.699399948120117,
+    43.60300064086914,
+    28.875
+   ],
+   "vol_cm3": 6.86469,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "S08 X+ | nosná čelist vnější",
+   "source": [
+    "S08 X+ | nosná čelist vnější"
+   ]
+  },
+  {
+   "i": "015",
+   "k": "podkolenni-leva",
+   "file": "completation/015_vnejsi-celist-objimky-berce/varianty/podkolenni-leva/model.blend",
+   "count": 1,
+   "size": [
+    10.398699760437012,
+    42.64099884033203,
+    22.0
+   ],
+   "vol_cm3": 6.64226,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | Pod kolenem | nosná čelist vnější",
+   "source": [
+    "FIT X− | Pod kolenem | nosná čelist vnější"
+   ]
+  },
+  {
+   "i": "015",
+   "k": "lytkova-leva",
+   "file": "completation/015_vnejsi-celist-objimky-berce/varianty/lytkova-leva/model.blend",
+   "count": 1,
+   "size": [
+    16.699399948120117,
+    43.60300064086914,
+    28.875
+   ],
+   "vol_cm3": 6.86469,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "S08 X− | Lýtko | nosná čelist vnější",
+   "source": [
+    "S08 X− | Lýtko | nosná čelist vnější"
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "file": "completation/016_sroub-delene-objimky-m4/model.blend",
+   "count": 8,
+   "size": [
+    17.299999237060547,
+    6.960000038146973,
+    6.960100173950195
+   ],
+   "vol_cm3": 0.2997,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Pod kolenem | šroub dělené objímky +1",
+   "source": [
+    "Pod kolenem | šroub dělené objímky +1"
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "file": "completation/017_pripojny-sroub-desticky-m4/model.blend",
+   "count": 8,
+   "size": [
+    6.960000038146973,
+    17.0,
+    6.960000038146973
+   ],
+   "vol_cm3": 0.29594,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT držák lýtka | přípoj M4 +8",
+   "source": [
+    "FIT držák lýtka | přípoj M4 +8"
+   ]
+  },
+  {
+   "i": "018",
+   "k": "lytkova-prava",
+   "file": "completation/018_textilni-pas-bercove-manzety/varianty/lytkova-prava/model.blend",
+   "count": 1,
+   "size": [
+    138.40359497070312,
+    170.90780639648438,
+    26.99519920349121
+   ],
+   "vol_cm3": 16.8166,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | lýtková | textilní nosný pás",
+   "source": [
+    "FIT bérec | lýtková | textilní nosný pás"
+   ]
+  },
+  {
+   "i": "018",
+   "k": "podkolenni-prava",
+   "file": "completation/018_textilni-pas-bercove-manzety/varianty/podkolenni-prava/model.blend",
+   "count": 1,
+   "size": [
+    132.5010986328125,
+    160.576904296875,
+    28.667400360107422
+   ],
+   "vol_cm3": 16.4319,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | podkolenní | textilní nosný pás",
+   "source": [
+    "FIT bérec | podkolenní | textilní nosný pás"
+   ]
+  },
+  {
+   "i": "018",
+   "k": "lytkova-leva",
+   "file": "completation/018_textilni-pas-bercove-manzety/varianty/lytkova-leva/model.blend",
+   "count": 1,
+   "size": [
+    138.40359497070312,
+    170.90780639648438,
+    26.99519920349121
+   ],
+   "vol_cm3": 16.82063,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | lýtková | textilní nosný pás",
+   "source": [
+    "FIT X− | bérec | lýtková | textilní nosný pás"
+   ]
+  },
+  {
+   "i": "018",
+   "k": "podkolenni-leva",
+   "file": "completation/018_textilni-pas-bercove-manzety/varianty/podkolenni-leva/model.blend",
+   "count": 1,
+   "size": [
+    132.5010986328125,
+    160.576904296875,
+    28.667400360107422
+   ],
+   "vol_cm3": 16.42741,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | podkolenní | textilní nosný pás",
+   "source": [
+    "FIT X− | bérec | podkolenní | textilní nosný pás"
+   ]
+  },
+  {
+   "i": "019",
+   "k": "lytkova-prava",
+   "file": "completation/019_mekka-bercova-vystelka/varianty/lytkova-prava/model.blend",
+   "count": 1,
+   "size": [
+    136.54989624023438,
+    169.17080688476562,
+    38.0968017578125
+   ],
+   "vol_cm3": 57.05965,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | lýtková | výstelka s měkkým lemem",
+   "source": [
+    "FIT bérec | lýtková | výstelka s měkkým lemem"
+   ]
+  },
+  {
+   "i": "019",
+   "k": "podkolenni-prava",
+   "file": "completation/019_mekka-bercova-vystelka/varianty/podkolenni-prava/model.blend",
+   "count": 1,
+   "size": [
+    131.12210083007812,
+    159.14559936523438,
+    39.12820053100586
+   ],
+   "vol_cm3": 57.68473,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | podkolenní | výstelka s měkkým lemem",
+   "source": [
+    "FIT bérec | podkolenní | výstelka s měkkým lemem"
+   ]
+  },
+  {
+   "i": "019",
+   "k": "lytkova-leva",
+   "file": "completation/019_mekka-bercova-vystelka/varianty/lytkova-leva/model.blend",
+   "count": 1,
+   "size": [
+    136.54989624023438,
+    169.17080688476562,
+    38.0968017578125
+   ],
+   "vol_cm3": 57.06722,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | lýtková | výstelka s měkkým lemem",
+   "source": [
+    "FIT X− | bérec | lýtková | výstelka s měkkým lemem"
+   ]
+  },
+  {
+   "i": "019",
+   "k": "podkolenni-leva",
+   "file": "completation/019_mekka-bercova-vystelka/varianty/podkolenni-leva/model.blend",
+   "count": 1,
+   "size": [
+    131.12210083007812,
+    159.14559936523438,
+    39.12820053100586
+   ],
+   "vol_cm3": 57.70191,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | podkolenní | výstelka s měkkým lemem",
+   "source": [
+    "FIT X− | bérec | podkolenní | výstelka s měkkým lemem"
+   ]
+  },
+  {
+   "i": "020",
+   "k": "lytkova-prava",
+   "file": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-prava/model.blend",
+   "count": 1,
+   "size": [
+    26.364700317382812,
+    30.042200088500977,
+    35.73569869995117
+   ],
+   "vol_cm3": 2.42658,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | lýtková | hladká přítlačná destička",
+   "source": [
+    "FIT bérec | lýtková | hladká přítlačná destička"
+   ]
+  },
+  {
+   "i": "020",
+   "k": "podkolenni-prava",
+   "file": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-prava/model.blend",
+   "count": 1,
+   "size": [
+    25.787500381469727,
+    30.179800033569336,
+    38.74599838256836
+   ],
+   "vol_cm3": 2.56721,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | podkolenní | hladká přítlačná destička",
+   "source": [
+    "FIT bérec | podkolenní | hladká přítlačná destička"
+   ]
+  },
+  {
+   "i": "020",
+   "k": "lytkova-leva",
+   "file": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-leva/model.blend",
+   "count": 1,
+   "size": [
+    26.364700317382812,
+    30.042200088500977,
+    35.73569869995117
+   ],
+   "vol_cm3": 2.42501,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | lýtková | hladká přítlačná destička",
+   "source": [
+    "FIT X− | bérec | lýtková | hladká přítlačná destička"
+   ]
+  },
+  {
+   "i": "020",
+   "k": "podkolenni-leva",
+   "file": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-leva/model.blend",
+   "count": 1,
+   "size": [
+    25.787500381469727,
+    30.179800033569336,
+    38.74599838256836
+   ],
+   "vol_cm3": 2.56803,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | podkolenní | hladká přítlačná destička",
+   "source": [
+    "FIT X− | bérec | podkolenní | hladká přítlačná destička"
+   ]
+  },
+  {
+   "i": "021",
+   "k": "lytkova-prava",
+   "file": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/lytkova-prava/model.blend",
+   "count": 1,
+   "size": [
+    38.551300048828125,
+    78.31729888916016,
+    36.11830139160156
+   ],
+   "vol_cm3": 5.6326,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | lýtková | vnější destička s nosným přípojem",
+   "source": [
+    "FIT bérec | lýtková | vnější destička s nosným přípojem"
+   ]
+  },
+  {
+   "i": "021",
+   "k": "podkolenni-prava",
+   "file": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/podkolenni-prava/model.blend",
+   "count": 1,
+   "size": [
+    54.12990188598633,
+    76.51029968261719,
+    40.410099029541016
+   ],
+   "vol_cm3": 7.46441,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | podkolenní | vnější destička s nosným přípojem",
+   "source": [
+    "FIT bérec | podkolenní | vnější destička s nosným přípojem"
+   ]
+  },
+  {
+   "i": "021",
+   "k": "lytkova-leva",
+   "file": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/lytkova-leva/model.blend",
+   "count": 1,
+   "size": [
+    38.551300048828125,
+    78.31729888916016,
+    36.11830139160156
+   ],
+   "vol_cm3": 5.62644,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | lýtková | vnější destička s nosným přípojem",
+   "source": [
+    "FIT X− | bérec | lýtková | vnější destička s nosným přípojem"
+   ]
+  },
+  {
+   "i": "021",
+   "k": "podkolenni-leva",
+   "file": "completation/021_vnejsi-pritlacna-desticka-s-pripojem/varianty/podkolenni-leva/model.blend",
+   "count": 1,
+   "size": [
+    54.12990188598633,
+    76.51029968261719,
+    40.410099029541016
+   ],
+   "vol_cm3": 7.46001,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT X− | bérec | podkolenní | vnější destička s nosným přípojem",
+   "source": [
+    "FIT X− | bérec | podkolenní | vnější destička s nosným přípojem"
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "file": "completation/022_sroub-pritlacnych-desticek-m2/model.blend",
+   "count": 16,
+   "size": [
+    7.243500232696533,
+    5.9243998527526855,
+    4.086900234222412
+   ],
+   "vol_cm3": 0.03237,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "FIT bérec | lýtková | šroub M2 -39 -15.3",
+   "source": [
+    "FIT bérec | lýtková | šroub M2 -39 -15.3"
+   ]
+  },
+  {
+   "i": "023",
+   "k": "spolecna",
+   "file": "completation/023_zkrizene-lozisko-iko-crbf5515atuu/model.blend",
+   "count": 2,
+   "size": [
+    15.0,
+    120.0,
+    120.0
+   ],
+   "vol_cm3": 104.17298,
+   "islands": 34,
+   "nonmanifold": 0,
+   "example": "Koleno IKO | IKO pevný vnější kroužek",
+   "source": [
+    "Koleno IKO | IKO pevný vnější kroužek",
+    "Koleno IKO | IKO otočný vnitřní kroužek",
+    "Koleno IKO | váleček schematicky 01",
+    "Koleno IKO | váleček schematicky 02",
+    "Koleno IKO | váleček schematicky 03",
+    "Koleno IKO | váleček schematicky 04",
+    "Koleno IKO | váleček schematicky 05",
+    "Koleno IKO | váleček schematicky 06",
+    "Koleno IKO | váleček schematicky 07",
+    "Koleno IKO | váleček schematicky 08",
+    "Koleno IKO | váleček schematicky 09",
+    "Koleno IKO | váleček schematicky 10",
+    "Koleno IKO | váleček schematicky 11",
+    "Koleno IKO | váleček schematicky 12",
+    "Koleno IKO | váleček schematicky 13",
+    "Koleno IKO | váleček schematicky 14",
+    "Koleno IKO | váleček schematicky 15",
+    "Koleno IKO | váleček schematicky 16",
+    "Koleno IKO | váleček schematicky 17",
+    "Koleno IKO | váleček schematicky 18",
+    "Koleno IKO | váleček schematicky 19",
+    "Koleno IKO | váleček schematicky 20",
+    "Koleno IKO | váleček schematicky 21",
+    "Koleno IKO | váleček schematicky 22",
+    "Koleno IKO | váleček schematicky 23",
+    "Koleno IKO | váleček schematicky 24",
+    "Koleno IKO | váleček schematicky 25",
+    "Koleno IKO | váleček schematicky 26",
+    "Koleno IKO | váleček schematicky 27",
+    "Koleno IKO | váleček schematicky 28",
+    "Koleno IKO | váleček schematicky 29",
+    "Koleno IKO | váleček schematicky 30",
+    "Koleno IKO | váleček schematicky 31",
+    "Koleno IKO | váleček schematicky 32"
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "file": "completation/024_upevneni-krouzku-a-unasece-m5/model.blend",
+   "count": 32,
+   "size": [
+    5.0,
+    8.5,
+    8.5
+   ],
+   "vol_cm3": 0.25101,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno IKO | unášeč M5 1",
+   "source": [
+    "Koleno IKO | unášeč M5 1"
+   ]
+  },
+  {
+   "i": "025",
+   "k": "spolecna",
+   "file": "completation/025_vnejsi-viko-pasivniho-kolena/model.blend",
+   "count": 2,
+   "size": [
+    5.0,
+    103.0,
+    103.0
+   ],
+   "vol_cm3": 41.29154,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno X+ | vnější pasivní víko",
+   "source": [
+    "Koleno X+ | vnější pasivní víko"
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "file": "completation/026_upevneni-vnejsiho-pasivniho-vika-m4/model.blend",
+   "count": 16,
+   "size": [
+    4.0,
+    7.0,
+    7.0
+   ],
+   "vol_cm3": 0.13717,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno IKO | hlava M4 pro pasivní víko 1",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 1"
+   ]
+  },
+  {
+   "i": "027",
+   "k": "prava",
+   "file": "completation/027_vnitrni-clona-kolenniho-dorazu/varianty/prava/model.blend",
+   "count": 1,
+   "size": [
+    13.800000190734863,
+    135.0,
+    133.65879821777344
+   ],
+   "vol_cm3": 30.89865,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | vnitřní clona",
+   "source": [
+    "Koleno P | vnitřní clona"
+   ]
+  },
+  {
+   "i": "027",
+   "k": "leva",
+   "file": "completation/027_vnitrni-clona-kolenniho-dorazu/varianty/leva/model.blend",
+   "count": 1,
+   "size": [
+    13.800000190734863,
+    135.0,
+    133.65879821777344
+   ],
+   "vol_cm3": 30.89856,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno L | vnitřní clona",
+   "source": [
+    "Koleno L | vnitřní clona"
+   ]
+  },
+  {
+   "i": "028",
+   "k": "spolecna",
+   "file": "completation/028_kotevni-patka-vnitrni-clony/model.blend",
+   "count": 4,
+   "size": [
+    3.1500000953674316,
+    7.0,
+    6.999899864196777
+   ],
+   "vol_cm3": 0.11052,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | patka závitové vložky",
+   "source": [
+    "Koleno P | patka závitové vložky"
+   ]
+  },
+  {
+   "i": "029",
+   "k": "spolecna",
+   "file": "completation/029_lepici-film-kotevni-patky/model.blend",
+   "count": 4,
+   "size": [
+    0.25,
+    7.0,
+    6.999899864196777
+   ],
+   "vol_cm3": 0.00956,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | lepicí film patky",
+   "source": [
+    "Koleno P | lepicí film patky"
+   ]
+  },
+  {
+   "i": "030",
+   "k": "spolecna",
+   "file": "completation/030_sroub-kotevni-patky-clony-m2-5/model.blend",
+   "count": 4,
+   "size": [
+    4.699999809265137,
+    4.400000095367432,
+    4.400000095367432
+   ],
+   "vol_cm3": 0.02941,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | zapuštěná hlava",
+   "source": [
+    "Koleno P | zapuštěná hlava",
+    "Koleno P | dřík M2.5"
+   ]
+  },
+  {
+   "i": "031",
+   "k": "spolecna",
+   "file": "completation/031_mekky-lem-celni-clony/model.blend",
+   "count": 2,
+   "size": [
+    2.7799999713897705,
+    123.31999969482422,
+    123.31999969482422
+   ],
+   "vol_cm3": 0.65404,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | měkký lem čelní clony",
+   "source": [
+    "Koleno P | měkký lem čelní clony"
+   ]
+  },
+  {
+   "i": "032",
+   "k": "spolecna",
+   "file": "completation/032_rotujici-prekryv-kolena/model.blend",
+   "count": 2,
+   "size": [
+    1.0,
+    119.69999694824219,
+    119.69999694824219
+   ],
+   "vol_cm3": 9.9023,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | rotující překryv",
+   "source": [
+    "Koleno P | rotující překryv"
+   ]
+  },
+  {
+   "i": "033",
+   "k": "spolecna",
+   "file": "completation/033_lepene-prstencove-sedlo-prekryvu/model.blend",
+   "count": 2,
+   "size": [
+    0.5400000214576721,
+    52.0,
+    52.0
+   ],
+   "vol_cm3": 0.39856,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | lepené sedlo překryvu",
+   "source": [
+    "Koleno P | lepené sedlo překryvu"
+   ]
+  },
+  {
+   "i": "034",
+   "k": "spolecna",
+   "file": "completation/034_zadni-kapsa-dorazu/model.blend",
+   "count": 2,
+   "size": [
+    5.900000095367432,
+    51.06719970703125,
+    109.29129791259766
+   ],
+   "vol_cm3": 3.48042,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | zadní kapsa",
+   "source": [
+    "Koleno P | zadní kapsa"
+   ]
+  },
+  {
+   "i": "035",
+   "k": "spolecna",
+   "file": "completation/035_vratny-lem-zadni-kapsy/model.blend",
+   "count": 2,
+   "size": [
+    5.150000095367432,
+    37.11750030517578,
+    89.12449645996094
+   ],
+   "vol_cm3": 0.59321,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | vratný lem zadní kapsy",
+   "source": [
+    "Koleno P | vratný lem zadní kapsy"
+   ]
+  },
+  {
+   "i": "036",
+   "k": "spolecna",
+   "file": "completation/036_prepazka-zadni-kapsy/model.blend",
+   "count": 4,
+   "size": [
+    7.349999904632568,
+    18.166000366210938,
+    12.959400177001953
+   ],
+   "vol_cm3": 0.20978,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | přepážka zadní kapsy A",
+   "source": [
+    "Koleno P | přepážka zadní kapsy A"
+   ]
+  },
+  {
+   "i": "037",
+   "k": "spolecna",
+   "file": "completation/037_stiraci-brit-prepazky/model.blend",
+   "count": 4,
+   "size": [
+    7.0,
+    0.9927999973297119,
+    1.1526000499725342
+   ],
+   "vol_cm3": 0.00348,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | stírací břit zadní kapsy A",
+   "source": [
+    "Koleno P | stírací břit zadní kapsy A"
+   ]
+  },
+  {
+   "i": "038",
+   "k": "spolecna",
+   "file": "completation/038_tesneni-prepazky/model.blend",
+   "count": 4,
+   "size": [
+    1.25,
+    7.566999912261963,
+    5.035799980163574
+   ],
+   "vol_cm3": 0.00546,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | těsnění zadní kapsy A",
+   "source": [
+    "Koleno P | těsnění zadní kapsy A"
+   ]
+  },
+  {
+   "i": "039",
+   "k": "spolecna",
+   "file": "completation/039_spoj-prepazky/model.blend",
+   "count": 4,
+   "size": [
+    2.950000047683716,
+    2.33270001411438,
+    3.2646000385284424
+   ],
+   "vol_cm3": 0.0043,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | spoj přepážky zadní kapsy A",
+   "source": [
+    "Koleno P | spoj přepážky zadní kapsy A"
+   ]
+  },
+  {
+   "i": "040",
+   "k": "spolecna",
+   "file": "completation/040_sedlo-prepazky/model.blend",
+   "count": 4,
+   "size": [
+    6.650000095367432,
+    5.992599964141846,
+    7.098599910736084
+   ],
+   "vol_cm3": 0.09233,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | sedlo přepážky zadní kapsy A",
+   "source": [
+    "Koleno P | sedlo přepážky zadní kapsy A"
+   ]
+  },
+  {
+   "i": "041",
+   "k": "spolecna",
+   "file": "completation/041_vnitrni-film-zadni-kapsy/model.blend",
+   "count": 4,
+   "size": [
+    6.650000095367432,
+    4.789299964904785,
+    6.235199928283691
+   ],
+   "vol_cm3": 0.01219,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | vnitřní film zadní kapsy A",
+   "source": [
+    "Koleno P | vnitřní film zadní kapsy A"
+   ]
+  },
+  {
+   "i": "042",
+   "k": "spolecna",
+   "file": "completation/042_mekka-pata-zadni-kapsy/model.blend",
+   "count": 2,
+   "size": [
+    7.099999904632568,
+    6.416200160980225,
+    7.3403000831604
+   ],
+   "vol_cm3": 0.09546,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | měkká pata zadní kapsy A",
+   "source": [
+    "Koleno P | měkká pata zadní kapsy A"
+   ]
+  },
+  {
+   "i": "043",
+   "k": "spolecna",
+   "file": "completation/043_vnejsi-patka-zadni-kapsy/model.blend",
+   "count": 4,
+   "size": [
+    2.700000047683716,
+    12.007399559020996,
+    13.740400314331055
+   ],
+   "vol_cm3": 0.18026,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | patka zadní kapsy A",
+   "source": [
+    "Koleno P | patka zadní kapsy A"
+   ]
+  },
+  {
+   "i": "044",
+   "k": "spolecna",
+   "file": "completation/044_film-vnejsi-patky/model.blend",
+   "count": 4,
+   "size": [
+    1.75,
+    6.8445000648498535,
+    8.865400314331055
+   ],
+   "vol_cm3": 0.00423,
+   "islands": 1,
+   "nonmanifold": 0,
+   "example": "Koleno P | film zadní kapsy A",
+   "source": [
+    "Koleno P | film zadní kapsy A"
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "i": "013",
+   "k": "prava",
+   "side": "X+",
+   "source": [
+    "S08 X+ | nosná holenní kost"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "013",
+   "k": "leva",
+   "side": "X−",
+   "source": [
+    "S08 X− | nosná holenní kost"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "014",
+   "k": "podkolenni-prava",
+   "side": "X+",
+   "source": [
+    "Pod kolenem | nosná čelist vnitřní"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "014",
+   "k": "lytkova-prava",
+   "side": "X+",
+   "source": [
+    "S08 X+ | nosná čelist s kratším jazýčkem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "014",
+   "k": "podkolenni-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | Pod kolenem | nosná čelist vnitřní"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "014",
+   "k": "lytkova-leva",
+   "side": "X−",
+   "source": [
+    "S08 X− | držák lýtka | nosná čelist s kratším jazýčkem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "015",
+   "k": "podkolenni-prava",
+   "side": "X+",
+   "source": [
+    "Pod kolenem | nosná čelist vnější"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "015",
+   "k": "lytkova-prava",
+   "side": "X+",
+   "source": [
+    "S08 X+ | nosná čelist vnější"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "015",
+   "k": "podkolenni-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | Pod kolenem | nosná čelist vnější"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "015",
+   "k": "lytkova-leva",
+   "side": "X−",
+   "source": [
+    "S08 X− | Lýtko | nosná čelist vnější"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Pod kolenem | šroub dělené objímky +1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Pod kolenem | šroub dělené objímky -1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "S08 X+ | šroub dělené objímky +1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "S08 X+ | šroub dělené objímky -1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Pod kolenem | šroub dělené objímky +1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Pod kolenem | šroub dělené objímky -1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "S08 X− | Lýtko | šroub dělené objímky +1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "016",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "S08 X− | Lýtko | šroub dělené objímky -1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT držák lýtka | přípoj M4 +8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT držák lýtka | přípoj M4 -8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Podkolenní upínka | přípoj M4 +8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Podkolenní upínka | přípoj M4 -8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Podkolenní upínka | přípoj M4 +8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Podkolenní upínka | přípoj M4 -8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | držák lýtka | přípoj M4 +8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "017",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | držák lýtka | přípoj M4 -8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "018",
+   "k": "lytkova-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | textilní nosný pás"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "018",
+   "k": "podkolenni-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | textilní nosný pás"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "018",
+   "k": "lytkova-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | textilní nosný pás"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "018",
+   "k": "podkolenni-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | textilní nosný pás"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "019",
+   "k": "lytkova-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | výstelka s měkkým lemem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "019",
+   "k": "podkolenni-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | výstelka s měkkým lemem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "019",
+   "k": "lytkova-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | výstelka s měkkým lemem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "019",
+   "k": "podkolenni-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | výstelka s měkkým lemem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "020",
+   "k": "lytkova-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | hladká přítlačná destička"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "020",
+   "k": "podkolenni-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | hladká přítlačná destička"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "020",
+   "k": "lytkova-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | hladká přítlačná destička"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "020",
+   "k": "podkolenni-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | hladká přítlačná destička"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "021",
+   "k": "lytkova-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | vnější destička s nosným přípojem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "021",
+   "k": "podkolenni-prava",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | vnější destička s nosným přípojem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "021",
+   "k": "lytkova-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | vnější destička s nosným přípojem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "021",
+   "k": "podkolenni-leva",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | vnější destička s nosným přípojem"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | šroub M2 -39 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | šroub M2 -39 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | šroub M2 -56 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | lýtková | šroub M2 -56 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | šroub M2 -39 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | šroub M2 -39 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | šroub M2 -56 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "FIT bérec | podkolenní | šroub M2 -56 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | šroub M2 -39 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | šroub M2 -39 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | šroub M2 -56 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | lýtková | šroub M2 -56 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | šroub M2 -39 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | šroub M2 -39 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | šroub M2 -56 -15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "022",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | bérec | podkolenní | šroub M2 -56 15.3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "023",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | IKO pevný vnější kroužek",
+    "Koleno IKO | IKO otočný vnitřní kroužek",
+    "Koleno IKO | váleček schematicky 01",
+    "Koleno IKO | váleček schematicky 02",
+    "Koleno IKO | váleček schematicky 03",
+    "Koleno IKO | váleček schematicky 04",
+    "Koleno IKO | váleček schematicky 05",
+    "Koleno IKO | váleček schematicky 06",
+    "Koleno IKO | váleček schematicky 07",
+    "Koleno IKO | váleček schematicky 08",
+    "Koleno IKO | váleček schematicky 09",
+    "Koleno IKO | váleček schematicky 10",
+    "Koleno IKO | váleček schematicky 11",
+    "Koleno IKO | váleček schematicky 12",
+    "Koleno IKO | váleček schematicky 13",
+    "Koleno IKO | váleček schematicky 14",
+    "Koleno IKO | váleček schematicky 15",
+    "Koleno IKO | váleček schematicky 16",
+    "Koleno IKO | váleček schematicky 17",
+    "Koleno IKO | váleček schematicky 18",
+    "Koleno IKO | váleček schematicky 19",
+    "Koleno IKO | váleček schematicky 20",
+    "Koleno IKO | váleček schematicky 21",
+    "Koleno IKO | váleček schematicky 22",
+    "Koleno IKO | váleček schematicky 23",
+    "Koleno IKO | váleček schematicky 24",
+    "Koleno IKO | váleček schematicky 25",
+    "Koleno IKO | váleček schematicky 26",
+    "Koleno IKO | váleček schematicky 27",
+    "Koleno IKO | váleček schematicky 28",
+    "Koleno IKO | váleček schematicky 29",
+    "Koleno IKO | váleček schematicky 30",
+    "Koleno IKO | váleček schematicky 31",
+    "Koleno IKO | váleček schematicky 32"
+   ],
+   "motion": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "i": "023",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | IKO pevný vnější kroužek",
+    "FIT X− | Koleno IKO | IKO otočný vnitřní kroužek",
+    "FIT X− | Koleno IKO | váleček schematicky 01",
+    "FIT X− | Koleno IKO | váleček schematicky 02",
+    "FIT X− | Koleno IKO | váleček schematicky 03",
+    "FIT X− | Koleno IKO | váleček schematicky 04",
+    "FIT X− | Koleno IKO | váleček schematicky 05",
+    "FIT X− | Koleno IKO | váleček schematicky 06",
+    "FIT X− | Koleno IKO | váleček schematicky 07",
+    "FIT X− | Koleno IKO | váleček schematicky 08",
+    "FIT X− | Koleno IKO | váleček schematicky 09",
+    "FIT X− | Koleno IKO | váleček schematicky 10",
+    "FIT X− | Koleno IKO | váleček schematicky 11",
+    "FIT X− | Koleno IKO | váleček schematicky 12",
+    "FIT X− | Koleno IKO | váleček schematicky 13",
+    "FIT X− | Koleno IKO | váleček schematicky 14",
+    "FIT X− | Koleno IKO | váleček schematicky 15",
+    "FIT X− | Koleno IKO | váleček schematicky 16",
+    "FIT X− | Koleno IKO | váleček schematicky 17",
+    "FIT X− | Koleno IKO | váleček schematicky 18",
+    "FIT X− | Koleno IKO | váleček schematicky 19",
+    "FIT X− | Koleno IKO | váleček schematicky 20",
+    "FIT X− | Koleno IKO | váleček schematicky 21",
+    "FIT X− | Koleno IKO | váleček schematicky 22",
+    "FIT X− | Koleno IKO | váleček schematicky 23",
+    "FIT X− | Koleno IKO | váleček schematicky 24",
+    "FIT X− | Koleno IKO | váleček schematicky 25",
+    "FIT X− | Koleno IKO | váleček schematicky 26",
+    "FIT X− | Koleno IKO | váleček schematicky 27",
+    "FIT X− | Koleno IKO | váleček schematicky 28",
+    "FIT X− | Koleno IKO | váleček schematicky 29",
+    "FIT X− | Koleno IKO | váleček schematicky 30",
+    "FIT X− | Koleno IKO | váleček schematicky 31",
+    "FIT X− | Koleno IKO | váleček schematicky 32"
+   ],
+   "motion": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 2"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 4"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 5"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 6"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 7"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | unášeč M5 8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 1"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 2"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 3"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 4"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 5"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 6"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 7"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | vnější kroužek M5 8"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 1"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 2"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 3"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 4"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 5"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 6"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 7"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | unášeč M5 8"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 1"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 2"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 3"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 4"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 5"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 6"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 7"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "024",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | vnější kroužek M5 8"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "025",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno X+ | vnější pasivní víko"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "025",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno X− | vnější pasivní víko"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 1"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 2"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 3"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 4"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 5"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 6"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 7"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno IKO | hlava M4 pro pasivní víko 8"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 1"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 2"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 3"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 4"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 5"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 6"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 7"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "026",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 8"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "027",
+   "k": "prava",
+   "side": "X+",
+   "source": [
+    "Koleno P | vnitřní clona"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "027",
+   "k": "leva",
+   "side": "X−",
+   "source": [
+    "Koleno L | vnitřní clona"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "028",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | patka závitové vložky"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "028",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | patka závitové vložky.001"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "028",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | patka závitové vložky"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "028",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | patka závitové vložky.001"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "029",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | lepicí film patky"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "029",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | lepicí film patky.001"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "029",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | lepicí film patky"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "029",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | lepicí film patky.001"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "030",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | zapuštěná hlava",
+    "Koleno P | dřík M2.5"
+   ],
+   "motion": [
+    false,
+    false
+   ]
+  },
+  {
+   "i": "030",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | zapuštěná hlava.001",
+    "Koleno P | dřík M2.001"
+   ],
+   "motion": [
+    false,
+    false
+   ]
+  },
+  {
+   "i": "030",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | zapuštěná hlava",
+    "Koleno L | dřík M2.5"
+   ],
+   "motion": [
+    false,
+    false
+   ]
+  },
+  {
+   "i": "030",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | zapuštěná hlava.001",
+    "Koleno L | dřík M2.001"
+   ],
+   "motion": [
+    false,
+    false
+   ]
+  },
+  {
+   "i": "031",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | měkký lem čelní clony"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "031",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | měkký lem čelní clony"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "032",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | rotující překryv"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "032",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | rotující překryv"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "033",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | lepené sedlo překryvu"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "033",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | lepené sedlo překryvu"
+   ],
+   "motion": [
+    true
+   ]
+  },
+  {
+   "i": "034",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | zadní kapsa"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "034",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | zadní kapsa"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "035",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | vratný lem zadní kapsy"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "035",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | vratný lem zadní kapsy"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "036",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | přepážka zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "036",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | přepážka zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "036",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | přepážka zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "036",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | přepážka zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "037",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | stírací břit zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "037",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | stírací břit zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "037",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | stírací břit zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "037",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | stírací břit zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "038",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | těsnění zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "038",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | těsnění zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "038",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | těsnění zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "038",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | těsnění zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "039",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | spoj přepážky zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "039",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | spoj přepážky zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "039",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | spoj přepážky zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "039",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | spoj přepážky zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "040",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | sedlo přepážky zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "040",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | sedlo přepážky zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "040",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | sedlo přepážky zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "040",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | sedlo přepážky zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "041",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | vnitřní film zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "041",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | vnitřní film zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "041",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | vnitřní film zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "041",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | vnitřní film zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "042",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | měkká pata zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "042",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | měkká pata zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "043",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | patka zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "043",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | patka zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "043",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | patka zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "043",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | patka zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "044",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | film zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "044",
+   "k": "spolecna",
+   "side": "X+",
+   "source": [
+    "Koleno P | film zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "044",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | film zadní kapsy A"
+   ],
+   "motion": [
+    false
+   ]
+  },
+  {
+   "i": "044",
+   "k": "spolecna",
+   "side": "X−",
+   "source": [
+    "Koleno L | film zadní kapsy B"
+   ],
+   "motion": [
+    false
+   ]
+  }
+ ],
+ "axis": {
+  "X+": [
+   219.00001525878906,
+   4.000000476837158,
+   510.0
+  ],
+  "X−": [
+   -211.0,
+   3.999959707260132,
+   510.0
+  ]
+ },
+ "hashes": {
+  "design\\hlavni-model\\osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+  "product\\michal-havelec-0.1.0\\sestava.blend": "707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE",
+  "cast_study\\patni-misky-eu47\\0.8.0\\prima-holen-p001.blend": "020FF3E2837A8B06E59D93DA7D275E117E60AC356AD4EE3D242389673412C685"
+ }
+}

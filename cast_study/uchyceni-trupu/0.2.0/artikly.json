@@ -1,0 +1,509 @@
+{
+  "051-m5x22": {
+    "id": "051",
+    "variant": "m5x22",
+    "version": "0.2.0",
+    "model": "completation/051_sroub-zadniho-spoje-panve/varianty/m5x22/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.5,
+      27.0,
+      8.5
+    ],
+    "example": "ART051 / 004 / Šroub zadního spoje pánve",
+    "position": 4
+  },
+  "052-m5-pruchozi": {
+    "id": "052",
+    "variant": "m5-pruchozi",
+    "version": "0.2.0",
+    "model": "completation/052_matice-zadniho-spoje-panve/varianty/m5-pruchozi/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.0,
+      4.0,
+      9.2376708984375
+    ],
+    "example": "ART052 / 008 / Matice zadního spoje pánve",
+    "position": 8
+  },
+  "053-celist-m4": {
+    "id": "053",
+    "variant": "celist-m4",
+    "version": "0.2.0",
+    "model": "completation/053_objimka-zadni-stojiny/varianty/celist-m4/revize/0.2.0/model.blend",
+    "dimensions": [
+      11.999996185302734,
+      10.600006103515625,
+      32.0001220703125
+    ],
+    "example": "ART053 / 012 / Objímka zadní stojiny",
+    "position": 12
+  },
+  "054-m4x20": {
+    "id": "054",
+    "variant": "m4x20",
+    "version": "0.2.0",
+    "model": "completation/054_sroub-objimky-zadni-stojiny/varianty/m4x20/revize/0.2.0/model.blend",
+    "dimensions": [
+      7.0,
+      24.0,
+      7.0
+    ],
+    "example": "ART054 / 016 / Šroub objímky zadní stojiny",
+    "position": 16
+  },
+  "061-zavit-33": {
+    "id": "061",
+    "variant": "zavit-33",
+    "version": "0.2.0",
+    "model": "completation/061_navarovaci-patka-bederni-operky/varianty/zavit-33/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.200002670288086,
+      7.0,
+      20.0
+    ],
+    "example": "ART061 / 033 / Navařovací patka bederní opěrky",
+    "position": 33
+  },
+  "061-zavit-34": {
+    "id": "061",
+    "variant": "zavit-34",
+    "version": "0.2.0",
+    "model": "completation/061_navarovaci-patka-bederni-operky/varianty/zavit-34/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.199995040893555,
+      7.0,
+      20.0
+    ],
+    "example": "ART061 / 034 / Navařovací patka bederní opěrky",
+    "position": 34
+  },
+  "061-zavit-35": {
+    "id": "061",
+    "variant": "zavit-35",
+    "version": "0.2.0",
+    "model": "completation/061_navarovaci-patka-bederni-operky/varianty/zavit-35/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.600000381469727,
+      7.0,
+      32.0
+    ],
+    "example": "ART061 / 035 / Navařovací patka bederní opěrky",
+    "position": 35
+  },
+  "061-zavit-36": {
+    "id": "061",
+    "variant": "zavit-36",
+    "version": "0.2.0",
+    "model": "completation/061_navarovaci-patka-bederni-operky/varianty/zavit-36/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.59999942779541,
+      7.0,
+      32.0
+    ],
+    "example": "ART061 / 036 / Navařovací patka bederní opěrky",
+    "position": 36
+  },
+  "063-m4x8": {
+    "id": "063",
+    "variant": "m4x8",
+    "version": "0.2.0",
+    "model": "completation/063_sroub-priruby-bederni-operky/varianty/m4x8/revize/0.2.0/model.blend",
+    "dimensions": [
+      7.0,
+      12.0,
+      7.0
+    ],
+    "example": "ART063 / 041 / Šroub příruby bederní opěrky",
+    "position": 41
+  },
+  "065-ctyri-pruchody": {
+    "id": "065",
+    "variant": "ctyri-pruchody",
+    "version": "0.2.0",
+    "model": "completation/065_tuhy-zadni-stit-torza/varianty/ctyri-pruchody/revize/0.2.0/model.blend",
+    "dimensions": [
+      332.33074951171875,
+      67.42835998535156,
+      277.9998779296875
+    ],
+    "example": "ART065 / 053 / Tuhý zadní štít torza",
+    "position": 53
+  },
+  "066-podrez-54": {
+    "id": "066",
+    "variant": "podrez-54",
+    "version": "0.2.0",
+    "model": "completation/066_bocni-vystelka-stitu/varianty/podrez-54/revize/0.2.0/model.blend",
+    "dimensions": [
+      129.43215942382812,
+      56.792259216308594,
+      260.3822021484375
+    ],
+    "example": "ART066 / 054 / Boční výstelka štítu",
+    "position": 54
+  },
+  "066-podrez-55": {
+    "id": "066",
+    "variant": "podrez-55",
+    "version": "0.2.0",
+    "model": "completation/066_bocni-vystelka-stitu/varianty/podrez-55/revize/0.2.0/model.blend",
+    "dimensions": [
+      134.01600646972656,
+      54.929603576660156,
+      260.3826904296875
+    ],
+    "example": "ART066 / 055 / Boční výstelka štítu",
+    "position": 55
+  },
+  "067-nyt-56": {
+    "id": "067",
+    "variant": "nyt-56",
+    "version": "0.2.0",
+    "model": "completation/067_cep-bocni-vystelky/varianty/nyt-56/revize/0.2.0/model.blend",
+    "dimensions": [
+      9.55523681640625,
+      9.763351440429688,
+      7.2728271484375
+    ],
+    "example": "ART067 / 056 / Čep boční výstelky",
+    "position": 56
+  },
+  "067-nyt-57": {
+    "id": "067",
+    "variant": "nyt-57",
+    "version": "0.2.0",
+    "model": "completation/067_cep-bocni-vystelky/varianty/nyt-57/revize/0.2.0/model.blend",
+    "dimensions": [
+      9.37933349609375,
+      9.646461486816406,
+      7.02197265625
+    ],
+    "example": "ART067 / 057 / Čep boční výstelky",
+    "position": 57
+  },
+  "067-nyt-58": {
+    "id": "067",
+    "variant": "nyt-58",
+    "version": "0.2.0",
+    "model": "completation/067_cep-bocni-vystelky/varianty/nyt-58/revize/0.2.0/model.blend",
+    "dimensions": [
+      9.481559753417969,
+      9.714897155761719,
+      7.2554931640625
+    ],
+    "example": "ART067 / 058 / Čep boční výstelky",
+    "position": 58
+  },
+  "067-nyt-59": {
+    "id": "067",
+    "variant": "nyt-59",
+    "version": "0.2.0",
+    "model": "completation/067_cep-bocni-vystelky/varianty/nyt-59/revize/0.2.0/model.blend",
+    "dimensions": [
+      9.196937561035156,
+      9.501022338867188,
+      6.9625244140625
+    ],
+    "example": "ART067 / 059 / Čep boční výstelky",
+    "position": 59
+  },
+  "071-zavit-70": {
+    "id": "071",
+    "variant": "zavit-70",
+    "version": "0.2.0",
+    "model": "completation/071_navarovaci-patka-stitu/varianty/zavit-70/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.999992370605469,
+      6.0000152587890625,
+      16.000244140625
+    ],
+    "example": "ART071 / 070 / Navařovací patka štítu",
+    "position": 70
+  },
+  "071-zavit-71": {
+    "id": "071",
+    "variant": "zavit-71",
+    "version": "0.2.0",
+    "model": "completation/071_navarovaci-patka-stitu/varianty/zavit-71/revize/0.2.0/model.blend",
+    "dimensions": [
+      8.999992370605469,
+      6.0000152587890625,
+      16.0
+    ],
+    "example": "ART071 / 071 / Navařovací patka štítu",
+    "position": 71
+  },
+  "071-zavit-72": {
+    "id": "071",
+    "variant": "zavit-72",
+    "version": "0.2.0",
+    "model": "completation/071_navarovaci-patka-stitu/varianty/zavit-72/revize/0.2.0/model.blend",
+    "dimensions": [
+      9.000007629394531,
+      6.0000152587890625,
+      16.000244140625
+    ],
+    "example": "ART071 / 072 / Navařovací patka štítu",
+    "position": 72
+  },
+  "071-zavit-73": {
+    "id": "071",
+    "variant": "zavit-73",
+    "version": "0.2.0",
+    "model": "completation/071_navarovaci-patka-stitu/varianty/zavit-73/revize/0.2.0/model.blend",
+    "dimensions": [
+      9.000007629394531,
+      6.0000152587890625,
+      16.0
+    ],
+    "example": "ART071 / 073 / Navařovací patka štítu",
+    "position": 73
+  },
+  "072-m4x12": {
+    "id": "072",
+    "variant": "m4x12",
+    "version": "0.2.0",
+    "model": "completation/072_sroub-stojiny-stitu/varianty/m4x12/revize/0.2.0/model.blend",
+    "dimensions": [
+      7.0,
+      16.0,
+      7.0
+    ],
+    "example": "ART072 / 074 / Šroub stojiny štítu",
+    "position": 74
+  },
+  "073-knoflik-x-plus": {
+    "id": "073",
+    "variant": "knoflik-x-plus",
+    "version": "0.2.0",
+    "model": "completation/073_predni-tvarovana-vystelka-trupu/varianty/knoflik-x-plus/revize/0.2.0/model.blend",
+    "dimensions": [
+      103.55897521972656,
+      43.11837387084961,
+      84.0001220703125
+    ],
+    "example": "ART073 / 078 / Přední tvarovaná výstelka trupu",
+    "position": 78
+  },
+  "073-knoflik-x-minus": {
+    "id": "073",
+    "variant": "knoflik-x-minus",
+    "version": "0.2.0",
+    "model": "completation/073_predni-tvarovana-vystelka-trupu/varianty/knoflik-x-minus/revize/0.2.0/model.blend",
+    "dimensions": [
+      108.0142822265625,
+      41.24391555786133,
+      84.0001220703125
+    ],
+    "example": "ART073 / 079 / Přední tvarovaná výstelka trupu",
+    "position": 79
+  },
+  "074-spona-se-dvema-nyty-80": {
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-80",
+    "version": "0.2.0",
+    "model": "completation/074_kotva-pruvlaku-trupoveho-pasu/varianty/spona-se-dvema-nyty-80/revize/0.2.0/model.blend",
+    "dimensions": [
+      36.60340881347656,
+      38.383663177490234,
+      20.082275390625
+    ],
+    "example": "ART074 / 080 / Kotva průvlaku trupového pásu",
+    "position": 80
+  },
+  "074-spona-se-dvema-nyty-81": {
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-81",
+    "version": "0.2.0",
+    "model": "completation/074_kotva-pruvlaku-trupoveho-pasu/varianty/spona-se-dvema-nyty-81/revize/0.2.0/model.blend",
+    "dimensions": [
+      37.537689208984375,
+      39.49538040161133,
+      20.0836181640625
+    ],
+    "example": "ART074 / 081 / Kotva průvlaku trupového pásu",
+    "position": 81
+  },
+  "074-spona-se-dvema-nyty-82": {
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-82",
+    "version": "0.2.0",
+    "model": "completation/074_kotva-pruvlaku-trupoveho-pasu/varianty/spona-se-dvema-nyty-82/revize/0.2.0/model.blend",
+    "dimensions": [
+      36.33796691894531,
+      40.713802337646484,
+      10.0455322265625
+    ],
+    "example": "ART074 / 082 / Kotva průvlaku trupového pásu",
+    "position": 82
+  },
+  "074-spona-se-dvema-nyty-83": {
+    "id": "074",
+    "variant": "spona-se-dvema-nyty-83",
+    "version": "0.2.0",
+    "model": "completation/074_kotva-pruvlaku-trupoveho-pasu/varianty/spona-se-dvema-nyty-83/revize/0.2.0/model.blend",
+    "dimensions": [
+      37.33953857421875,
+      41.76530838012695,
+      10.0362548828125
+    ],
+    "example": "ART074 / 083 / Kotva průvlaku trupového pásu",
+    "position": 83
+  },
+  "075-prichozi-oko-84": {
+    "id": "075",
+    "variant": "prichozi-oko-84",
+    "version": "0.2.0",
+    "model": "completation/075_vetev-nastavitelneho-trupoveho-pasu/varianty/prichozi-oko-84/revize/0.2.0/model.blend",
+    "dimensions": [
+      139.73501586914062,
+      171.79318237304688,
+      28.0003662109375
+    ],
+    "example": "ART075 / 084 / Větev nastavitelného trupového pásu",
+    "position": 84
+  },
+  "075-prichozi-oko-85": {
+    "id": "075",
+    "variant": "prichozi-oko-85",
+    "version": "0.2.0",
+    "model": "completation/075_vetev-nastavitelneho-trupoveho-pasu/varianty/prichozi-oko-85/revize/0.2.0/model.blend",
+    "dimensions": [
+      146.6372528076172,
+      174.80032348632812,
+      28.0003662109375
+    ],
+    "example": "ART075 / 085 / Větev nastavitelného trupového pásu",
+    "position": 85
+  },
+  "075-prichozi-oko-86": {
+    "id": "075",
+    "variant": "prichozi-oko-86",
+    "version": "0.2.0",
+    "model": "completation/075_vetev-nastavitelneho-trupoveho-pasu/varianty/prichozi-oko-86/revize/0.2.0/model.blend",
+    "dimensions": [
+      151.17356872558594,
+      178.3626251220703,
+      28.0003662109375
+    ],
+    "example": "ART075 / 086 / Větev nastavitelného trupového pásu",
+    "position": 86
+  },
+  "075-prichozi-oko-87": {
+    "id": "075",
+    "variant": "prichozi-oko-87",
+    "version": "0.2.0",
+    "model": "completation/075_vetev-nastavitelneho-trupoveho-pasu/varianty/prichozi-oko-87/revize/0.2.0/model.blend",
+    "dimensions": [
+      157.95750427246094,
+      181.2255859375,
+      28.0003662109375
+    ],
+    "example": "ART075 / 087 / Větev nastavitelného trupového pásu",
+    "position": 87
+  },
+  "076-sedlo-88": {
+    "id": "076",
+    "variant": "sedlo-88",
+    "version": "0.2.0",
+    "model": "completation/076_celni-polstrovani-trupoveho-pasu/varianty/sedlo-88/revize/0.2.0/model.blend",
+    "dimensions": [
+      115.12705993652344,
+      67.3797378540039,
+      32.0003662109375
+    ],
+    "example": "ART076 / 088 / Čelní polstrování trupového pásu",
+    "position": 88
+  },
+  "076-sedlo-89": {
+    "id": "076",
+    "variant": "sedlo-89",
+    "version": "0.2.0",
+    "model": "completation/076_celni-polstrovani-trupoveho-pasu/varianty/sedlo-89/revize/0.2.0/model.blend",
+    "dimensions": [
+      121.67530059814453,
+      66.5212173461914,
+      32.0003662109375
+    ],
+    "example": "ART076 / 089 / Čelní polstrování trupového pásu",
+    "position": 89
+  },
+  "076-sedlo-90": {
+    "id": "076",
+    "variant": "sedlo-90",
+    "version": "0.2.0",
+    "model": "completation/076_celni-polstrovani-trupoveho-pasu/varianty/sedlo-90/revize/0.2.0/model.blend",
+    "dimensions": [
+      123.56490325927734,
+      67.72898864746094,
+      32.0003662109375
+    ],
+    "example": "ART076 / 090 / Čelní polstrování trupového pásu",
+    "position": 90
+  },
+  "076-sedlo-91": {
+    "id": "076",
+    "variant": "sedlo-91",
+    "version": "0.2.0",
+    "model": "completation/076_celni-polstrovani-trupoveho-pasu/varianty/sedlo-91/revize/0.2.0/model.blend",
+    "dimensions": [
+      129.98939514160156,
+      66.75017547607422,
+      32.0003662109375
+    ],
+    "example": "ART076 / 091 / Čelní polstrování trupového pásu",
+    "position": 91
+  },
+  "079-m4x32": {
+    "id": "079",
+    "variant": "m4x32",
+    "version": "0.2.0",
+    "model": "completation/079_sroub-sedla-bederniho-pasu/varianty/m4x32/revize/0.2.0/model.blend",
+    "dimensions": [
+      7.0,
+      7.0,
+      36.00006103515625
+    ],
+    "example": "ART079 / 100 / Šroub sedla bederního pásu",
+    "position": 100
+  },
+  "080-m4-pruchozi": {
+    "id": "080",
+    "variant": "m4-pruchozi",
+    "version": "0.2.0",
+    "model": "completation/080_matice-sedla-bederniho-pasu/varianty/m4-pruchozi/revize/0.2.0/model.blend",
+    "dimensions": [
+      7.0,
+      8.082893371582031,
+      4.0
+    ],
+    "example": "ART080 / 104 / Matice sedla bederního pásu",
+    "position": 104
+  },
+  "085-hlava-drazka-4": {
+    "id": "085",
+    "variant": "hlava-drazka-4",
+    "version": "0.2.0",
+    "model": "completation/085_cep-kladky-bederniho-voziku/varianty/hlava-drazka-4/revize/0.2.0/model.blend",
+    "dimensions": [
+      15.510009765625,
+      6.599998474121094,
+      6.5999755859375
+    ],
+    "example": "ART085 / 122 / Čep kladky bederního vozíku",
+    "position": 122
+  },
+  "094-drazka-308": {
+    "id": "094",
+    "variant": "drazka-308",
+    "version": "0.2.0",
+    "model": "completation/094_pruzna-pojistka-cepu-bederni-kladky/varianty/drazka-308/revize/0.2.0/model.blend",
+    "dimensions": [
+      0.6000213623046875,
+      4.965625762939453,
+      6.199951171875
+    ],
+    "example": "ART094 / 146 / Pružná pojistka kladky",
+    "position": 146
+  }
+}

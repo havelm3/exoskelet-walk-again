@@ -1,0 +1,92 @@
+[
+  {
+    "i": "034",
+    "k": "kycel-60",
+    "name": "Zadní kapsa dorazu",
+    "role": "clona",
+    "file": "completation/034_zadni-kapsa-dorazu/varianty/kycel-60/revize/0.2.0/model.blend",
+    "size": [
+      15.199981689453125,
+      61.4078483581543,
+      88.1710205078125
+    ],
+    "vol_cm3": 3.716075796915992,
+    "side": "X+",
+    "example": "Kyčel P | zadní kapsa"
+  },
+  {
+    "i": "048",
+    "k": "kycel-prava",
+    "name": "Čelní clona kyčelního dorazu",
+    "role": "clona",
+    "file": "completation/048_celni-clona-kycelniho-dorazu/varianty/kycel-prava/revize/0.2.0/model.blend",
+    "size": [
+      13.799957275390625,
+      135.00001335144043,
+      133.65850830078125
+    ],
+    "vol_cm3": 29.210074664401958,
+    "side": "X+",
+    "example": "Kyčel P | vnitřní clona"
+  },
+  {
+    "i": "046",
+    "k": "spolecna",
+    "name": "Závitová příložka pánevního přípoje",
+    "role": "deska",
+    "file": "completation/046_zavitova-prilozka-panevniho-pripoje/revize/0.2.0/model.blend",
+    "size": [
+      5.5,
+      28.0,
+      20.0
+    ],
+    "vol_cm3": 2.8377853639457458,
+    "side": "X+",
+    "example": "FIT X+ | závitová příložka"
+  },
+  {
+    "i": "047",
+    "k": "spolecna",
+    "name": "Šroub přípoje pánevního oblouku M4",
+    "role": "šroub",
+    "file": "completation/047_sroub-pripoje-panevniho-oblouku-m4/revize/0.2.0/model.blend",
+    "size": [
+      20.0,
+      7.000001907348633,
+      7.0
+    ],
+    "vol_cm3": 0.2979606839842926,
+    "side": "X+",
+    "example": "FIT X+ | M4 dřík 25-923"
+  },
+  {
+    "i": "034",
+    "k": "kycel-60-leva",
+    "name": "Zadní kapsa dorazu",
+    "role": "clona",
+    "file": "completation/034_zadni-kapsa-dorazu/varianty/kycel-60-leva/revize/0.2.0/model.blend",
+    "size": [
+      15.199981689453125,
+      61.4078483581543,
+      88.1710205078125
+    ],
+    "vol_cm3": 3.716076152786566,
+    "side": "X−",
+    "example": "Kyčel L | zadní kapsa"
+  },
+  {
+    "i": "048",
+    "k": "kycel-leva",
+    "name": "Čelní clona kyčelního dorazu",
+    "role": "clona",
+    "file": "completation/048_celni-clona-kycelniho-dorazu/varianty/kycel-leva/revize/0.2.0/model.blend",
+    "size": [
+      13.799957275390625,
+      135.00001525878906,
+      133.65850830078125
+    ],
+    "vol_cm3": 29.210254259611393,
+    "side": "X−",
+    "example": "Kyčel L | vnitřní clona"
+  }
+]

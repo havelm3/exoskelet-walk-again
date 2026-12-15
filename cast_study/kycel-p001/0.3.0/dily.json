@@ -1,0 +1,47 @@
+[
+  {
+    "i": "028",
+    "k": "kycel-svornik-m4",
+    "name": "Kotevní patka vnitřní clony",
+    "role": "patka",
+    "file": "completation/028_kotevni-patka-vnitrni-clony/varianty/kycel-svornik-m4/revize/0.2.0/model.blend",
+    "size": [
+      8.3900146484375,
+      6.0,
+      6.92822265625
+    ],
+    "vol_cm3": 0.14234363617065093,
+    "side": "X+",
+    "example": "Kyčel P | patka závitové vložky"
+  },
+  {
+    "i": "045",
+    "k": "kycel-prava",
+    "name": "Nosný přípoj kyčle k pánvi",
+    "role": "nosník",
+    "file": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-prava/revize/0.2.0/model.blend",
+    "size": [
+      67.99998474121094,
+      160.0000343322754,
+      210.5797119140625
+    ],
+    "vol_cm3": 96.94959922072798,
+    "side": "X+",
+    "example": "A | napojení na tuhou pánevní výztuhu"
+  },
+  {
+    "i": "045",
+    "k": "kycel-leva",
+    "name": "Nosný přípoj kyčle k pánvi",
+    "role": "nosník",
+    "file": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-leva/revize/0.2.0/model.blend",
+    "size": [
+      68.00003051757812,
+      160.00002098083496,
+      210.5797119140625
+    ],
+    "vol_cm3": 96.94960938039993,
+    "side": "X−",
+    "example": "FIT X− | A | napojení na tuhou pánevní výztuhu"
+  }
+]
