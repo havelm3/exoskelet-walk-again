@@ -6,4 +6,4 @@ Varianta **spolecna**, revize 0.2.0, stav 11. 12. 2026. Souřadnice XYZ jsou ori
 
 Rozměry obálky jsou 20,00 × 7,00 × 7,00 mm. Předpokládaný materiál je Ocel, vzor šroubu. Modelový odhad hmotnosti činí 2,34 g při hustotě 7,85 g/cm³. Kandidát ke koupi po ověření skutečné výrobní tolerance a plného závitu.
 
-[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../../../sestava-005-kycel-s08/0.2.0/README.md) · [Zdrojová studie](../../../../cast_study/kycel-p001/0.2.0/README.md).
+[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../../../sestava-005-kycel-s08/0.2.0/README.md) · [Zdrojová studie](../../../../case_study/kycel-p001/0.2.0/README.md).

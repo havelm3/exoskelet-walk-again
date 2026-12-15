@@ -12,4 +12,4 @@ Počátek v dosedací ploše hlavy, X ven. Svěrný šroub M4 × 0,7; pod hlavou
 
 ocel, požadovaná třída 8.8, předpokládaná hustota 7.85 g/cm³ a hmotnost 3.39 g podle uzavřené sítě. Ocelový spoj umožňuje opakovanou demontáž. Doložit výrobní třídu, povrch a kompatibilitu se závitovým protikusem. Změřit vhodný sériový polotovar M4×25, při shodě hlavy a záběru zkrátit na 23,50, odjehlit a obnovit ochranu. Jinak obrábět přímo.
 
-Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../cast_study/patni-misky-eu47/0.8.0/README.md).
+Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../case_study/patni-misky-eu47/0.8.0/README.md).

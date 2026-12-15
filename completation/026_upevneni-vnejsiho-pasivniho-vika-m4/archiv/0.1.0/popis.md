@@ -10,7 +10,7 @@ Osm pozic na Ø73,5. S08 zobrazuje jen hlavy. Dosah do slepého závitu víka, z
 
 **Materiál a postup.** Ocel, třída a délka neurčené. Model zobrazuje pouze montážní prostor hlavy. Číslo eviduje otevřenou pozici pro budoucí výběr celého šroubu. Hmotnost celého dílu vyžaduje hmotnostní specifikaci nebo vážení vzorku.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno IKO | hlava M4 pro pasivní víko 1. Tvary a umístění přebírá [studie holeně](../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../product/michal-havelec-0.1.0/sestavit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno IKO | hlava M4 pro pasivní víko 1. Tvary a umístění přebírá [studie holeně](../../../../case_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../product/michal-havelec-0.1.0/sestavit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART025](../../../025_vnejsi-viko-pasivniho-kolena/README.md).
 

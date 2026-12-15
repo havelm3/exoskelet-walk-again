@@ -1,6 +1,6 @@
 # ART038 · Těsnění přepážky
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Koncová těsnicí vložka má za krčkem rozšířený kořen. Krček 0,64 × 1,60; hlava 0,98 × 2,50.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Koncová těsnicí vložka má za krčkem rozšířený kořen. Krček 0,64 × 1,60; hlava 0,98 × 2,50.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

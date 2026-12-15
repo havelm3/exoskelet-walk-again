@@ -10,6 +10,6 @@ Dolní konec dosedá do ART005. Nahoře je unášeč vnitřního kroužku a prst
 
 **Materiál a postup.** EN AW-7075-T6. Jeden obráběný kovový kus s dokončením funkčních otvorů. Volba slitiny omezuje hmotnost; kritická jsou únavová místa u krčku a dorazu. 87,46 cm³ × 2,81 g/cm³ = **245,75 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: S08 X+ | nosná holenní kost. Tvary a umístění přebírá [studie holeně](../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../cast_study/patni-misky-eu47/0.8.0/model.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: S08 X+ | nosná holenní kost. Tvary a umístění přebírá [studie holeně](../../../../case_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../case_study/patni-misky-eu47/0.8.0/model.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART014](../../../014_vnitrni-celist-bercove-manzety/README.md) · [ART015](../../../015_vnejsi-celist-objimky-berce/README.md) · [ART023](../../../023_zkrizene-lozisko-iko-crbf5515atuu/README.md) · [ART024](../../../024_upevneni-krouzku-a-unasece-m5/README.md) · [ART027](../../../027_vnitrni-clona-kolenniho-dorazu/README.md).

@@ -1,0 +1,64 @@
+{
+ "otevrene_varianty": 52,
+ "objekty_montaze": 238,
+ "polohy_shoda": {
+  "0": {
+   "primy_rozdil_vrcholu_max_mm": 0.000126,
+   "sroub_clony_rozdil_obalky_max_mm": 6.1e-05
+  },
+  "45": {
+   "primy_rozdil_vrcholu_max_mm": 0.000129,
+   "sroub_clony_rozdil_obalky_max_mm": 6.1e-05
+  },
+  "90": {
+   "primy_rozdil_vrcholu_max_mm": 0.000137,
+   "sroub_clony_rozdil_obalky_max_mm": 6.1e-05
+  }
+ },
+ "rozpad_max_mm": 153.0,
+ "pruseciky_vybranych_dvojic": {
+  "X+": {
+   "nosník–clona": [],
+   "nosník–lem čela": [],
+   "nosník–vratný lem": [],
+   "nosník–vnější kroužek": [],
+   "překryv–lem": [],
+   "překryv–clona": [],
+   "překryv–zadní kapsa": [],
+   "nosník–pevný protikus včetně dorazů": [
+    {
+     "stupne": 0,
+     "pocet_dvojic_trojuhelniku": 11
+    },
+    {
+     "stupne": 90,
+     "pocet_dvojic_trojuhelniku": 13
+    }
+   ]
+  },
+  "X−": {
+   "nosník–clona": [],
+   "nosník–lem čela": [],
+   "nosník–vratný lem": [],
+   "nosník–vnější kroužek": [],
+   "překryv–lem": [],
+   "překryv–clona": [],
+   "překryv–zadní kapsa": [],
+   "nosník–pevný protikus včetně dorazů": [
+    {
+     "stupne": 0,
+     "pocet_dvojic_trojuhelniku": 12
+    },
+    {
+     "stupne": 90,
+     "pocet_dvojic_trojuhelniku": 13
+    }
+   ]
+  }
+ },
+ "sha256": {
+  "design\\hlavni-model\\osazena-strana.blend": "FC02590C1718942B1A1F0EDF4CA1B76BDFC56373FD4B540E9644AA4B32F0CF92",
+  "product\\michal-havelec-0.1.0\\sestava.blend": "707D02BB94B050F2EAA226838BE7844FE03D6D70B5147871D11110CFB81172AE",
+  "case_study\\patni-misky-eu47\\0.8.0\\prima-holen-p001.blend": "020FF3E2837A8B06E59D93DA7D275E117E60AC356AD4EE3D242389673412C685"
+ }
+}

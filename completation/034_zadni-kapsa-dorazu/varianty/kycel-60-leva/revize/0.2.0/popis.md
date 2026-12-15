@@ -6,4 +6,4 @@ Stranová komora 60°. V koncích A/B je hrdlo 2,70 a hlava 3,90 mm pro 037. Kl�
 
 Rozměry obálky jsou 15,20 × 61,41 × 88,17 mm. Předpokládaný materiál je PA12, návrhový materiál vzorku. Modelový odhad hmotnosti činí 3,75 g při hustotě 1,01 g/cm³. Tvarová maketa pro kontrolu pohybu, případně SLS PA12. Definitivní technologii spojení, tloušťku a houževnatost ověřit na nárazovém vzorku.
 
-[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../../../../../sestava-005-kycel-s08/0.2.0/README.md) · [Zdrojová studie](../../../../../../cast_study/kycel-p001/0.2.0/README.md).
+[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../../../../../sestava-005-kycel-s08/0.2.0/README.md) · [Zdrojová studie](../../../../../../case_study/kycel-p001/0.2.0/README.md).

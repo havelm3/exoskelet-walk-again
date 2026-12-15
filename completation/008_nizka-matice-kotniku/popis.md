@@ -12,4 +12,4 @@ Počátek v čele obráceném k ramenu Ø8. Vnitřní závit M6 × 1. Klíč 10,
 
 ocel, třída dle výběru matice, předpokládaná hustota 7.85 g/cm³ a hmotnost 1.47 g podle uzavřené sítě. Ocelový spoj umožňuje opakovanou demontáž. Doložit výrobní třídu, povrch a kompatibilitu se závitovým protikusem. Kandidát ke koupi: nízká ocelová M6. Ověřit rozměry, třídu, zkosení vstupu a zajištění proti povolení.
 
-Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../cast_study/patni-misky-eu47/0.8.0/README.md).
+Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../case_study/patni-misky-eu47/0.8.0/README.md).

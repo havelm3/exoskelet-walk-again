@@ -1,6 +1,6 @@
 # Zkouška · ART005 · Vodicí pouzdro lišty · levá X−
 
-Plán pro vzorek 0.1.0; zkouška ani výpočet únosnosti zatím neproběhly. Zdroj konfigurace je [zdrojová studie 0.8.0](../../../../cast_study/patni-misky-eu47/0.8.0/README.md). Osoba P001 má 116 kg; skutečná síla v daném spoji závisí na fázi kroku, dynamice a rozložení sil mezi chodidlo a skelet.
+Plán pro vzorek 0.1.0; zkouška ani výpočet únosnosti zatím neproběhly. Zdroj konfigurace je [zdrojová studie 0.8.0](../../../../case_study/patni-misky-eu47/0.8.0/README.md). Osoba P001 má 116 kg; skutečná síla v daném spoji závisí na fázi kroku, dynamice a rozložení sil mezi chodidlo a skelet.
 
 1. Na stolici bez člověka změřit počáteční rozměry, vůli, skutečné usazení a stav povrchů. Zaznamenat materiál, povrch a případné předpětí.
 2. Při utažení svěru přenášet sílu přes 004 v krajním vysunutí. Změřit skluz po nosníku, rozevření spáry a vůli po cyklech.

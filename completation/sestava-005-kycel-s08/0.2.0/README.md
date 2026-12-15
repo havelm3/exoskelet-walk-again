@@ -6,5 +6,5 @@
 
 Výchozí stav je neutrální stoj. Obě kyčle řídí ovladač s vlastnostmi **Kyčel °** v rozsahu 0–60 a **Rozpad** v rozsahu 0–1. Rozpad slouží k identifikaci dílů. Montážní pořadí a servisní kroky jsou v manuálu. Stav 11. 12. 2026.
 
-[Matice 104 fyzických kusů](../../../cast_study/kycel-p001/0.2.0/matice.md) · [Srovnání s kolenem](../../../cast_study/kycel-p001/0.2.0/srovnani.md) · [Studie, měření a reprodukce](../../../cast_study/kycel-p001/0.2.0/README.md) · [Předchozí montáž](../0.1.0/README.md).
-[Které drobné díly vidíš v rozpadu a kam se montují](../../../cast_study/kycel-p001/0.2.0/drobne-dily.md) · [Označený detail ve složeném stavu i v rozpadu](../../../cast_study/kycel-p001/0.2.0/drobne-dily-rozpad-a-slozeno.png).
+[Matice 104 fyzických kusů](../../../case_study/kycel-p001/0.2.0/matice.md) · [Srovnání s kolenem](../../../case_study/kycel-p001/0.2.0/srovnani.md) · [Studie, měření a reprodukce](../../../case_study/kycel-p001/0.2.0/README.md) · [Předchozí montáž](../0.1.0/README.md).
+[Které drobné díly vidíš v rozpadu a kam se montují](../../../case_study/kycel-p001/0.2.0/drobne-dily.md) · [Označený detail ve složeném stavu i v rozpadu](../../../case_study/kycel-p001/0.2.0/drobne-dily-rozpad-a-slozeno.png).

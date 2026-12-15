@@ -12,4 +12,4 @@ X podél šroubu, nula v čele zápustné hlavy. Podle S08 od hrotu po čelo hla
 
 ocel, požadovaná třída 10.9, předpokládaná hustota 7.85 g/cm³ a hmotnost 1.36 g podle uzavřené sítě. Ocelový spoj umožňuje opakovanou demontáž. Doložit výrobní třídu, povrch a kompatibilitu se závitovým protikusem. Porovnat nakupovaný zápustný M4×12 10.9 podle rozměrového listu a zkouškou sedla ve 003. Jednotné ID pro obě polohy i obě nohy.
 
-Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../cast_study/patni-misky-eu47/0.8.0/README.md).
+Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../case_study/patni-misky-eu47/0.8.0/README.md).

@@ -10,7 +10,7 @@ Hladká strana směřuje k noze. Čtyři šrouby M2 spojují vnější destičku
 
 **Materiál a postup.** EN AW-6082-T6, studie materiálu. Tvarově obráběný zkušební díl se zaoblením u pásu. Zvolit povrch a rozhraní závitů až po ověření měkkých částí. 2,57 cm³ × 2,70 g/cm³ = **6,93 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: FIT bérec | podkolenní | hladká přítlačná destička. Tvary a umístění přebírá [studie holeně](../../../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: FIT bérec | podkolenní | hladká přítlačná destička. Tvary a umístění přebírá [studie holeně](../../../../../../case_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART018](../../../../../018_textilni-pas-bercove-manzety/README.md) · [ART021](../../../../../021_vnejsi-pritlacna-desticka-s-pripojem/README.md) · [ART022](../../../../../022_sroub-pritlacnych-desticek-m2/README.md).
 

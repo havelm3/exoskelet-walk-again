@@ -1,6 +1,6 @@
 # Zkouška · ART008 · Nízká matice kotníku M6 · společná pro obě nohy
 
-Plán pro vzorek 0.1.0; zkouška ani výpočet únosnosti zatím neproběhly. Zdroj konfigurace je [zdrojová studie 0.8.0](../../cast_study/patni-misky-eu47/0.8.0/README.md). Osoba P001 má 116 kg; skutečná síla v daném spoji závisí na fázi kroku, dynamice a rozložení sil mezi chodidlo a skelet.
+Plán pro vzorek 0.1.0; zkouška ani výpočet únosnosti zatím neproběhly. Zdroj konfigurace je [zdrojová studie 0.8.0](../../case_study/patni-misky-eu47/0.8.0/README.md). Osoba P001 má 116 kg; skutečná síla v daném spoji závisí na fázi kroku, dynamice a rozložení sil mezi chodidlo a skelet.
 
 1. Na stolici bez člověka změřit počáteční rozměry, vůli, skutečné usazení a stav povrchů. Zaznamenat materiál, povrch a případné předpětí.
 2. Změřit záběr po odečtení náběhu závitu, axiální vůli, uvolňovací moment a stabilitu při opakovaném otáčení.

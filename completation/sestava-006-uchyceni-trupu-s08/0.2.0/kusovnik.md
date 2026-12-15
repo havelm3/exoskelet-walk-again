@@ -111,4 +111,4 @@
 
 Hmotnost a cena úplné sestavy jsou otevřené. [Předchozí soupis](../0.1.0/kusovnik.md) měl jen dílčí materiálový odhad. Upravené spojovací pozice a výrobní ceny se musí přepočítat po výběru materiálů.
 
-[composer.json](composer.json) · [Matice všech fyzických míst](../../../cast_study/uchyceni-trupu/0.2.0/matice.md).
+[composer.json](composer.json) · [Matice všech fyzických míst](../../../case_study/uchyceni-trupu/0.2.0/matice.md).

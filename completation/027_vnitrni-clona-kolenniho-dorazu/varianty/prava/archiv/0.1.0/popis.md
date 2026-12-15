@@ -10,7 +10,7 @@ Tělová clona zakrývá dráhu dorazu. Dvě sedla Ø4,7 a otvory Ø2,7 pro šro
 
 **Materiál a postup.** PA12, návrhový materiál vzorku. Tvarová maketa pro kontrolu pohybu, případně SLS PA12. Definitivní technologii spojení, tloušťku a houževnatost ověřit na nárazovém vzorku. 30,90 cm³ × 1,01 g/cm³ = **31,21 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | vnitřní clona. Tvary a umístění přebírá [studie holeně](../../../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/vnitrni_kryty.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Koleno P | vnitřní clona. Tvary a umístění přebírá [studie holeně](../../../../../../case_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/vnitrni_kryty.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART028](../../../../../028_kotevni-patka-vnitrni-clony/README.md) · [ART029](../../../../../029_lepici-film-kotevni-patky/README.md) · [ART030](../../../../../030_sroub-kotevni-patky-clony-m2-5/README.md) · [ART031](../../../../../031_mekky-lem-celni-clony/README.md) · [ART032](../../../../../032_rotujici-prekryv-kolena/README.md).
 

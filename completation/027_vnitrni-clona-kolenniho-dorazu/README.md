@@ -1,6 +1,6 @@
 # ART027 · Vnitřní clona kolenního dorazu
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Dvě M2,5 v patkách drží pevnou clonu. Šest slepých podříznutých lůžek vede a zachycuje pružný lem 031.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Dvě M2,5 v patkách drží pevnou clonu. Šest slepých podříznutých lůžek vede a zachycuje pružný lem 031.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

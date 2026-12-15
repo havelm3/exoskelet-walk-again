@@ -110,4 +110,4 @@
 
 **Dílčí modelová hmotnost 1083,49 g pro 54 z 145 pozic.** Ostatní hmotnosti jsou otevřené. Odhad předpokládá hustoty uvedené v kartách, bez svařovacích přídavků, kování, dokončení a budoucích změn. Celková hmotnost, nákupní ceny a cena zakázkových dílů jsou otevřené. Finální dodavatelská nabídka zatím nebyla zadána.
 
-[Strojový kusovník](composer.json) · [Každá pozice](../../../cast_study/uchyceni-trupu/0.1.0/pozice.json).
+[Strojový kusovník](composer.json) · [Každá pozice](../../../case_study/uchyceni-trupu/0.1.0/pozice.json).

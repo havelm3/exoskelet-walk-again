@@ -4,7 +4,7 @@ from pathlib import Path
 import bpy,bmesh,numpy as np
 from mathutils import Vector
 OUT=Path(__file__).resolve().parent
-ROOT=OUT.parents[1];STUDY=ROOT/"cast_study/patni-misky-eu47"
+ROOT=OUT.parents[1];STUDY=ROOT/"case_study/patni-misky-eu47"
 SOURCE=STUDY/"0.2.0/patni-misky-eu47.blend";FIT=STUDY/"0.6.0/pruchod-oznacenou-stenou.blend"
 MAIN=ROOT/"design/hlavni-model/osazena-strana.blend"
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest().upper()

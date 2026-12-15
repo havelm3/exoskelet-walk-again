@@ -39,6 +39,6 @@ Obě kolena mají 90 fyzických kusů, 45 na stranu. Ložisko 023 se počítá j
 | 044 · Film vnější patky | konec-a-leva | 0.2.0 | 0 | 1 | 1 | otevřená | [karta](../../044_film-vnejsi-patky/varianty/konec-a-leva/popis.md) · [výkres](../../044_film-vnejsi-patky/varianty/konec-a-leva/vykres.pdf) |
 | 044 · Film vnější patky | konec-b-leva | 0.2.0 | 0 | 1 | 1 | otevřená | [karta](../../044_film-vnejsi-patky/varianty/konec-b-leva/popis.md) · [výkres](../../044_film-vnejsi-patky/varianty/konec-b-leva/vykres.pdf) |
 
-Známé položky ze zaokrouhlených kusových hmotností dávají 2877,83 g. Dalších 22 kusů má otevřenou hmotnost. Detail vstupních cen má [předchozí cenový soupis](../../../cast_study/holen-p001/0.4.0/kusovnik.md).
+Známé položky ze zaokrouhlených kusových hmotností dávají 2877,83 g. Dalších 22 kusů má otevřenou hmotnost. Detail vstupních cen má [předchozí cenový soupis](../../../case_study/holen-p001/0.4.0/kusovnik.md).
 
 Mimo součet jsou dva stehenní protikusy REF a po dvou ART005, ART011 a ART012. Přesné modely obsahuje [composer.json](composer.json).

@@ -1,6 +1,6 @@
 # ART034 · Zadní kapsa dorazu
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Jednodílná kapsa s vratným lemem, dvěma přepážkami, spojkami, sedly a patkami. K čelisti je navržena na čtyřech lepicích plochách. Náraz se přenáší přes souvislý materiál a lepidlo do čelisti.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Jednodílná kapsa s vratným lemem, dvěma přepážkami, spojkami, sedly a patkami. K čelisti je navržena na čtyřech lepicích plochách. Náraz se přenáší přes souvislý materiál a lepidlo do čelisti.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

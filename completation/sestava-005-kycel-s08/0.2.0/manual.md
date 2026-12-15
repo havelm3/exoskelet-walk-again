@@ -11,5 +11,5 @@ Pro rozměrovou kontrolu na stolici podepři pánev a stehno nezávisle. Na X+ j
 
 Pro demontáž podepři oba nosné členy. Vyjmi 030 a sejmi 048 s 031 směrem k tělu. Po zpřístupnění vnitřních M5 odeber stehno, potom vnější M5 a ložisko. Přístup k 026 se tím otevře. Pro sejmutí zadní komory odděl obětované filmy a vyjmi také kotevní patky s filmy. Komora vychází axiálně směrem k tělu. Příložku při vyjímání čtyř 047 přidrž. Před opětovnou montáží použij nové filmy. Přiložení filmu bez kvalifikovaného lepení nezaručuje držení.
 
-[Kusovník](kusovnik.md) · [Blender](sestava.blend) · [Rozpad](rozpad.png) · [PDF](manual.pdf) · [Matice všech umístění](../../../cast_study/kycel-p001/0.2.0/matice.md).
+[Kusovník](kusovnik.md) · [Blender](sestava.blend) · [Rozpad](rozpad.png) · [PDF](manual.pdf) · [Matice všech umístění](../../../case_study/kycel-p001/0.2.0/matice.md).
 

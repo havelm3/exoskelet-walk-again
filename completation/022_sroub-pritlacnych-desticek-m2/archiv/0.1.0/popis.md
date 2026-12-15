@@ -10,7 +10,7 @@ Ve zdroji je plný dřík Ø1,88 a hlava Ø3,70, pouze obálka pohonu a závitu.
 
 **Materiál a postup.** Ocel, třída a ochrana otevřené. Podle hotového rozhraní porovnat sériový šroub s měřeným vzorkem, případně nechat zhotovit z jednoho kusu. Závit a tolerance určit před zařazením do objednávky. 0,03 cm³ × 7,85 g/cm³ = **0,25 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: FIT bérec | lýtková | šroub M2 -39 -15.3. Tvary a umístění přebírá [studie holeně](../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: FIT bérec | lýtková | šroub M2 -39 -15.3. Tvary a umístění přebírá [studie holeně](../../../../case_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART020](../../../020_hladka-vnitrni-pritlacna-desticka/README.md) · [ART021](../../../021_vnejsi-pritlacna-desticka-s-pripojem/README.md).
 

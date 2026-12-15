@@ -1,6 +1,6 @@
 # ART020 · Hladká vnitřní přítlačná destička
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Čtyři závitové nálitky Ø3,28 s pilotem Ø1,60 pro M2. Vodicí kolík Ø3 prochází pásem a končí v slepé kapse 021. Dosedací plocha k noze je hladká.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Čtyři závitové nálitky Ø3,28 s pilotem Ø1,60 pro M2. Vodicí kolík Ø3 prochází pásem a končí v slepé kapse 021. Dosedací plocha k noze je hladká.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

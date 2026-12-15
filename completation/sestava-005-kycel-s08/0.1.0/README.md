@@ -8,4 +8,4 @@ V Blenderu vyber **Ovládání | úhel a rozpad kyčle**. Vlastnost **Kyčel °*
 
 [Nový nosič ART045](../../045_nosny-pripoj-kycle-k-panvi/README.md) · [Příložka ART046](../../046_zavitova-prilozka-panevniho-pripoje/README.md) · [Boční šroub ART047](../../047_sroub-pripoje-panevniho-oblouku-m4/README.md) · [Čelní clona ART048](../../048_celni-clona-kycelniho-dorazu/README.md) · [Jednodílná kyčelní kapsa ART034](../../034_zadni-kapsa-dorazu/varianty/kycel-60/popis.md).
 
-Ověřeno na uloženém modelu 11. 12. 2026. Digitální kontrola zahrnuje 48 montážních poloh M4/M5, rozpad a 13 úhlů kyčle. Hladké otvory v příložce ART046 vyžadují rozhodnutí o technologii závitu. Jednotlivé lepené a elastomerové spoje zůstávají zkušební. [Geometrie, výsledky a reprodukce](../../../cast_study/kycel-p001/0.1.0/README.md).
+Ověřeno na uloženém modelu 11. 12. 2026. Digitální kontrola zahrnuje 48 montážních poloh M4/M5, rozpad a 13 úhlů kyčle. Hladké otvory v příložce ART046 vyžadují rozhodnutí o technologii závitu. Jednotlivé lepené a elastomerové spoje zůstávají zkušební. [Geometrie, výsledky a reprodukce](../../../case_study/kycel-p001/0.1.0/README.md).

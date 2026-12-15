@@ -1,6 +1,6 @@
 # ART044 · Film vnější patky
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Vnější film na každém konci, přibližně 19 mm². Volná radiální strana je přizpůsobena vnějšímu povrchu obou pevných čelistí.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Vnější film na každém konci, přibližně 19 mm². Volná radiální strana je přizpůsobena vnějšímu povrchu obou pevných čelistí.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

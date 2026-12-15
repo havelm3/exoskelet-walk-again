@@ -10,6 +10,6 @@ Varianta **podkolenni-prava**, konstrukce **0.1.0**, pasivní osobní sestava P0
 
 **Materiál a postup.** EN AW-7075-T6. CNC z jednoho kusu s dokončením vrtání a závitů. Přesná dutina čelisti musí odpovídat profilu nosníku v dané výšce. 13,49 cm³ × 2,81 g/cm³ = **37,91 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: Pod kolenem | nosná čelist vnitřní. Tvary a umístění přebírá [studie holeně](../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../design/skripty/pasove_upinky.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: Pod kolenem | nosná čelist vnitřní. Tvary a umístění přebírá [studie holeně](../../../../case_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../design/skripty/pasove_upinky.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART013](../../../013_holenni-nosnik-s-kolennim-unasecem/README.md) · [ART015](../../../015_vnejsi-celist-objimky-berce/README.md) · [ART016](../../../016_sroub-delene-objimky-m4/README.md) · [ART017](../../../017_pripojny-sroub-desticky-m4/README.md) · [ART021](../../../021_vnejsi-pritlacna-desticka-s-pripojem/README.md).

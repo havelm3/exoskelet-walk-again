@@ -6,4 +6,4 @@ Varianta **kycel-prava**, revize 0.1.0, stav 11. 12. 2026. Souřadnice XYZ jsou 
 
 Rozměry obálky jsou 13,80 × 135,00 × 133,66 mm. Předpokládaný materiál je PA12, návrhový materiál vzorku. Modelový odhad hmotnosti činí 29,52 g při hustotě 1,01 g/cm³. Tvarová maketa pro kontrolu pohybu, případně SLS PA12. Definitivní technologii spojení, tloušťku a houževnatost ověřit na nárazovém vzorku.
 
-[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../../../sestava-005-kycel-s08/0.1.0/README.md) · [Zdrojová studie](../../../../cast_study/kycel-p001/0.1.0/README.md).
+[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Montážní kusovník](../../../sestava-005-kycel-s08/0.1.0/README.md) · [Zdrojová studie](../../../../case_study/kycel-p001/0.1.0/README.md).

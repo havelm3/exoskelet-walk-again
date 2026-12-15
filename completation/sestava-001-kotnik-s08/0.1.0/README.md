@@ -4,7 +4,7 @@
 
 **Zápustné šrouby ve vidlici.** V uložené montáži při `Rozpad = 0` jsou na každé ART003 dvě hlavy ART006 na rozteči 12,00 mm. Čelo hlavy je 0,44 mm pod ústím vlastní zápustky. Jmenovité kužely 90° se v osovém řezu překrývají přes poloměry 2,18–3,98 mm. Osm kontrolních paprsků na každou hlavu při pohledu zvenku v její ose jako první zachytilo šroub. V samostatném modelu vidlice jsou oba otvory záměrně volné. V protikusu ART002 jsou stále hladké dutiny Ø4,14 × 7,5 mm. Nosný vnitřní závit či vložka a skutečné dosednutí po výrobě vyžadují ověření. Kontrola 11. 12. 2026. [Čelní detail obou vidlic](detail-art006.png) · [Čtyři měřené pozice](kontrola-art006.json) · [Kontrola a vykreslení z původní montáže](detail-art006.py).
 
-[Otevřít montážní detail obou nohou v Blenderu](sestava-artiklu.blend) · [Nášlap ART002, pravý a levý](../../002_pevny-naslap/README.md) · [Studie celé nohy 0.8.0](../../../cast_study/patni-misky-eu47/0.8.0/README.md)
+[Otevřít montážní detail obou nohou v Blenderu](sestava-artiklu.blend) · [Nášlap ART002, pravý a levý](../../002_pevny-naslap/README.md) · [Studie celé nohy 0.8.0](../../../case_study/patni-misky-eu47/0.8.0/README.md)
 
 Konstrukční revize 0.1.0, výrobní revize 0.1.0.1, 11. 12. 2026. Od chodidla vede spoj z klíčované stojiny již vydaného ART002 přes dvoulícní vidlici 003, průběžný čep 007 a oko stavitelné lišty 004 k vodicímu pouzdru 005 na holeni. Každý šroub s vlastní imbusovou hlavou je jeden fyzický díl. Matice mají vlastní ID. Pravá noha odpovídá projektové značce X+, levá X−.
 

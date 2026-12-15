@@ -43,6 +43,6 @@
 
 Známý dílčí součet za pár činí přibližně **2988,61 g** s využitím zaokrouhlených hmotností převzatých položek. Pro 22 měkkých dílů a lepicích vrstev hmotnost zůstává otevřená. Původní čtyři patky byly nahrazeny šroubovanými patkami. Čtyři kruhové filmy 029 byly z obou kyčlí odebrány. Hmotnost malého množství zajišťovače závitů je mimo součet.
 
-Poslední uložený cenový podklad pro dvě ložiska uvádí 1 153,22 GBP bez DPH. Cena nových patek, závitování nosičů a hotové sestavy dosud nemá nabídku. [Cenový podklad z 11. 12. 2026](../../../cast_study/holen-p001/0.4.0/kusovnik.md).
+Poslední uložený cenový podklad pro dvě ložiska uvádí 1 153,22 GBP bez DPH. Cena nových patek, závitování nosičů a hotové sestavy dosud nemá nabídku. [Cenový podklad z 11. 12. 2026](../../../case_study/holen-p001/0.4.0/kusovnik.md).
 
-[Composer JSON](composer.json) · [Matice všech fyzických kusů](../../../cast_study/kycel-p001/0.3.0/matice.md).
+[Composer JSON](composer.json) · [Matice všech fyzických kusů](../../../case_study/kycel-p001/0.3.0/matice.md).

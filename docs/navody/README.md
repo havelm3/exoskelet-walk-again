@@ -44,4 +44,4 @@ Montážní stránka [ROBOTIS FR11-H101K](https://robotis.us/products/fr11-h101k
 
 [Zemic H3, datový list Rev10](https://www.zemiceurope.com/media/Documentation/H3_Datasheet.pdf#page=1) je dohledatelný online. Přímé stažení do projektu 9. 12. 2026 vrátilo HTTP 403. Alternativní server Zemic předložil nedůvěryhodný certifikát. Rozměry a typ snímače jsou zapsané v [poznámce ke stojanu](../pohony-75kg.md#předběžná-geometrie-stojanu).
 
-[Henkel LOCTITE 243, technický list](henkel-loctite-243-tds.pdf). Duben 2025, uloženo 11. 12. 2026 pro [vnější závit kyčelní patky ART028](../../cast_study/kycel-p001/0.3.0/README.md). [Originál výrobce](https://datasheets.tdx.henkel.com/LOCTITE-243-en_GL.pdf).
+[Henkel LOCTITE 243, technický list](henkel-loctite-243-tds.pdf). Duben 2025, uloženo 11. 12. 2026 pro [vnější závit kyčelní patky ART028](../../case_study/kycel-p001/0.3.0/README.md). [Originál výrobce](https://datasheets.tdx.henkel.com/LOCTITE-243-en_GL.pdf).

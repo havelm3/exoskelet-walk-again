@@ -32,4 +32,4 @@ Dva poddajné knoflíky každé 073 vkládat z tělové strany do slepých sedel
 
 Na přípravku změřit svěr, povolení, vytržení, trvalou deformaci, únavu a sílu sepnutí/odpojení. U švů, svarů, přechodů kov–polymer, západek spon a materiálu měkkých dílů doplnit konstrukční a výrobní předpisy. Rozměry vycházejí z figuríny 170 cm.
 
-[PDF](manual.pdf) · [Kusovník](kusovnik.md) · [Matice každé pozice](../../../cast_study/uchyceni-trupu/0.2.0/matice.md).
+[PDF](manual.pdf) · [Kusovník](kusovnik.md) · [Matice každé pozice](../../../case_study/uchyceni-trupu/0.2.0/matice.md).

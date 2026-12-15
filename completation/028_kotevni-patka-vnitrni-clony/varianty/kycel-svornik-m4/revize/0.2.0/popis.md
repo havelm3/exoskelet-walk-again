@@ -6,4 +6,4 @@ Vyrobit z jediného ocelového šestihranu. Soustružit svorník i přechod u ra
 
 Modelová obálka XYZ je 8,39 × 6,00 × 6,93 mm. Předpokládaný materiál Ocel, pracovní volba, hustota 7,85 g/cm³, odhad hmotnosti 1,12 g. Zhotovený díl vyžaduje rozměrovou, pevnostní a servisní zkoušku.
 
-[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Navazující montáž](../../../../../sestava-005-kycel-s08/0.3.0/README.md) · [Studie a měření](../../../../../../cast_study/kycel-p001/0.3.0/README.md).
+[Blender](model.blend) · [Kótovaný výkres](vykres.pdf) · [Poloha](umisteni.png) · [Zkouška](zatezovy-test.md) · [Navazující montáž](../../../../../sestava-005-kycel-s08/0.3.0/README.md) · [Studie a měření](../../../../../../case_study/kycel-p001/0.3.0/README.md).

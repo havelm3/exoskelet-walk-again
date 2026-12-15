@@ -10,7 +10,7 @@ Na rámové straně drží pás čtyřmi M2 a přenáší sílu přes dva příp
 
 **Materiál a postup.** EN AW-6082-T6, studie materiálu. Tvarově obráběný zkušební díl se zaoblením u pásu. Zvolit povrch a rozhraní závitů až po ověření měkkých částí. 7,46 cm³ × 2,70 g/cm³ = **20,14 g** při zvoleném materiálu.
 
-**Původ.** Zdrojová pozice v uloženém Blenderu: FIT X− | bérec | podkolenní | vnější destička s nosným přípojem. Tvary a umístění přebírá [studie holeně](../../../../../../cast_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
+**Původ.** Zdrojová pozice v uloženém Blenderu: FIT X− | bérec | podkolenní | vnější destička s nosným přípojem. Tvary a umístění přebírá [studie holeně](../../../../../../case_study/holen-p001/0.1.0/README.md). Dřívější definici profilu nebo montážních rozhraní obsahuje [zdroj projektu](../../../../../../design/skripty/manzety_fit.py). Konstrukce je posouzena v digitálním modelu. Pro uvolnění výroby doplnit funkční tolerance, reálné povrchy, uložení a zkoušku.
 
 **Sousední články.** [ART014](../../../../../014_vnitrni-celist-bercove-manzety/README.md) · [ART017](../../../../../017_pripojny-sroub-desticky-m4/README.md) · [ART018](../../../../../018_textilni-pas-bercove-manzety/README.md) · [ART020](../../../../../020_hladka-vnitrni-pritlacna-desticka/README.md) · [ART022](../../../../../022_sroub-pritlacnych-desticek-m2/README.md).
 

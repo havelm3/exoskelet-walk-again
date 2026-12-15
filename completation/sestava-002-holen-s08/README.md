@@ -6,13 +6,13 @@
 
 [Strojově čitelný kusovník](0.5.0/composer.json)
 
-[Montážní Blender 0.5.0](0.5.0/sestava.blend) · [Rozpad](0.5.0/rozpad.png) · [Matice upevnění](../../cast_study/holen-p001/0.5.0/matice.md) · [Rozdělení a ověření](../../cast_study/holen-p001/0.5.0/README.md).
+[Montážní Blender 0.5.0](0.5.0/sestava.blend) · [Rozpad](0.5.0/rozpad.png) · [Matice upevnění](../../case_study/holen-p001/0.5.0/matice.md) · [Rozdělení a ověření](../../case_study/holen-p001/0.5.0/README.md).
 
 **94 fyzických kusů pro obě nohy, 47 na každé straně.** Pravá X+ a levá X− jsou samostatné kolekce. Vybraný ovladač má vlastnosti `Rozpad` (0–1) a `Koleno °` (0–90). Výchozí poloha obou je nula.
 
 ART013 zůstává jediným vlastníkem nosníku. Otisky rozhraní u kotníku tvoří ART005, ART011 a ART012 ze [sestavy 001](../sestava-001-kotnik-s08/README.md). Na každé straně je vidět také výřez stehenního protikusu. Tyto čtyři reference na nohu jsou mimo součet. Každé ložisko IKO je jedna nakupovaná jednotka. Původní samostatné funkce ART035, 036, 039, 040 a 043 jsou součástí ART034.
 
-Manžety se na nosník připojují samostatně. [Podkolenní 003](../sestava-003-podkolenni-manzeta-s08/README.md) · [Lýtková 004](../sestava-004-lytkova-manzeta-s08/README.md) · [Úplný kusovník před rozdělením](../../cast_study/holen-p001/0.4.0/kusovnik.md).
+Manžety se na nosník připojují samostatně. [Podkolenní 003](../sestava-003-podkolenni-manzeta-s08/README.md) · [Lýtková 004](../sestava-004-lytkova-manzeta-s08/README.md) · [Úplný kusovník před rozdělením](../../case_study/holen-p001/0.4.0/kusovnik.md).
 
 ## Kusovník
 
@@ -61,4 +61,4 @@ Manžety se na nosník připojují samostatně. [Podkolenní 003](../sestava-003
 
 Dílčí součet známých kusových hmotností z původního katalogu je **2876,8 g**. Počet kusů s dosud neznámou hmotností je **26**. Převzaté ceny a podmínky dodavatele jsou datované 11. 12. 2026. Úplná cena zakázkových dílů čeká na poptávku.
 
-Dvě ložiska IKO mají katalogovou hmotnost 1 920 g dohromady. Dříve zjištěná cena obou je 1 153,22 GBP bez DPH. [Podklad a původní cenový soupis](../../cast_study/holen-p001/0.4.0/kusovnik.md).
+Dvě ložiska IKO mají katalogovou hmotnost 1 920 g dohromady. Dříve zjištěná cena obou je 1 153,22 GBP bez DPH. [Podklad a původní cenový soupis](../../case_study/holen-p001/0.4.0/kusovnik.md).

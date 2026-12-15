@@ -65,7 +65,7 @@ else:
         s.view_settings.view_transform="Standard";s.display.render_aa="8";s.render.resolution_percentage=100
         s.render.resolution_x=1200;s.render.resolution_y=621
         s.render.filepath=str(TMP/(tag+"-uchyt-"+str(int(detail))+".png"));bpy.ops.render.render(write_still=True)
-    art=ROOT/"cast_study/patni-misky-eu47";src=art/"0.2.0/patni-misky-eu47.blend";fit=art/"0.6.0/pruchod-oznacenou-stenou.blend"
+    art=ROOT/"case_study/patni-misky-eu47";src=art/"0.2.0/patni-misky-eu47.blend";fit=art/"0.6.0/pruchod-oznacenou-stenou.blend"
     assert sha(src)=="341AFA9C721EBC456BA333220CC0F9003D81B9ABA522F265E522693D765DFFED" and sha(fit)=="F82DEC745462FB323A8CA4E534352C1EA0BB4154DD08FBC8DBB6C23478885A7F"
     originals={}
     for ref in (src,fit):

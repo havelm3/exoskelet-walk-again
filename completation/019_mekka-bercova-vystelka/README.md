@@ -1,6 +1,6 @@
 # ART019 · Měkká bércová výstelka
 
-Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../cast_study/holen-p001/0.4.0/README.md). Dva integrální měkké knoflíky s krčkem Ø3,54 a hlavou Ø6,30 procházejí otvory Ø4,50 v pásu. Zabraňují vysunutí kolmo k pásu a pootočení výstelky.
+Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p001/0.4.0/README.md). Dva integrální měkké knoflíky s krčkem Ø3,54 a hlavou Ø6,30 procházejí otvory Ø4,50 v pásu. Zabraňují vysunutí kolmo k pásu a pootočení výstelky.
 
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|

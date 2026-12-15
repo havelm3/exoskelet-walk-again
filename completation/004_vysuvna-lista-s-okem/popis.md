@@ -12,4 +12,4 @@ Počátek v ose oka. Z po směru lišty, Y v šířce. Oko Ø8,20 v počátku Y/
 
 42CrMo4+QT, předpokládaná hustota 7.85 g/cm³ a hmotnost 81.17 g podle uzavřené sítě. Zušlechtěná ocel je návrhovou volbou pro činné plochy ve střihu, ohybu a otěru. Předepsat stav, tvrdost a povrch až po vyhodnocení vzorku. Vodní paprsek nebo frézování hrubého profilu v desce; přesná vrtání, vystružení oka, sražení hran, ochrana proti korozi.
 
-Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../cast_study/patni-misky-eu47/0.8.0/README.md).
+Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../case_study/patni-misky-eu47/0.8.0/README.md).

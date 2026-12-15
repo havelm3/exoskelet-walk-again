@@ -1,6 +1,6 @@
 # ART015 · plán ověření varianty lytkova-leva
 
-Revize 0.1.0. Vykonaná digitální kontrola rozměrů a pohybu je uvedená ve [výsledku měření](../../../../cast_study/holen-p001/0.1.0/overeni.json). Fyzická zkouška dosud neproběhla.
+Revize 0.1.0. Vykonaná digitální kontrola rozměrů a pohybu je uvedená ve [výsledku měření](../../../../case_study/holen-p001/0.1.0/overeni.json). Fyzická zkouška dosud neproběhla.
 
 1. Na nezávislém přípravku bez člověka osadit díl s jeho skutečným protikusem a předepsaným způsobem montáže. Předem zaznamenat rozměry, materiál, povrch a stav upevnění.
 2. Změřit skluz po nosníku, rozevření čelisti po dotažení a po cyklech, místní otlačení nosníku a vytržení přípoje desky.

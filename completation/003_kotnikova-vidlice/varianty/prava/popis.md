@@ -12,4 +12,4 @@ Počátek ve středu čepu. Z vzhůru, Y dozadu. Čep Ø8: průchozí vrtání �
 
 EN AW-7075-T6, předpokládaná hustota 2.81 g/cm³ a hmotnost 26.33 g podle uzavřené sítě. Hliníková slitina omezuje hmotnost obráběného tělesa. Otlačení v dírách, odolnost povrchu a galvanický kontakt s ocelí vyžadují zkoušku. CNC frézování z jednoho bloku, obrábění lícnic v jednom upnutí, dokončení vrtání a kontrola klíče.
 
-Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../../../cast_study/patni-misky-eu47/0.8.0/README.md).
+Model používá jmenovité rozměry. Pro závitové díly označuje hladký Ø závitovou obálku, k výrobě platí závitový předpis. Skutečné tolerance, životnost a mechanickou bezpečnost je nutné ověřit. Snímek ukazuje detail samostatné rozpadové sestavy. Podklady pro polohu a návazné díly obsahuje [zdrojová studie 0.8.0](../../../../case_study/patni-misky-eu47/0.8.0/README.md).
