@@ -4,11 +4,13 @@
 
 Dnes konfigurátor tvoří katalog dílů, modely v Blenderu, verzované studie a postup pro sestavení kusovníku podle vstupního profilu. Při změně dílu lze dohledat jeho přesnou variantu, výkres, výrobní podklady a důvod, proč se do sestavy vybral.
 
-![Holeň, podkolenní manžeta a lýtková manžeta jako samostatné sestavy](case_study/holen-p001/0.5.0/prehled.png)
+![Aktuální stehenní a holenní nosníky P001 s osmi tuhými úchyty budoucích manžet](completation/sestava-007-nosniky-a-uchyty-manzet-p001-s08/0.1.0/umisteni.png)
 
 ## Stav projektu
 
-Máme oboustranný CAD model, samostatné konstrukční studie a první katalog mechanických dílů. V Blenderu ověřujeme pohyb, vůle a montáž. Nosnost, chování při výpadku napájení a bezpečnost použití na člověku dosud nejsou ověřené. Výkresy slouží pro návrh a výrobu zkušebních dílů.
+Aktuální osobní konfigurace P001 0.8.0 používá nosníky s mělkým obloukem bez lokální S-vlny, osm tuhých úchytů budoucích manžet a přímé kotvy bederního pásu nad kyčlemi. Katalogový audit přiřazuje všech 528 sítí modelu ke 343 fyzickým kusům. V Blenderu ověřujeme pohyb, vůle, kolize a montáž. Nosnost, chování při výpadku napájení a bezpečnost použití na člověku dosud nejsou ověřené. Výkresy slouží pro návrh a výrobu zkušebních dílů.
+
+![Přímé kyčelní kotvy s obloukovým vedením bederního pásu](completation/sestava-008-prime-bederni-kotvy-p001-s08/0.1.0/umisteni.png)
 
 ## Hledáme spolupracovníky
 
