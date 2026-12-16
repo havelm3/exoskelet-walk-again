@@ -1,6 +1,167 @@
 {
   "schema_version": 1,
   "article_id": "017",
-  "compatible_with": [],
+  "compatible_with": [
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "horni-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "horni-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "horni-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "horni-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "dolni-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "dolni-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "dolni-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "dolni-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "podkolenni-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "podkolenni-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "podkolenni-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "podkolenni-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "lytkova-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "lytkova-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "096",
+      "target_variant": "lytkova-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Svislý přípojný šroub ramena.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    },
+    {
+      "variant": "p001-c-15-73",
+      "version": "0.1.0",
+      "article_id": "098",
+      "target_variant": "lytkova-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vyvlečení odnímatelné kazety po vytažení obou M4.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/nosne-casti-p001/0.1.0/README.md"
+    }
+  ],
   "dependencies": []
 }

@@ -5,3 +5,8 @@ Aktuální konstrukce 0.2.0 pro [audit montáže 0.4.0](../../case_study/holen-p
 | Varianta | Ks v obou nohách | Podklady |
 |---|---:|---|
 | spolecna | 16 | [Blender](model.blend) · [PDF](vykres.pdf) · [karta](popis.md) · [poloha](umisteni.png) |
+
+<!-- P001-LIFECYCLE -->
+### Životní cyklus variant P001
+
+[Varianty vyřazené pro aktuální P001, původní použití a náhrady](status-p001.json). Rozhodnutí 16. 12. 2026.

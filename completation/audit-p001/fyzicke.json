@@ -1,0 +1,6777 @@
+{
+  "datum": "2026-12-16",
+  "zdroje": {
+    "hip": {
+      "cesta": "product/michal-havelec-0.1.0/sestava.blend",
+      "sha256": "707d02bb94b050f2eaa226838be7844fe03d6d70b5147871d11110cfb81172ae"
+    },
+    "knee": {
+      "cesta": "case_study/patni-misky-eu47/0.8.0/prima-holen-p001.blend",
+      "sha256": "020ff3e2837a8b06e59d93da7d275e117e60ac356ad4ee3d242389673412c685"
+    },
+    "torso": {
+      "cesta": "design/hlavni-model/osazena-strana.blend",
+      "sha256": "e75333a885a45a74022a6976522a6e361b3b9f1c76cc518a3c48954f5a842de6"
+    }
+  },
+  "fyzicke_pozice": {
+    "P001": {
+      "objekty": [
+        "Kyčel IKO | IKO pevný vnější kroužek",
+        "Kyčel IKO | IKO otočný vnitřní kroužek",
+        "Kyčel IKO | váleček schematicky 01",
+        "Kyčel IKO | váleček schematicky 02",
+        "Kyčel IKO | váleček schematicky 03",
+        "Kyčel IKO | váleček schematicky 04",
+        "Kyčel IKO | váleček schematicky 05",
+        "Kyčel IKO | váleček schematicky 06",
+        "Kyčel IKO | váleček schematicky 07",
+        "Kyčel IKO | váleček schematicky 08",
+        "Kyčel IKO | váleček schematicky 09",
+        "Kyčel IKO | váleček schematicky 10",
+        "Kyčel IKO | váleček schematicky 11",
+        "Kyčel IKO | váleček schematicky 12",
+        "Kyčel IKO | váleček schematicky 13",
+        "Kyčel IKO | váleček schematicky 14",
+        "Kyčel IKO | váleček schematicky 15",
+        "Kyčel IKO | váleček schematicky 16",
+        "Kyčel IKO | váleček schematicky 17",
+        "Kyčel IKO | váleček schematicky 18",
+        "Kyčel IKO | váleček schematicky 19",
+        "Kyčel IKO | váleček schematicky 20",
+        "Kyčel IKO | váleček schematicky 21",
+        "Kyčel IKO | váleček schematicky 22",
+        "Kyčel IKO | váleček schematicky 23",
+        "Kyčel IKO | váleček schematicky 24",
+        "Kyčel IKO | váleček schematicky 25",
+        "Kyčel IKO | váleček schematicky 26",
+        "Kyčel IKO | váleček schematicky 27",
+        "Kyčel IKO | váleček schematicky 28",
+        "Kyčel IKO | váleček schematicky 29",
+        "Kyčel IKO | váleček schematicky 30",
+        "Kyčel IKO | váleček schematicky 31",
+        "Kyčel IKO | váleček schematicky 32"
+      ],
+      "obalky_mm": [
+        15.0,
+        120.0,
+        120.0
+      ],
+      "vrcholy": 4256,
+      "plocha_mm2": 38355.64,
+      "shodny_reprezentant": "P001",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        15.0,
+        120.0,
+        120.0
+      ]
+    },
+    "P002": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | IKO pevný vnější kroužek",
+        "FIT X− | Kyčel IKO | IKO otočný vnitřní kroužek",
+        "FIT X− | Kyčel IKO | váleček schematicky 01",
+        "FIT X− | Kyčel IKO | váleček schematicky 02",
+        "FIT X− | Kyčel IKO | váleček schematicky 03",
+        "FIT X− | Kyčel IKO | váleček schematicky 04",
+        "FIT X− | Kyčel IKO | váleček schematicky 05",
+        "FIT X− | Kyčel IKO | váleček schematicky 06",
+        "FIT X− | Kyčel IKO | váleček schematicky 07",
+        "FIT X− | Kyčel IKO | váleček schematicky 08",
+        "FIT X− | Kyčel IKO | váleček schematicky 09",
+        "FIT X− | Kyčel IKO | váleček schematicky 10",
+        "FIT X− | Kyčel IKO | váleček schematicky 11",
+        "FIT X− | Kyčel IKO | váleček schematicky 12",
+        "FIT X− | Kyčel IKO | váleček schematicky 13",
+        "FIT X− | Kyčel IKO | váleček schematicky 14",
+        "FIT X− | Kyčel IKO | váleček schematicky 15",
+        "FIT X− | Kyčel IKO | váleček schematicky 16",
+        "FIT X− | Kyčel IKO | váleček schematicky 17",
+        "FIT X− | Kyčel IKO | váleček schematicky 18",
+        "FIT X− | Kyčel IKO | váleček schematicky 19",
+        "FIT X− | Kyčel IKO | váleček schematicky 20",
+        "FIT X− | Kyčel IKO | váleček schematicky 21",
+        "FIT X− | Kyčel IKO | váleček schematicky 22",
+        "FIT X− | Kyčel IKO | váleček schematicky 23",
+        "FIT X− | Kyčel IKO | váleček schematicky 24",
+        "FIT X− | Kyčel IKO | váleček schematicky 25",
+        "FIT X− | Kyčel IKO | váleček schematicky 26",
+        "FIT X− | Kyčel IKO | váleček schematicky 27",
+        "FIT X− | Kyčel IKO | váleček schematicky 28",
+        "FIT X− | Kyčel IKO | váleček schematicky 29",
+        "FIT X− | Kyčel IKO | váleček schematicky 30",
+        "FIT X− | Kyčel IKO | váleček schematicky 31",
+        "FIT X− | Kyčel IKO | váleček schematicky 32"
+      ],
+      "obalky_mm": [
+        15.0,
+        120.0,
+        120.0
+      ],
+      "vrcholy": 4256,
+      "plocha_mm2": 38355.668,
+      "shodny_reprezentant": "P001",
+      "odchylka_od_reprezentanta_mm": 0.003371,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        15.0,
+        120.0,
+        120.0
+      ]
+    },
+    "P003": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P004": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 8.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P005": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.835,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 6.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P006": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 8.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P007": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 6e-06,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P008": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 8.6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P009": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.835,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 6.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P010": {
+      "objekty": [
+        "Kyčel IKO | unášeč M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 8.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P011": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P012": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 9.6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P013": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 0.00385,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P014": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 9.6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P015": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 1e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P016": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 0.000109,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P017": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 6.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P018": {
+      "objekty": [
+        "Kyčel IKO | vnější kroužek M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 0.000109,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P019": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 5.4e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P020": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 7.6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P021": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.835,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 6.4e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P022": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 7.2e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P023": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 5.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P024": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 7.6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P025": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.835,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 6.4e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P026": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | unášeč M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P003",
+      "odchylka_od_reprezentanta_mm": 7.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.4999
+      ]
+    },
+    "P027": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P028": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 9.1e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P029": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.835,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 6.4e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P030": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.835,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 8e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P031": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 9.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P032": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 0.000102,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P033": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 9.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P034": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | vnější kroužek M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P011",
+      "odchylka_od_reprezentanta_mm": 7.4e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P035": {
+      "objekty": [
+        "Kyčel X+ | vnější pasivní víko"
+      ],
+      "obalky_mm": [
+        5.0,
+        103.0,
+        103.0
+      ],
+      "vrcholy": 704,
+      "plocha_mm2": 18548.372,
+      "shodny_reprezentant": "P035",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        103.0,
+        103.0
+      ]
+    },
+    "P036": {
+      "objekty": [
+        "Kyčel X− | vnější pasivní víko"
+      ],
+      "obalky_mm": [
+        5.0,
+        103.0,
+        103.0
+      ],
+      "vrcholy": 704,
+      "plocha_mm2": 18548.372,
+      "shodny_reprezentant": "P035",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        103.0,
+        103.0
+      ]
+    },
+    "P037": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 1"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P038": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 2"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 9.6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P039": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 3"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 9.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P040": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 4"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 9.6e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P041": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 5"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 7e-06,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P042": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 6"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 0.000102,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ]
+    },
+    "P043": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 7"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.216,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 0.000106,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P044": {
+      "objekty": [
+        "Kyčel IKO | hlava M4 pro pasivní víko 8"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 0.000102,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ]
+    },
+    "P045": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 1"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P046": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 2"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 9e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P047": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 3"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6.7e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P048": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 4"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 8.7e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P049": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 5"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 4.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P050": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 6"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6.8e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ]
+    },
+    "P051": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 7"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P052": {
+      "objekty": [
+        "FIT X− | Kyčel IKO | hlava M4 pro pasivní víko 8"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 7.2e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0001
+      ]
+    },
+    "P053": {
+      "objekty": [
+        "Kyčel P | vnitřní clona"
+      ],
+      "obalky_mm": [
+        13.8,
+        135.0,
+        133.6585
+      ],
+      "vrcholy": 8128,
+      "plocha_mm2": 30215.016,
+      "shodny_reprezentant": "P053",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        13.8,
+        135.0,
+        133.6585
+      ]
+    },
+    "P054": {
+      "objekty": [
+        "Kyčel L | vnitřní clona"
+      ],
+      "obalky_mm": [
+        13.8,
+        135.0,
+        133.6585
+      ],
+      "vrcholy": 8128,
+      "plocha_mm2": 30215.009,
+      "shodny_reprezentant": "P054",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        13.8,
+        135.0,
+        133.6585
+      ]
+    },
+    "P055": {
+      "objekty": [
+        "Kyčel P | patka závitové vložky"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.715,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        7.0
+      ]
+    },
+    "P056": {
+      "objekty": [
+        "Kyčel P | patka závitové vložky.001"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.714,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 7.7e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        7.0
+      ]
+    },
+    "P057": {
+      "objekty": [
+        "Kyčel L | patka závitové vložky"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.715,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 9.1e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        7.0
+      ]
+    },
+    "P058": {
+      "objekty": [
+        "Kyčel L | patka závitové vložky.001"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.714,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 8.1e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        7.0
+      ]
+    },
+    "P059": {
+      "objekty": [
+        "Kyčel P | lepicí film patky"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.965,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        7.0
+      ]
+    },
+    "P060": {
+      "objekty": [
+        "Kyčel P | lepicí film patky.001"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.964,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 7.9e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        7.0
+      ]
+    },
+    "P061": {
+      "objekty": [
+        "Kyčel L | lepicí film patky"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.965,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 6e-06,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        7.0
+      ]
+    },
+    "P062": {
+      "objekty": [
+        "Kyčel L | lepicí film patky.001"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.964,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 7.7e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        7.0
+      ]
+    },
+    "P063": {
+      "objekty": [
+        "Kyčel P | zapuštěná hlava",
+        "Kyčel P | dřík M2.5"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.823,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P064": {
+      "objekty": [
+        "Kyčel P | zapuštěná hlava.001",
+        "Kyčel P | dřík M2.001"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.824,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 9.8e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P065": {
+      "objekty": [
+        "Kyčel L | zapuštěná hlava",
+        "Kyčel L | dřík M2.5"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.823,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 6.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P066": {
+      "objekty": [
+        "Kyčel L | zapuštěná hlava.001",
+        "Kyčel L | dřík M2.001"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.823,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 6.8e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P067": {
+      "objekty": [
+        "Kyčel P | měkký lem čelní clony"
+      ],
+      "obalky_mm": [
+        2.78,
+        123.32,
+        123.32
+      ],
+      "vrcholy": 1280,
+      "plocha_mm2": 2634.581,
+      "shodny_reprezentant": "P067",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.78,
+        123.32,
+        123.32
+      ]
+    },
+    "P068": {
+      "objekty": [
+        "Kyčel L | měkký lem čelní clony"
+      ],
+      "obalky_mm": [
+        2.78,
+        123.32,
+        123.32
+      ],
+      "vrcholy": 1280,
+      "plocha_mm2": 2634.561,
+      "shodny_reprezentant": "P067",
+      "odchylka_od_reprezentanta_mm": 8.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.78,
+        123.32,
+        123.32
+      ]
+    },
+    "P069": {
+      "objekty": [
+        "Kyčel P | rotující překryv"
+      ],
+      "obalky_mm": [
+        1.0,
+        119.7,
+        119.6999
+      ],
+      "vrcholy": 960,
+      "plocha_mm2": 20247.036,
+      "shodny_reprezentant": "P069",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.0,
+        119.7,
+        119.6999
+      ]
+    },
+    "P070": {
+      "objekty": [
+        "Kyčel L | rotující překryv"
+      ],
+      "obalky_mm": [
+        1.0,
+        119.7,
+        119.6999
+      ],
+      "vrcholy": 960,
+      "plocha_mm2": 20247.043,
+      "shodny_reprezentant": "P069",
+      "odchylka_od_reprezentanta_mm": 7.1e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.0,
+        119.7,
+        119.6999
+      ]
+    },
+    "P071": {
+      "objekty": [
+        "Kyčel P | lepené sedlo překryvu"
+      ],
+      "obalky_mm": [
+        0.54,
+        52.0,
+        52.0
+      ],
+      "vrcholy": 640,
+      "plocha_mm2": 1635.619,
+      "shodny_reprezentant": "P071",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.54,
+        52.0,
+        52.0
+      ]
+    },
+    "P072": {
+      "objekty": [
+        "Kyčel L | lepené sedlo překryvu"
+      ],
+      "obalky_mm": [
+        0.54,
+        52.0,
+        52.0
+      ],
+      "vrcholy": 640,
+      "plocha_mm2": 1635.619,
+      "shodny_reprezentant": "P071",
+      "odchylka_od_reprezentanta_mm": 6.1e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.54,
+        52.0,
+        52.0
+      ]
+    },
+    "P073": {
+      "objekty": [
+        "Kyčel P | zadní kapsa",
+        "Kyčel P | vratný lem zadní kapsy",
+        "Kyčel P | přepážka zadní kapsy A",
+        "Kyčel P | spoj přepážky zadní kapsy A",
+        "Kyčel P | sedlo přepážky zadní kapsy A",
+        "Kyčel P | patka zadní kapsy A",
+        "Kyčel P | přepážka zadní kapsy B",
+        "Kyčel P | spoj přepážky zadní kapsy B",
+        "Kyčel P | sedlo přepážky zadní kapsy B",
+        "Kyčel P | patka zadní kapsy B"
+      ],
+      "obalky_mm": [
+        15.2,
+        61.4085,
+        88.171
+      ],
+      "vrcholy": 932,
+      "plocha_mm2": 6041.792,
+      "shodny_reprezentant": "P073",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        15.2,
+        61.4085,
+        88.171
+      ]
+    },
+    "P074": {
+      "objekty": [
+        "Kyčel L | zadní kapsa",
+        "Kyčel L | vratný lem zadní kapsy",
+        "Kyčel L | přepážka zadní kapsy A",
+        "Kyčel L | spoj přepážky zadní kapsy A",
+        "Kyčel L | sedlo přepážky zadní kapsy A",
+        "Kyčel L | patka zadní kapsy A",
+        "Kyčel L | přepážka zadní kapsy B",
+        "Kyčel L | spoj přepážky zadní kapsy B",
+        "Kyčel L | sedlo přepážky zadní kapsy B",
+        "Kyčel L | patka zadní kapsy B"
+      ],
+      "obalky_mm": [
+        15.2,
+        61.4085,
+        88.171
+      ],
+      "vrcholy": 932,
+      "plocha_mm2": 6041.787,
+      "shodny_reprezentant": "P073",
+      "odchylka_od_reprezentanta_mm": 0.000112,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        15.2,
+        61.4085,
+        88.171
+      ]
+    },
+    "P075": {
+      "objekty": [
+        "Kyčel P | stírací břit zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.0,
+        1.172,
+        0.8349
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.346,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        1.172,
+        0.8349
+      ]
+    },
+    "P076": {
+      "objekty": [
+        "Kyčel P | stírací břit zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.0,
+        0.5478,
+        1.1061
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.346,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 4.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        0.5478,
+        1.1061
+      ]
+    },
+    "P077": {
+      "objekty": [
+        "Kyčel L | stírací břit zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.0,
+        1.172,
+        0.8349
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.346,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 2.3e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        1.172,
+        0.8349
+      ]
+    },
+    "P078": {
+      "objekty": [
+        "Kyčel L | stírací břit zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.0,
+        0.5478,
+        1.1061
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.346,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 5.4e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        0.5478,
+        1.1061
+      ]
+    },
+    "P079": {
+      "objekty": [
+        "Kyčel P | těsnění zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.575,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ]
+    },
+    "P080": {
+      "objekty": [
+        "Kyčel P | těsnění zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.25,
+        8.6432,
+        0.8479
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.576,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 2.4e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        8.6432,
+        0.8479
+      ]
+    },
+    "P081": {
+      "objekty": [
+        "Kyčel L | těsnění zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.576,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 3.2e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ]
+    },
+    "P082": {
+      "objekty": [
+        "Kyčel L | těsnění zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.25,
+        8.6432,
+        0.8479
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.576,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 2.7e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        8.6432,
+        0.8479
+      ]
+    },
+    "P083": {
+      "objekty": [
+        "Kyčel P | vnitřní film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        6.65,
+        7.2957,
+        2.7048
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        7.2957,
+        2.7048
+      ]
+    },
+    "P084": {
+      "objekty": [
+        "Kyčel P | vnitřní film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        6.65,
+        1.1744,
+        7.6032
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 9.8e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        1.1744,
+        7.6032
+      ]
+    },
+    "P085": {
+      "objekty": [
+        "Kyčel L | vnitřní film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        6.65,
+        7.2957,
+        2.7048
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 2e-06,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        7.2957,
+        2.7048
+      ]
+    },
+    "P086": {
+      "objekty": [
+        "Kyčel L | vnitřní film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        6.65,
+        1.1744,
+        7.6033
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 5.9e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        1.1744,
+        7.6033
+      ]
+    },
+    "P087": {
+      "objekty": [
+        "Kyčel P | měkká pata zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.1,
+        2.9246,
+        8.2932
+      ],
+      "vrcholy": 52,
+      "plocha_mm2": 166.036,
+      "shodny_reprezentant": "P087",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.1,
+        2.9246,
+        8.2932
+      ]
+    },
+    "P088": {
+      "objekty": [
+        "Kyčel L | měkká pata zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.1,
+        2.9246,
+        8.2932
+      ],
+      "vrcholy": 52,
+      "plocha_mm2": 166.036,
+      "shodny_reprezentant": "P087",
+      "odchylka_od_reprezentanta_mm": 6.1e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.1,
+        2.9246,
+        8.2932
+      ]
+    },
+    "P089": {
+      "objekty": [
+        "Kyčel P | film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.75,
+        10.4829,
+        3.7173
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.109,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        10.4829,
+        3.7173
+      ]
+    },
+    "P090": {
+      "objekty": [
+        "Kyčel P | film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.75,
+        1.628,
+        10.9255
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.109,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 8.9e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        1.628,
+        10.9255
+      ]
+    },
+    "P091": {
+      "objekty": [
+        "Kyčel L | film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.75,
+        10.4829,
+        3.7173
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.109,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 1.5e-05,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        10.4829,
+        3.7173
+      ]
+    },
+    "P092": {
+      "objekty": [
+        "Kyčel L | film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.75,
+        1.628,
+        10.9255
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.108,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 0.000105,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        1.628,
+        10.9255
+      ]
+    },
+    "P093": {
+      "objekty": [
+        "FIT X+ | M4 dřík 25-923",
+        "FIT X+ | M4 hlava 25-923"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 132,
+      "plocha_mm2": 398.386,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P094": {
+      "objekty": [
+        "FIT X+ | M4 dřík 25-933",
+        "FIT X+ | M4 hlava 25-933"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 132,
+      "plocha_mm2": 398.389,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 0.00016,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P095": {
+      "objekty": [
+        "FIT X+ | M4 dřík 39-923",
+        "FIT X+ | M4 hlava 39-923"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 132,
+      "plocha_mm2": 398.386,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 4e-06,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P096": {
+      "objekty": [
+        "FIT X+ | M4 dřík 39-933",
+        "FIT X+ | M4 hlava 39-933"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 132,
+      "plocha_mm2": 398.389,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 0.00016,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P097": {
+      "objekty": [
+        "FIT X− | M4 dřík 25-923",
+        "FIT X− | M4 hlava 25-923"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 133,
+      "plocha_mm2": 398.387,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 0.00014,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P098": {
+      "objekty": [
+        "FIT X− | M4 dřík 25-933",
+        "FIT X− | M4 hlava 25-933"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 133,
+      "plocha_mm2": 398.39,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 0.000126,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P099": {
+      "objekty": [
+        "FIT X− | M4 dřík 39-923",
+        "FIT X− | M4 hlava 39-923"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 133,
+      "plocha_mm2": 398.387,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 0.00014,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P100": {
+      "objekty": [
+        "FIT X− | M4 dřík 39-933",
+        "FIT X− | M4 hlava 39-933"
+      ],
+      "obalky_mm": [
+        19.5,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 133,
+      "plocha_mm2": 398.39,
+      "shodny_reprezentant": "P093",
+      "odchylka_od_reprezentanta_mm": 0.000126,
+      "zdroj_puvodniho_vydani": "hip",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        19.5,
+        7.0,
+        7.0
+      ]
+    },
+    "P101": {
+      "objekty": [
+        "Koleno IKO | IKO pevný vnější kroužek",
+        "Koleno IKO | IKO otočný vnitřní kroužek",
+        "Koleno IKO | váleček schematicky 01",
+        "Koleno IKO | váleček schematicky 02",
+        "Koleno IKO | váleček schematicky 03",
+        "Koleno IKO | váleček schematicky 04",
+        "Koleno IKO | váleček schematicky 05",
+        "Koleno IKO | váleček schematicky 06",
+        "Koleno IKO | váleček schematicky 07",
+        "Koleno IKO | váleček schematicky 08",
+        "Koleno IKO | váleček schematicky 09",
+        "Koleno IKO | váleček schematicky 10",
+        "Koleno IKO | váleček schematicky 11",
+        "Koleno IKO | váleček schematicky 12",
+        "Koleno IKO | váleček schematicky 13",
+        "Koleno IKO | váleček schematicky 14",
+        "Koleno IKO | váleček schematicky 15",
+        "Koleno IKO | váleček schematicky 16",
+        "Koleno IKO | váleček schematicky 17",
+        "Koleno IKO | váleček schematicky 18",
+        "Koleno IKO | váleček schematicky 19",
+        "Koleno IKO | váleček schematicky 20",
+        "Koleno IKO | váleček schematicky 21",
+        "Koleno IKO | váleček schematicky 22",
+        "Koleno IKO | váleček schematicky 23",
+        "Koleno IKO | váleček schematicky 24",
+        "Koleno IKO | váleček schematicky 25",
+        "Koleno IKO | váleček schematicky 26",
+        "Koleno IKO | váleček schematicky 27",
+        "Koleno IKO | váleček schematicky 28",
+        "Koleno IKO | váleček schematicky 29",
+        "Koleno IKO | váleček schematicky 30",
+        "Koleno IKO | váleček schematicky 31",
+        "Koleno IKO | váleček schematicky 32"
+      ],
+      "obalky_mm": [
+        15.0,
+        120.0,
+        120.0
+      ],
+      "vrcholy": 4256,
+      "plocha_mm2": 38355.64,
+      "shodny_reprezentant": "P001",
+      "odchylka_od_reprezentanta_mm": 0.000103,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        15.0,
+        120.0,
+        120.0
+      ]
+    },
+    "P102": {
+      "objekty": [
+        "FIT X− | Koleno IKO | IKO pevný vnější kroužek",
+        "FIT X− | Koleno IKO | IKO otočný vnitřní kroužek",
+        "FIT X− | Koleno IKO | váleček schematicky 01",
+        "FIT X− | Koleno IKO | váleček schematicky 02",
+        "FIT X− | Koleno IKO | váleček schematicky 03",
+        "FIT X− | Koleno IKO | váleček schematicky 04",
+        "FIT X− | Koleno IKO | váleček schematicky 05",
+        "FIT X− | Koleno IKO | váleček schematicky 06",
+        "FIT X− | Koleno IKO | váleček schematicky 07",
+        "FIT X− | Koleno IKO | váleček schematicky 08",
+        "FIT X− | Koleno IKO | váleček schematicky 09",
+        "FIT X− | Koleno IKO | váleček schematicky 10",
+        "FIT X− | Koleno IKO | váleček schematicky 11",
+        "FIT X− | Koleno IKO | váleček schematicky 12",
+        "FIT X− | Koleno IKO | váleček schematicky 13",
+        "FIT X− | Koleno IKO | váleček schematicky 14",
+        "FIT X− | Koleno IKO | váleček schematicky 15",
+        "FIT X− | Koleno IKO | váleček schematicky 16",
+        "FIT X− | Koleno IKO | váleček schematicky 17",
+        "FIT X− | Koleno IKO | váleček schematicky 18",
+        "FIT X− | Koleno IKO | váleček schematicky 19",
+        "FIT X− | Koleno IKO | váleček schematicky 20",
+        "FIT X− | Koleno IKO | váleček schematicky 21",
+        "FIT X− | Koleno IKO | váleček schematicky 22",
+        "FIT X− | Koleno IKO | váleček schematicky 23",
+        "FIT X− | Koleno IKO | váleček schematicky 24",
+        "FIT X− | Koleno IKO | váleček schematicky 25",
+        "FIT X− | Koleno IKO | váleček schematicky 26",
+        "FIT X− | Koleno IKO | váleček schematicky 27",
+        "FIT X− | Koleno IKO | váleček schematicky 28",
+        "FIT X− | Koleno IKO | váleček schematicky 29",
+        "FIT X− | Koleno IKO | váleček schematicky 30",
+        "FIT X− | Koleno IKO | váleček schematicky 31",
+        "FIT X− | Koleno IKO | váleček schematicky 32"
+      ],
+      "obalky_mm": [
+        15.0,
+        120.0,
+        120.0
+      ],
+      "vrcholy": 4256,
+      "plocha_mm2": 38355.639,
+      "shodny_reprezentant": "P001",
+      "odchylka_od_reprezentanta_mm": 0.003394,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        15.0,
+        120.0,
+        120.0
+      ]
+    },
+    "P103": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P104": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 5.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P105": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 6.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P106": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 5.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P107": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 6e-06,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P108": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P109": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 3.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P110": {
+      "objekty": [
+        "Koleno IKO | unášeč M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P111": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 1.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P112": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P113": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P114": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P115": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 1.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P116": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 6.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P117": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5001
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 6.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5001
+      ]
+    },
+    "P118": {
+      "objekty": [
+        "Koleno IKO | vnější kroužek M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 6.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P119": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 2.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P120": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P121": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 6.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P122": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 3.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P123": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 3.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P124": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P125": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 3.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P126": {
+      "objekty": [
+        "FIT X− | Koleno IKO | unášeč M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P127": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 1"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P128": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 2"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 5.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P129": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 3"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 4.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P130": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 4"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 3.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P131": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 5"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 5.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P132": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 6"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 7.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P133": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 7"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5001
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 7.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5001
+      ]
+    },
+    "P134": {
+      "objekty": [
+        "FIT X− | Koleno IKO | vnější kroužek M5 8"
+      ],
+      "obalky_mm": [
+        5.0,
+        8.5,
+        8.5
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 281.834,
+      "shodny_reprezentant": "P103",
+      "odchylka_od_reprezentanta_mm": 6.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        8.5,
+        8.5
+      ]
+    },
+    "P135": {
+      "objekty": [
+        "Koleno X+ | vnější pasivní víko"
+      ],
+      "obalky_mm": [
+        5.0,
+        103.0,
+        103.0
+      ],
+      "vrcholy": 704,
+      "plocha_mm2": 18548.372,
+      "shodny_reprezentant": "P035",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        103.0,
+        103.0
+      ]
+    },
+    "P136": {
+      "objekty": [
+        "Koleno X− | vnější pasivní víko"
+      ],
+      "obalky_mm": [
+        5.0,
+        103.0,
+        103.0
+      ],
+      "vrcholy": 704,
+      "plocha_mm2": 18548.372,
+      "shodny_reprezentant": "P035",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.0,
+        103.0,
+        103.0
+      ]
+    },
+    "P137": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 1"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P138": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 2"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 4.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P139": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 3"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 0.000133,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P140": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 4"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 4.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P141": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 5"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P142": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 6"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P143": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 7"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 7.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P144": {
+      "objekty": [
+        "Koleno IKO | hlava M4 pro pasivní víko 8"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P145": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 1"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 3.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P146": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 2"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 6.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P147": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 3"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 4.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P148": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 4"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 4.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P149": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 5"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 7.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P150": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 6"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 4.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P151": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 7"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 4.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P152": {
+      "objekty": [
+        "FIT X− | Koleno IKO | hlava M4 pro pasivní víko 8"
+      ],
+      "obalky_mm": [
+        4.0,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 187.215,
+      "shodny_reprezentant": "P037",
+      "odchylka_od_reprezentanta_mm": 5.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.0,
+        7.0,
+        7.0
+      ]
+    },
+    "P153": {
+      "objekty": [
+        "Koleno P | vnitřní clona"
+      ],
+      "obalky_mm": [
+        13.8,
+        135.0,
+        133.6588
+      ],
+      "vrcholy": 10044,
+      "plocha_mm2": 31895.501,
+      "shodny_reprezentant": "P153",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        13.8,
+        135.0,
+        133.6588
+      ]
+    },
+    "P154": {
+      "objekty": [
+        "Koleno L | vnitřní clona"
+      ],
+      "obalky_mm": [
+        13.8,
+        135.0,
+        133.6588
+      ],
+      "vrcholy": 10044,
+      "plocha_mm2": 31895.502,
+      "shodny_reprezentant": "P154",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        13.8,
+        135.0,
+        133.6588
+      ]
+    },
+    "P155": {
+      "objekty": [
+        "Koleno P | patka závitové vložky"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        6.9999
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.713,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 0.0001,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        6.9999
+      ]
+    },
+    "P156": {
+      "objekty": [
+        "Koleno P | patka závitové vložky.001"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.714,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 8.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        7.0
+      ]
+    },
+    "P157": {
+      "objekty": [
+        "Koleno L | patka závitové vložky"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        6.9999
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.714,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 9.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        6.9999
+      ]
+    },
+    "P158": {
+      "objekty": [
+        "Koleno L | patka závitové vložky.001"
+      ],
+      "obalky_mm": [
+        3.15,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 112,
+      "plocha_mm2": 164.714,
+      "shodny_reprezentant": "P055",
+      "odchylka_od_reprezentanta_mm": 8.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        3.15,
+        7.0,
+        7.0
+      ]
+    },
+    "P159": {
+      "objekty": [
+        "Koleno P | lepicí film patky"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        6.9999
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.964,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 9.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        6.9999
+      ]
+    },
+    "P160": {
+      "objekty": [
+        "Koleno P | lepicí film patky.001"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.964,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 7.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        7.0
+      ]
+    },
+    "P161": {
+      "objekty": [
+        "Koleno L | lepicí film patky"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        6.9999
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.964,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 9.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        6.9999
+      ]
+    },
+    "P162": {
+      "objekty": [
+        "Koleno L | lepicí film patky.001"
+      ],
+      "obalky_mm": [
+        0.25,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 81.964,
+      "shodny_reprezentant": "P059",
+      "odchylka_od_reprezentanta_mm": 7.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.25,
+        7.0,
+        7.0
+      ]
+    },
+    "P163": {
+      "objekty": [
+        "Koleno P | zapuštěná hlava",
+        "Koleno P | dřík M2.5"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.823,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 6.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P164": {
+      "objekty": [
+        "Koleno P | zapuštěná hlava.001",
+        "Koleno P | dřík M2.001"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.823,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 6.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P165": {
+      "objekty": [
+        "Koleno L | zapuštěná hlava",
+        "Koleno L | dřík M2.5"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.823,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 5.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P166": {
+      "objekty": [
+        "Koleno L | zapuštěná hlava.001",
+        "Koleno L | dřík M2.001"
+      ],
+      "obalky_mm": [
+        4.7,
+        4.4,
+        4.4
+      ],
+      "vrcholy": 124,
+      "plocha_mm2": 82.823,
+      "shodny_reprezentant": "P063",
+      "odchylka_od_reprezentanta_mm": 4.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        4.7,
+        4.4,
+        4.4
+      ]
+    },
+    "P167": {
+      "objekty": [
+        "Koleno P | měkký lem čelní clony"
+      ],
+      "obalky_mm": [
+        2.78,
+        123.32,
+        123.32
+      ],
+      "vrcholy": 1280,
+      "plocha_mm2": 2634.577,
+      "shodny_reprezentant": "P067",
+      "odchylka_od_reprezentanta_mm": 0.000138,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.78,
+        123.32,
+        123.32
+      ]
+    },
+    "P168": {
+      "objekty": [
+        "Koleno L | měkký lem čelní clony"
+      ],
+      "obalky_mm": [
+        2.78,
+        123.32,
+        123.32
+      ],
+      "vrcholy": 1280,
+      "plocha_mm2": 2634.576,
+      "shodny_reprezentant": "P067",
+      "odchylka_od_reprezentanta_mm": 0.000131,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.78,
+        123.32,
+        123.32
+      ]
+    },
+    "P169": {
+      "objekty": [
+        "Koleno P | rotující překryv"
+      ],
+      "obalky_mm": [
+        1.0,
+        119.7,
+        119.7
+      ],
+      "vrcholy": 960,
+      "plocha_mm2": 20247.044,
+      "shodny_reprezentant": "P069",
+      "odchylka_od_reprezentanta_mm": 7.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.0,
+        119.7,
+        119.7
+      ]
+    },
+    "P170": {
+      "objekty": [
+        "Koleno L | rotující překryv"
+      ],
+      "obalky_mm": [
+        1.0,
+        119.7,
+        119.7
+      ],
+      "vrcholy": 960,
+      "plocha_mm2": 20247.044,
+      "shodny_reprezentant": "P069",
+      "odchylka_od_reprezentanta_mm": 7.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.0,
+        119.7,
+        119.7
+      ]
+    },
+    "P171": {
+      "objekty": [
+        "Koleno P | lepené sedlo překryvu"
+      ],
+      "obalky_mm": [
+        0.54,
+        52.0,
+        52.0
+      ],
+      "vrcholy": 640,
+      "plocha_mm2": 1635.628,
+      "shodny_reprezentant": "P071",
+      "odchylka_od_reprezentanta_mm": 7.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.54,
+        52.0,
+        52.0
+      ]
+    },
+    "P172": {
+      "objekty": [
+        "Koleno L | lepené sedlo překryvu"
+      ],
+      "obalky_mm": [
+        0.54,
+        52.0,
+        52.0
+      ],
+      "vrcholy": 640,
+      "plocha_mm2": 1635.628,
+      "shodny_reprezentant": "P071",
+      "odchylka_od_reprezentanta_mm": 7.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        0.54,
+        52.0,
+        52.0
+      ]
+    },
+    "P173": {
+      "objekty": [
+        "Koleno P | zadní kapsa"
+      ],
+      "obalky_mm": [
+        5.9,
+        51.0672,
+        109.2913
+      ],
+      "vrcholy": 600,
+      "plocha_mm2": 5049.005,
+      "shodny_reprezentant": "P173",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.9,
+        51.0672,
+        109.2913
+      ]
+    },
+    "P174": {
+      "objekty": [
+        "Koleno L | zadní kapsa"
+      ],
+      "obalky_mm": [
+        5.9,
+        51.0672,
+        109.2913
+      ],
+      "vrcholy": 600,
+      "plocha_mm2": 5049.01,
+      "shodny_reprezentant": "P173",
+      "odchylka_od_reprezentanta_mm": 6.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.9,
+        51.0672,
+        109.2913
+      ]
+    },
+    "P175": {
+      "objekty": [
+        "Koleno P | vratný lem zadní kapsy"
+      ],
+      "obalky_mm": [
+        5.15,
+        37.1175,
+        89.1245
+      ],
+      "vrcholy": 400,
+      "plocha_mm2": 1320.308,
+      "shodny_reprezentant": "P175",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.15,
+        37.1175,
+        89.1245
+      ]
+    },
+    "P176": {
+      "objekty": [
+        "Koleno L | vratný lem zadní kapsy"
+      ],
+      "obalky_mm": [
+        5.15,
+        37.1175,
+        89.1245
+      ],
+      "vrcholy": 400,
+      "plocha_mm2": 1320.305,
+      "shodny_reprezentant": "P175",
+      "odchylka_od_reprezentanta_mm": 5.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        5.15,
+        37.1175,
+        89.1245
+      ]
+    },
+    "P177": {
+      "objekty": [
+        "Koleno P | přepážka zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.35,
+        18.1659,
+        12.9595
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 386.452,
+      "shodny_reprezentant": "P177",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.35,
+        18.1659,
+        12.9595
+      ]
+    },
+    "P178": {
+      "objekty": [
+        "Koleno P | přepážka zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.35,
+        9.0673,
+        20.0493
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 386.455,
+      "shodny_reprezentant": "P177",
+      "odchylka_od_reprezentanta_mm": 6.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.35,
+        9.0673,
+        20.0493
+      ]
+    },
+    "P179": {
+      "objekty": [
+        "Koleno L | přepážka zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.35,
+        18.166,
+        12.9595
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 386.451,
+      "shodny_reprezentant": "P177",
+      "odchylka_od_reprezentanta_mm": 6.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.35,
+        18.166,
+        12.9595
+      ]
+    },
+    "P180": {
+      "objekty": [
+        "Koleno L | přepážka zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.35,
+        9.0673,
+        20.0493
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 386.455,
+      "shodny_reprezentant": "P177",
+      "odchylka_od_reprezentanta_mm": 8.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.35,
+        9.0673,
+        20.0493
+      ]
+    },
+    "P181": {
+      "objekty": [
+        "Koleno P | stírací břit zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.0,
+        0.9928,
+        1.1527
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.347,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 5.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        0.9928,
+        1.1527
+      ]
+    },
+    "P182": {
+      "objekty": [
+        "Koleno P | stírací břit zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.0,
+        1.172,
+        0.835
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.346,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 3.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        1.172,
+        0.835
+      ]
+    },
+    "P183": {
+      "objekty": [
+        "Koleno L | stírací břit zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.0,
+        0.9928,
+        1.1527
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.347,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        0.9928,
+        1.1527
+      ]
+    },
+    "P184": {
+      "objekty": [
+        "Koleno L | stírací břit zadní kapsy B"
+      ],
+      "obalky_mm": [
+        7.0,
+        1.172,
+        0.835
+      ],
+      "vrcholy": 12,
+      "plocha_mm2": 22.346,
+      "shodny_reprezentant": "P075",
+      "odchylka_od_reprezentanta_mm": 3.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.0,
+        1.172,
+        0.835
+      ]
+    },
+    "P185": {
+      "objekty": [
+        "Koleno P | těsnění zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.25,
+        7.567,
+        5.0359
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.576,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 5.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        7.567,
+        5.0359
+      ]
+    },
+    "P186": {
+      "objekty": [
+        "Koleno P | těsnění zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.576,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 2.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ]
+    },
+    "P187": {
+      "objekty": [
+        "Koleno L | těsnění zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.25,
+        7.567,
+        5.0359
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.576,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 8.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        7.567,
+        5.0359
+      ]
+    },
+    "P188": {
+      "objekty": [
+        "Koleno L | těsnění zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ],
+      "vrcholy": 8,
+      "plocha_mm2": 31.576,
+      "shodny_reprezentant": "P079",
+      "odchylka_od_reprezentanta_mm": 3.1e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.25,
+        3.9359,
+        8.1041
+      ]
+    },
+    "P189": {
+      "objekty": [
+        "Koleno P | spoj přepážky zadní kapsy A"
+      ],
+      "obalky_mm": [
+        2.95,
+        2.3327,
+        3.2646
+      ],
+      "vrcholy": 20,
+      "plocha_mm2": 26.768,
+      "shodny_reprezentant": "P189",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.95,
+        2.3327,
+        3.2646
+      ]
+    },
+    "P190": {
+      "objekty": [
+        "Koleno P | spoj přepážky zadní kapsy B"
+      ],
+      "obalky_mm": [
+        2.95,
+        3.5141,
+        1.7759
+      ],
+      "vrcholy": 20,
+      "plocha_mm2": 26.767,
+      "shodny_reprezentant": "P189",
+      "odchylka_od_reprezentanta_mm": 6.9e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.95,
+        3.5141,
+        1.7759
+      ]
+    },
+    "P191": {
+      "objekty": [
+        "Koleno L | spoj přepážky zadní kapsy A"
+      ],
+      "obalky_mm": [
+        2.95,
+        2.3327,
+        3.2646
+      ],
+      "vrcholy": 20,
+      "plocha_mm2": 26.768,
+      "shodny_reprezentant": "P189",
+      "odchylka_od_reprezentanta_mm": 8e-06,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.95,
+        2.3327,
+        3.2646
+      ]
+    },
+    "P192": {
+      "objekty": [
+        "Koleno L | spoj přepážky zadní kapsy B"
+      ],
+      "obalky_mm": [
+        2.95,
+        3.5141,
+        1.7759
+      ],
+      "vrcholy": 20,
+      "plocha_mm2": 26.767,
+      "shodny_reprezentant": "P189",
+      "odchylka_od_reprezentanta_mm": 6.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.95,
+        3.5141,
+        1.7759
+      ]
+    },
+    "P193": {
+      "objekty": [
+        "Koleno P | sedlo přepážky zadní kapsy A"
+      ],
+      "obalky_mm": [
+        6.65,
+        5.9926,
+        7.0986
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 152.193,
+      "shodny_reprezentant": "P193",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        5.9926,
+        7.0986
+      ]
+    },
+    "P194": {
+      "objekty": [
+        "Koleno P | sedlo přepážky zadní kapsy B"
+      ],
+      "obalky_mm": [
+        6.65,
+        7.6934,
+        4.182
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 152.193,
+      "shodny_reprezentant": "P193",
+      "odchylka_od_reprezentanta_mm": 6.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        7.6934,
+        4.182
+      ]
+    },
+    "P195": {
+      "objekty": [
+        "Koleno L | sedlo přepážky zadní kapsy A"
+      ],
+      "obalky_mm": [
+        6.65,
+        5.9926,
+        7.0986
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 152.193,
+      "shodny_reprezentant": "P193",
+      "odchylka_od_reprezentanta_mm": 1.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        5.9926,
+        7.0986
+      ]
+    },
+    "P196": {
+      "objekty": [
+        "Koleno L | sedlo přepážky zadní kapsy B"
+      ],
+      "obalky_mm": [
+        6.65,
+        7.6934,
+        4.182
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 152.193,
+      "shodny_reprezentant": "P193",
+      "odchylka_od_reprezentanta_mm": 6.8e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        7.6934,
+        4.182
+      ]
+    },
+    "P197": {
+      "objekty": [
+        "Koleno P | vnitřní film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        6.65,
+        4.7893,
+        6.2352
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 8.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        4.7893,
+        6.2352
+      ]
+    },
+    "P198": {
+      "objekty": [
+        "Koleno P | vnitřní film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        6.65,
+        7.2957,
+        2.7049
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 5.2e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        7.2957,
+        2.7049
+      ]
+    },
+    "P199": {
+      "objekty": [
+        "Koleno L | vnitřní film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        6.65,
+        4.7893,
+        6.2352
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 7.7e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        4.7893,
+        6.2352
+      ]
+    },
+    "P200": {
+      "objekty": [
+        "Koleno L | vnitřní film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        6.65,
+        7.2957,
+        2.7049
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 108.423,
+      "shodny_reprezentant": "P083",
+      "odchylka_od_reprezentanta_mm": 5.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        6.65,
+        7.2957,
+        2.7049
+      ]
+    },
+    "P201": {
+      "objekty": [
+        "Koleno P | měkká pata zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.1,
+        6.4162,
+        7.3403
+      ],
+      "vrcholy": 52,
+      "plocha_mm2": 166.037,
+      "shodny_reprezentant": "P087",
+      "odchylka_od_reprezentanta_mm": 0.000117,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.1,
+        6.4162,
+        7.3403
+      ]
+    },
+    "P202": {
+      "objekty": [
+        "Koleno L | měkká pata zadní kapsy A"
+      ],
+      "obalky_mm": [
+        7.1,
+        6.4162,
+        7.3403
+      ],
+      "vrcholy": 52,
+      "plocha_mm2": 166.037,
+      "shodny_reprezentant": "P087",
+      "odchylka_od_reprezentanta_mm": 7.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        7.1,
+        6.4162,
+        7.3403
+      ]
+    },
+    "P203": {
+      "objekty": [
+        "Koleno P | patka zadní kapsy A"
+      ],
+      "obalky_mm": [
+        2.7,
+        12.0074,
+        13.7404
+      ],
+      "vrcholy": 48,
+      "plocha_mm2": 233.09,
+      "shodny_reprezentant": "P203",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.7,
+        12.0074,
+        13.7404
+      ]
+    },
+    "P204": {
+      "objekty": [
+        "Koleno P | patka zadní kapsy B"
+      ],
+      "obalky_mm": [
+        2.7,
+        14.3403,
+        9.0933
+      ],
+      "vrcholy": 48,
+      "plocha_mm2": 233.09,
+      "shodny_reprezentant": "P203",
+      "odchylka_od_reprezentanta_mm": 8.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.7,
+        14.3403,
+        9.0933
+      ]
+    },
+    "P205": {
+      "objekty": [
+        "Koleno L | patka zadní kapsy A"
+      ],
+      "obalky_mm": [
+        2.7,
+        12.0074,
+        13.7404
+      ],
+      "vrcholy": 48,
+      "plocha_mm2": 233.09,
+      "shodny_reprezentant": "P203",
+      "odchylka_od_reprezentanta_mm": 1.5e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.7,
+        12.0074,
+        13.7404
+      ]
+    },
+    "P206": {
+      "objekty": [
+        "Koleno L | patka zadní kapsy B"
+      ],
+      "obalky_mm": [
+        2.7,
+        14.3403,
+        9.0933
+      ],
+      "vrcholy": 48,
+      "plocha_mm2": 233.09,
+      "shodny_reprezentant": "P203",
+      "odchylka_od_reprezentanta_mm": 8.6e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        2.7,
+        14.3403,
+        9.0933
+      ]
+    },
+    "P207": {
+      "objekty": [
+        "Koleno P | film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.75,
+        6.8445,
+        8.8654
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.109,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 0.000129,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        6.8445,
+        8.8654
+      ]
+    },
+    "P208": {
+      "objekty": [
+        "Koleno P | film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.75,
+        10.4829,
+        3.7172
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.109,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 6.4e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        10.4829,
+        3.7172
+      ]
+    },
+    "P209": {
+      "objekty": [
+        "Koleno L | film zadní kapsy A"
+      ],
+      "obalky_mm": [
+        1.75,
+        6.8445,
+        8.8654
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.109,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 0.000131,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        6.8445,
+        8.8654
+      ]
+    },
+    "P210": {
+      "objekty": [
+        "Koleno L | film zadní kapsy B"
+      ],
+      "obalky_mm": [
+        1.75,
+        10.4829,
+        3.7172
+      ],
+      "vrcholy": 44,
+      "plocha_mm2": 44.109,
+      "shodny_reprezentant": "P089",
+      "odchylka_od_reprezentanta_mm": 6.3e-05,
+      "zdroj_puvodniho_vydani": "knee",
+      "odchylka_od_zdrojove_pozice_mm": 0.0,
+      "obalka_zdrojove_pozice_mm": [
+        1.75,
+        10.4829,
+        3.7172
+      ]
+    },
+    "P211": {
+      "objekty": [
+        "FIT X+ | polovina pánevní výztuhy"
+      ],
+      "obalky_mm": [
+        241.7707,
+        179.0,
+        77.9999
+      ],
+      "vrcholy": 497,
+      "plocha_mm2": 23638.168,
+      "shodny_reprezentant": "P211",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000176,
+      "obalka_zdrojove_pozice_mm": [
+        241.7706,
+        179.0,
+        77.9999
+      ]
+    },
+    "P212": {
+      "objekty": [
+        "FIT X− | polovina pánevní výztuhy"
+      ],
+      "obalky_mm": [
+        241.7707,
+        179.0,
+        77.9999
+      ],
+      "vrcholy": 497,
+      "plocha_mm2": 23638.163,
+      "shodny_reprezentant": "P212",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000182,
+      "obalka_zdrojove_pozice_mm": [
+        241.7706,
+        179.0,
+        77.9999
+      ]
+    },
+    "P213": {
+      "objekty": [
+        "FIT pánev | zadní spojovací příložka"
+      ],
+      "obalky_mm": [
+        164.0,
+        5.0,
+        18.0
+      ],
+      "vrcholy": 333,
+      "plocha_mm2": 7879.935,
+      "shodny_reprezentant": "P213",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        80.0,
+        5.0,
+        18.0
+      ]
+    },
+    "P214": {
+      "objekty": [
+        "FIT pánev | spoj M5 dřík -10",
+        "FIT pánev | spoj M5 hlava -10"
+      ],
+      "obalky_mm": [
+        8.5,
+        23.0,
+        8.5001
+      ],
+      "vrcholy": 172,
+      "plocha_mm2": 595.171,
+      "shodny_reprezentant": "P214",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000108,
+      "obalka_zdrojove_pozice_mm": [
+        8.5,
+        23.0,
+        8.5
+      ]
+    },
+    "P215": {
+      "objekty": [
+        "FIT pánev | spoj M5 dřík -22",
+        "FIT pánev | spoj M5 hlava -22"
+      ],
+      "obalky_mm": [
+        8.5,
+        23.0,
+        8.5001
+      ],
+      "vrcholy": 172,
+      "plocha_mm2": 595.171,
+      "shodny_reprezentant": "P214",
+      "odchylka_od_reprezentanta_mm": 9e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000108,
+      "obalka_zdrojove_pozice_mm": [
+        8.5,
+        23.0,
+        8.5
+      ]
+    },
+    "P216": {
+      "objekty": [
+        "FIT pánev | spoj M5 dřík 18",
+        "FIT pánev | spoj M5 hlava 18"
+      ],
+      "obalky_mm": [
+        8.5,
+        23.0,
+        8.5001
+      ],
+      "vrcholy": 172,
+      "plocha_mm2": 595.171,
+      "shodny_reprezentant": "P214",
+      "odchylka_od_reprezentanta_mm": 6e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000108,
+      "obalka_zdrojove_pozice_mm": [
+        8.5,
+        23.0,
+        8.5
+      ]
+    },
+    "P217": {
+      "objekty": [
+        "FIT pánev | spoj M5 dřík 30",
+        "FIT pánev | spoj M5 hlava 30"
+      ],
+      "obalky_mm": [
+        8.5,
+        23.0,
+        8.5001
+      ],
+      "vrcholy": 172,
+      "plocha_mm2": 595.171,
+      "shodny_reprezentant": "P217",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000108,
+      "obalka_zdrojove_pozice_mm": [
+        8.5,
+        23.0,
+        8.5
+      ]
+    },
+    "P218": {
+      "objekty": [
+        "FIT pánev | spoj M5 matice -10"
+      ],
+      "obalky_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ],
+      "vrcholy": 92,
+      "plocha_mm2": 245.376,
+      "shodny_reprezentant": "P218",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ]
+    },
+    "P219": {
+      "objekty": [
+        "FIT pánev | spoj M5 matice -22"
+      ],
+      "obalky_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ],
+      "vrcholy": 92,
+      "plocha_mm2": 245.376,
+      "shodny_reprezentant": "P218",
+      "odchylka_od_reprezentanta_mm": 7e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ]
+    },
+    "P220": {
+      "objekty": [
+        "FIT pánev | spoj M5 matice 18"
+      ],
+      "obalky_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ],
+      "vrcholy": 92,
+      "plocha_mm2": 245.376,
+      "shodny_reprezentant": "P218",
+      "odchylka_od_reprezentanta_mm": 3e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ]
+    },
+    "P221": {
+      "objekty": [
+        "FIT pánev | spoj M5 matice 30"
+      ],
+      "obalky_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ],
+      "vrcholy": 92,
+      "plocha_mm2": 245.376,
+      "shodny_reprezentant": "P218",
+      "odchylka_od_reprezentanta_mm": 6e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        9.238,
+        4.0,
+        8.0004
+      ]
+    },
+    "P222": {
+      "objekty": [
+        "Bedra | pohyblivá příložka L vnitřní"
+      ],
+      "obalky_mm": [
+        3.7,
+        32.661,
+        16.8787
+      ],
+      "vrcholy": 416,
+      "plocha_mm2": 1372.946,
+      "shodny_reprezentant": "P222",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000127,
+      "obalka_zdrojove_pozice_mm": [
+        3.7,
+        32.661,
+        16.8785
+      ]
+    },
+    "P223": {
+      "objekty": [
+        "Bedra | pohyblivá příložka L vnější"
+      ],
+      "obalky_mm": [
+        2.7,
+        32.661,
+        16.8787
+      ],
+      "vrcholy": 416,
+      "plocha_mm2": 1251.734,
+      "shodny_reprezentant": "P223",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000126,
+      "obalka_zdrojove_pozice_mm": [
+        2.7,
+        32.661,
+        16.8785
+      ]
+    },
+    "P224": {
+      "objekty": [
+        "Bedra | pohyblivá příložka P vnitřní"
+      ],
+      "obalky_mm": [
+        3.7,
+        32.661,
+        16.8787
+      ],
+      "vrcholy": 416,
+      "plocha_mm2": 1372.946,
+      "shodny_reprezentant": "P224",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000127,
+      "obalka_zdrojove_pozice_mm": [
+        3.7,
+        32.661,
+        16.8785
+      ]
+    },
+    "P225": {
+      "objekty": [
+        "Bedra | pohyblivá příložka P vnější"
+      ],
+      "obalky_mm": [
+        2.7,
+        32.661,
+        16.8787
+      ],
+      "vrcholy": 416,
+      "plocha_mm2": 1251.736,
+      "shodny_reprezentant": "P225",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000126,
+      "obalka_zdrojove_pozice_mm": [
+        2.7,
+        32.661,
+        16.8785
+      ]
+    },
+    "P226": {
+      "objekty": [
+        "Bedra | nosná kladka L"
+      ],
+      "obalky_mm": [
+        5.3,
+        8.0,
+        8.0
+      ],
+      "vrcholy": 192,
+      "plocha_mm2": 274.752,
+      "shodny_reprezentant": "P226",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000122,
+      "obalka_zdrojove_pozice_mm": [
+        5.3,
+        8.0,
+        8.0
+      ]
+    },
+    "P227": {
+      "objekty": [
+        "Bedra | nosná kladka L.001"
+      ],
+      "obalky_mm": [
+        5.3,
+        8.0,
+        8.0
+      ],
+      "vrcholy": 192,
+      "plocha_mm2": 274.752,
+      "shodny_reprezentant": "P226",
+      "odchylka_od_reprezentanta_mm": 4e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000122,
+      "obalka_zdrojove_pozice_mm": [
+        5.3,
+        8.0,
+        8.0
+      ]
+    },
+    "P228": {
+      "objekty": [
+        "Bedra | nosná kladka P"
+      ],
+      "obalky_mm": [
+        5.3,
+        8.0,
+        8.0
+      ],
+      "vrcholy": 192,
+      "plocha_mm2": 274.753,
+      "shodny_reprezentant": "P226",
+      "odchylka_od_reprezentanta_mm": 7e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000122,
+      "obalka_zdrojove_pozice_mm": [
+        5.3,
+        8.0,
+        8.0
+      ]
+    },
+    "P229": {
+      "objekty": [
+        "Bedra | nosná kladka P.001"
+      ],
+      "obalky_mm": [
+        5.3,
+        8.0,
+        8.0
+      ],
+      "vrcholy": 192,
+      "plocha_mm2": 274.753,
+      "shodny_reprezentant": "P226",
+      "odchylka_od_reprezentanta_mm": 8e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000122,
+      "obalka_zdrojove_pozice_mm": [
+        5.3,
+        8.0,
+        8.0
+      ]
+    },
+    "P230": {
+      "objekty": [
+        "Bedra | čep kladky L"
+      ],
+      "obalky_mm": [
+        12.1,
+        4.0,
+        4.0001
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 176.781,
+      "shodny_reprezentant": "P230",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        12.1,
+        4.0,
+        4.0
+      ]
+    },
+    "P231": {
+      "objekty": [
+        "Bedra | čep kladky L.001"
+      ],
+      "obalky_mm": [
+        12.1,
+        4.0,
+        4.0001
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 176.781,
+      "shodny_reprezentant": "P230",
+      "odchylka_od_reprezentanta_mm": 3e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        12.1,
+        4.0,
+        4.0
+      ]
+    },
+    "P232": {
+      "objekty": [
+        "Bedra | čep kladky P"
+      ],
+      "obalky_mm": [
+        12.1,
+        4.0,
+        4.0001
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 176.781,
+      "shodny_reprezentant": "P230",
+      "odchylka_od_reprezentanta_mm": 7e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        12.1,
+        4.0,
+        4.0
+      ]
+    },
+    "P233": {
+      "objekty": [
+        "Bedra | čep kladky P.001"
+      ],
+      "obalky_mm": [
+        12.1,
+        4.0,
+        4.0001
+      ],
+      "vrcholy": 64,
+      "plocha_mm2": 176.781,
+      "shodny_reprezentant": "P230",
+      "odchylka_od_reprezentanta_mm": 8e-06,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000119,
+      "obalka_zdrojove_pozice_mm": [
+        12.1,
+        4.0,
+        4.0
+      ]
+    },
+    "P234": {
+      "objekty": [
+        "Bedra | pevná výztuha křídla L"
+      ],
+      "obalky_mm": [
+        185.106,
+        228.612,
+        94.9773
+      ],
+      "vrcholy": 2074,
+      "plocha_mm2": 61380.913,
+      "shodny_reprezentant": "P234",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        185.106,
+        209.2595,
+        94.9774
+      ]
+    },
+    "P235": {
+      "objekty": [
+        "Bedra | pevná výztuha křídla P"
+      ],
+      "obalky_mm": [
+        193.0688,
+        230.5684,
+        94.9773
+      ],
+      "vrcholy": 2074,
+      "plocha_mm2": 63853.849,
+      "shodny_reprezentant": "P235",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        193.0688,
+        210.4577,
+        94.9774
+      ]
+    },
+    "P236": {
+      "objekty": [
+        "Bedra | odnímatelné polstrované křídlo L"
+      ],
+      "obalky_mm": [
+        180.1427,
+        218.9919,
+        90.3283
+      ],
+      "vrcholy": 2074,
+      "plocha_mm2": 57504.126,
+      "shodny_reprezentant": "P236",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        180.1427,
+        202.1855,
+        90.3283
+      ]
+    },
+    "P237": {
+      "objekty": [
+        "Bedra | odnímatelné polstrované křídlo P"
+      ],
+      "obalky_mm": [
+        188.1345,
+        221.2037,
+        90.3283
+      ],
+      "vrcholy": 2074,
+      "plocha_mm2": 59932.639,
+      "shodny_reprezentant": "P237",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        188.1345,
+        203.5445,
+        90.3283
+      ]
+    },
+    "P238": {
+      "objekty": [
+        "Bedra | plocha spoje výstelky L"
+      ],
+      "obalky_mm": [
+        9.095,
+        12.2138,
+        13.9999
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 359.779,
+      "shodny_reprezentant": "P238",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000123,
+      "obalka_zdrojove_pozice_mm": [
+        9.095,
+        12.2138,
+        14.0001
+      ]
+    },
+    "P239": {
+      "objekty": [
+        "Bedra | plocha spoje výstelky L.001"
+      ],
+      "obalky_mm": [
+        6.0826,
+        13.6912,
+        14.0001
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 360.86,
+      "shodny_reprezentant": "P239",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        6.0099,
+        13.6003,
+        14.0
+      ]
+    },
+    "P240": {
+      "objekty": [
+        "Bedra | plocha spoje výstelky P"
+      ],
+      "obalky_mm": [
+        9.095,
+        12.2138,
+        13.9999
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 359.779,
+      "shodny_reprezentant": "P238",
+      "odchylka_od_reprezentanta_mm": 0.000115,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000122,
+      "obalka_zdrojove_pozice_mm": [
+        9.095,
+        12.2138,
+        14.0001
+      ]
+    },
+    "P241": {
+      "objekty": [
+        "Bedra | plocha spoje výstelky P.001"
+      ],
+      "obalky_mm": [
+        6.3241,
+        13.9163,
+        14.0001
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 365.858,
+      "shodny_reprezentant": "P241",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        6.0099,
+        13.6003,
+        14.0
+      ]
+    },
+    "P242": {
+      "objekty": [
+        "Bedra | pevné spojení křídla s vozíkem L"
+      ],
+      "obalky_mm": [
+        27.7735,
+        11.9125,
+        10.993
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 1001.283,
+      "shodny_reprezentant": "P242",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000136,
+      "obalka_zdrojove_pozice_mm": [
+        27.7735,
+        11.9125,
+        10.9931
+      ]
+    },
+    "P243": {
+      "objekty": [
+        "Bedra | pevné spojení křídla s vozíkem P"
+      ],
+      "obalky_mm": [
+        20.4668,
+        12.4066,
+        10.9863
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 757.258,
+      "shodny_reprezentant": "P243",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000117,
+      "obalka_zdrojove_pozice_mm": [
+        20.4668,
+        12.4066,
+        10.9863
+      ]
+    },
+    "P244": {
+      "objekty": [
+        "Bedra | přední kotvicí nášivka L"
+      ],
+      "obalky_mm": [
+        12.0277,
+        13.8865,
+        9.0001
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 362.866,
+      "shodny_reprezentant": "P244",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        9.456,
+        8.2834,
+        9.0
+      ]
+    },
+    "P245": {
+      "objekty": [
+        "Bedra | přední kotvicí nášivka P"
+      ],
+      "obalky_mm": [
+        12.0359,
+        13.8931,
+        9.0001
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 363.036,
+      "shodny_reprezentant": "P245",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        9.456,
+        8.2834,
+        9.0
+      ]
+    },
+    "P246": {
+      "objekty": [
+        "Bedra | zadní kotvicí nášivka L"
+      ],
+      "obalky_mm": [
+        9.2882,
+        4.4703,
+        8.9999
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 229.338,
+      "shodny_reprezentant": "P246",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 7.6e-05,
+      "obalka_zdrojove_pozice_mm": [
+        9.2882,
+        4.4703,
+        9.0
+      ]
+    },
+    "P247": {
+      "objekty": [
+        "Bedra | zadní kotvicí nášivka P"
+      ],
+      "obalky_mm": [
+        9.2882,
+        4.4703,
+        8.9999
+      ],
+      "vrcholy": 40,
+      "plocha_mm2": 229.338,
+      "shodny_reprezentant": "P246",
+      "odchylka_od_reprezentanta_mm": 1.6e-05,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 7.6e-05,
+      "obalka_zdrojove_pozice_mm": [
+        9.2882,
+        4.4703,
+        9.0
+      ]
+    },
+    "P248": {
+      "objekty": [
+        "Bedra | přední tahový popruh L",
+        "Bedra | vratný konec L"
+      ],
+      "obalky_mm": [
+        63.734,
+        30.1038,
+        35.9999
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 9236.565,
+      "shodny_reprezentant": "P248",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        53.6672,
+        18.2645,
+        35.9999
+      ]
+    },
+    "P249": {
+      "objekty": [
+        "Bedra | přední tahový popruh P",
+        "Bedra | vratný konec P"
+      ],
+      "obalky_mm": [
+        63.7332,
+        27.788,
+        35.9999
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 9118.283,
+      "shodny_reprezentant": "P249",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        54.6573,
+        16.9077,
+        35.9999
+      ]
+    },
+    "P250": {
+      "objekty": [
+        "Bedra | zadní spojovací popruh L"
+      ],
+      "obalky_mm": [
+        15.7667,
+        9.7795,
+        38.2173
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 1402.486,
+      "shodny_reprezentant": "P250",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000124,
+      "obalka_zdrojove_pozice_mm": [
+        15.7667,
+        9.7795,
+        38.2174
+      ]
+    },
+    "P251": {
+      "objekty": [
+        "Bedra | zadní spojovací popruh P"
+      ],
+      "obalky_mm": [
+        15.7956,
+        9.4393,
+        38.2173
+      ],
+      "vrcholy": 36,
+      "plocha_mm2": 1404.579,
+      "shodny_reprezentant": "P251",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": 0.000124,
+      "obalka_zdrojove_pozice_mm": [
+        15.7956,
+        9.4393,
+        38.2174
+      ]
+    },
+    "P252": {
+      "objekty": [
+        "Bedra | spona L",
+        "Bedra | horní okraj L",
+        "Bedra | dolní okraj L",
+        "Bedra | čelo spony L",
+        "Bedra | záda spony L",
+        "Bedra | okraj průvleku L",
+        "Bedra | okraj průvleku L.001",
+        "Bedra | stavěcí můstek L",
+        "Bedra | stavěcí můstek L.001"
+      ],
+      "obalky_mm": [
+        37.0087,
+        17.8074,
+        41.1999
+      ],
+      "vrcholy": 72,
+      "plocha_mm2": 8445.46,
+      "shodny_reprezentant": "P252",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        30.0,
+        11.0,
+        41.2
+      ]
+    },
+    "P253": {
+      "objekty": [
+        "Bedra | spona P",
+        "Bedra | jazyk P",
+        "Bedra | okraj průvleku P",
+        "Bedra | okraj průvleku P.001",
+        "Bedra | stavěcí můstek P",
+        "Bedra | stavěcí můstek P.001"
+      ],
+      "obalky_mm": [
+        69.7398,
+        17.8074,
+        41.1999
+      ],
+      "vrcholy": 48,
+      "plocha_mm2": 7777.413,
+      "shodny_reprezentant": "P253",
+      "odchylka_od_reprezentanta_mm": 0.0,
+      "zdroj_puvodniho_vydani": "torso",
+      "odchylka_od_zdrojove_pozice_mm": null,
+      "obalka_zdrojove_pozice_mm": [
+        39.0,
+        11.0,
+        41.2
+      ]
+    },
+    "P254": {
+      "objekty": [
+        "003 X+ | Kotníková vidlice"
+      ],
+      "obalky_mm": [
+        27.2,
+        23.55,
+        38.5
+      ],
+      "vrcholy": 1236,
+      "plocha_mm2": 5955.908,
+      "shodny_reprezentant": "P254",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P255": {
+      "objekty": [
+        "003 X− | Kotníková vidlice"
+      ],
+      "obalky_mm": [
+        27.2,
+        23.55,
+        38.5
+      ],
+      "vrcholy": 1236,
+      "plocha_mm2": 5955.908,
+      "shodny_reprezentant": "P255",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P256": {
+      "objekty": [
+        "004 X+ | Výsuvná lišta s okem"
+      ],
+      "obalky_mm": [
+        7.0,
+        24.1581,
+        81.2743
+      ],
+      "vrcholy": 842,
+      "plocha_mm2": 5077.619,
+      "shodny_reprezentant": "P256",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P257": {
+      "objekty": [
+        "004 X− | Výsuvná lišta s okem"
+      ],
+      "obalky_mm": [
+        7.0,
+        24.1581,
+        81.2743
+      ],
+      "vrcholy": 842,
+      "plocha_mm2": 5077.619,
+      "shodny_reprezentant": "P256",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P258": {
+      "objekty": [
+        "005 X+ | Vodicí pouzdro lišty"
+      ],
+      "obalky_mm": [
+        19.0,
+        42.3565,
+        80.9349
+      ],
+      "vrcholy": 696,
+      "plocha_mm2": 13646.106,
+      "shodny_reprezentant": "P258",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P259": {
+      "objekty": [
+        "005 X− | Vodicí pouzdro lišty"
+      ],
+      "obalky_mm": [
+        19.0,
+        42.3565,
+        80.9349
+      ],
+      "vrcholy": 696,
+      "plocha_mm2": 13646.103,
+      "shodny_reprezentant": "P259",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P260": {
+      "objekty": [
+        "006 X+ přední | Zápustný šroub nášlapu M4"
+      ],
+      "obalky_mm": [
+        11.98,
+        7.96,
+        7.96
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 253.766,
+      "shodny_reprezentant": "P260",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P261": {
+      "objekty": [
+        "006 X+ zadní | Zápustný šroub nášlapu M4"
+      ],
+      "obalky_mm": [
+        11.98,
+        7.96,
+        7.96
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 253.766,
+      "shodny_reprezentant": "P260",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P262": {
+      "objekty": [
+        "006 X− přední | Zápustný šroub nášlapu M4"
+      ],
+      "obalky_mm": [
+        11.98,
+        7.96,
+        7.96
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 253.766,
+      "shodny_reprezentant": "P260",
+      "odchylka_od_reprezentanta_mm": 5e-06
+    },
+    "P263": {
+      "objekty": [
+        "006 X− zadní | Zápustný šroub nášlapu M4"
+      ],
+      "obalky_mm": [
+        11.98,
+        7.96,
+        7.96
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 253.766,
+      "shodny_reprezentant": "P260",
+      "odchylka_od_reprezentanta_mm": 5e-06
+    },
+    "P264": {
+      "objekty": [
+        "007 X+ | Osazený kotníkový čep Ø8 / M6"
+      ],
+      "obalky_mm": [
+        25.15,
+        13.9931,
+        13.9931
+      ],
+      "vrcholy": 460,
+      "plocha_mm2": 1024.141,
+      "shodny_reprezentant": "P264",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P265": {
+      "objekty": [
+        "007 X− | Osazený kotníkový čep Ø8 / M6"
+      ],
+      "obalky_mm": [
+        25.15,
+        13.9931,
+        13.9931
+      ],
+      "vrcholy": 460,
+      "plocha_mm2": 1024.141,
+      "shodny_reprezentant": "P264",
+      "odchylka_od_reprezentanta_mm": 3.2e-05
+    },
+    "P266": {
+      "objekty": [
+        "008 X+ | Nízká matice kotníku M6"
+      ],
+      "obalky_mm": [
+        3.2,
+        11.5413,
+        10.1765
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 287.893,
+      "shodny_reprezentant": "P266",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P267": {
+      "objekty": [
+        "008 X− | Nízká matice kotníku M6"
+      ],
+      "obalky_mm": [
+        3.2,
+        11.5413,
+        10.1765
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 287.893,
+      "shodny_reprezentant": "P266",
+      "odchylka_od_reprezentanta_mm": 3.1e-05
+    },
+    "P268": {
+      "objekty": [
+        "009 X+ | Aretační šroub lišty M5"
+      ],
+      "obalky_mm": [
+        24.5,
+        8.9956,
+        8.9955
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 592.45,
+      "shodny_reprezentant": "P268",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P269": {
+      "objekty": [
+        "009 X− | Aretační šroub lišty M5"
+      ],
+      "obalky_mm": [
+        24.5,
+        8.9956,
+        8.9955
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 592.45,
+      "shodny_reprezentant": "P268",
+      "odchylka_od_reprezentanta_mm": 3.2e-05
+    },
+    "P270": {
+      "objekty": [
+        "010 X+ | Matice aretace lišty M5"
+      ],
+      "obalky_mm": [
+        4.0,
+        9.233,
+        8.1412
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 245.302,
+      "shodny_reprezentant": "P270",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P271": {
+      "objekty": [
+        "010 X− | Matice aretace lišty M5"
+      ],
+      "obalky_mm": [
+        4.0,
+        9.233,
+        8.1413
+      ],
+      "vrcholy": 140,
+      "plocha_mm2": 245.302,
+      "shodny_reprezentant": "P270",
+      "odchylka_od_reprezentanta_mm": 2.3e-05
+    },
+    "P272": {
+      "objekty": [
+        "011 X+ | Svěrný šroub pouzdra M4"
+      ],
+      "obalky_mm": [
+        27.5,
+        6.9965,
+        6.9966
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 482.829,
+      "shodny_reprezentant": "P272",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P273": {
+      "objekty": [
+        "011 X− | Svěrný šroub pouzdra M4"
+      ],
+      "obalky_mm": [
+        27.5,
+        6.9965,
+        6.9966
+      ],
+      "vrcholy": 268,
+      "plocha_mm2": 482.829,
+      "shodny_reprezentant": "P272",
+      "odchylka_od_reprezentanta_mm": 4.1e-05
+    },
+    "P274": {
+      "objekty": [
+        "012 X+ | Matice svěru pouzdra M4"
+      ],
+      "obalky_mm": [
+        4.0,
+        8.0789,
+        7.1236
+      ],
+      "vrcholy": 142,
+      "plocha_mm2": 207.019,
+      "shodny_reprezentant": "P274",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P275": {
+      "objekty": [
+        "012 X− | Matice svěru pouzdra M4"
+      ],
+      "obalky_mm": [
+        4.0,
+        8.0789,
+        7.1236
+      ],
+      "vrcholy": 142,
+      "plocha_mm2": 207.019,
+      "shodny_reprezentant": "P274",
+      "odchylka_od_reprezentanta_mm": 2.1e-05
+    },
+    "P276": {
+      "objekty": [
+        "C47 X+ | pevná patní miska s boční stojinou"
+      ],
+      "obalky_mm": [
+        108.0,
+        316.0,
+        53.2
+      ],
+      "vrcholy": 15137,
+      "plocha_mm2": 53449.338,
+      "shodny_reprezentant": "P276",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P277": {
+      "objekty": [
+        "C47 X− | pevná patní miska s boční stojinou"
+      ],
+      "obalky_mm": [
+        108.0,
+        316.0,
+        53.2
+      ],
+      "vrcholy": 15137,
+      "plocha_mm2": 53450.0,
+      "shodny_reprezentant": "P277",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P278": {
+      "objekty": [
+        "C | A | stehenní nosník mezi oběma klouby"
+      ],
+      "obalky_mm": [
+        54.6,
+        159.4994,
+        526.7798
+      ],
+      "vrcholy": 6460,
+      "plocha_mm2": 64765.514,
+      "shodny_reprezentant": "P278",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P279": {
+      "objekty": [
+        "C | FIT X− | A | stehenní nosník mezi oběma klouby"
+      ],
+      "obalky_mm": [
+        54.6,
+        159.4993,
+        526.7798
+      ],
+      "vrcholy": 6452,
+      "plocha_mm2": 64765.515,
+      "shodny_reprezentant": "P279",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P280": {
+      "objekty": [
+        "C | Holenní spojka X+ | koleno ke kotníku"
+      ],
+      "obalky_mm": [
+        34.0803,
+        102.0186,
+        353.6541
+      ],
+      "vrcholy": 3056,
+      "plocha_mm2": 32394.419,
+      "shodny_reprezentant": "P280",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P281": {
+      "objekty": [
+        "C | FIT X− | Holenní spojka | koleno ke kotníku"
+      ],
+      "obalky_mm": [
+        34.0803,
+        102.0186,
+        353.6541
+      ],
+      "vrcholy": 3056,
+      "plocha_mm2": 32394.416,
+      "shodny_reprezentant": "P281",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P282": {
+      "objekty": [
+        "C X+ | horní | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        39.58,
+        101.6,
+        16.0
+      ],
+      "vrcholy": 994,
+      "plocha_mm2": 7847.713,
+      "shodny_reprezentant": "P282",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P283": {
+      "objekty": [
+        "C X+ | horní | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2889.239,
+      "shodny_reprezentant": "P283",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P284": {
+      "objekty": [
+        "C X+ | horní | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        33.2245,
+        121.0,
+        30.0
+      ],
+      "vrcholy": 1540,
+      "plocha_mm2": 9457.819,
+      "shodny_reprezentant": "P284",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P285": {
+      "objekty": [
+        "C X+ | horní | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P286": {
+      "objekty": [
+        "C X+ | horní | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P287": {
+      "objekty": [
+        "C X+ | horní | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 4e-06
+    },
+    "P288": {
+      "objekty": [
+        "C X+ | horní | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P289": {
+      "objekty": [
+        "C X− | horní | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        39.58,
+        101.6,
+        16.0
+      ],
+      "vrcholy": 994,
+      "plocha_mm2": 7847.714,
+      "shodny_reprezentant": "P289",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P290": {
+      "objekty": [
+        "C X− | horní | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2889.239,
+      "shodny_reprezentant": "P290",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P291": {
+      "objekty": [
+        "C X− | horní | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        33.2245,
+        121.0,
+        30.0
+      ],
+      "vrcholy": 1540,
+      "plocha_mm2": 9457.819,
+      "shodny_reprezentant": "P291",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P292": {
+      "objekty": [
+        "C X− | horní | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 3e-06
+    },
+    "P293": {
+      "objekty": [
+        "C X− | horní | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P294": {
+      "objekty": [
+        "C X− | horní | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 5e-06
+    },
+    "P295": {
+      "objekty": [
+        "C X− | horní | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P296": {
+      "objekty": [
+        "C X+ | dolní | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        39.58,
+        93.6,
+        16.0
+      ],
+      "vrcholy": 995,
+      "plocha_mm2": 7636.074,
+      "shodny_reprezentant": "P296",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P297": {
+      "objekty": [
+        "C X+ | dolní | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2893.817,
+      "shodny_reprezentant": "P297",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P298": {
+      "objekty": [
+        "C X+ | dolní | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        33.6655,
+        113.0,
+        30.0
+      ],
+      "vrcholy": 1544,
+      "plocha_mm2": 9149.003,
+      "shodny_reprezentant": "P298",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P299": {
+      "objekty": [
+        "C X+ | dolní | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 3e-06
+    },
+    "P300": {
+      "objekty": [
+        "C X+ | dolní | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P301": {
+      "objekty": [
+        "C X+ | dolní | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 3e-06
+    },
+    "P302": {
+      "objekty": [
+        "C X+ | dolní | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P303": {
+      "objekty": [
+        "C X− | dolní | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        39.58,
+        93.6,
+        16.0
+      ],
+      "vrcholy": 995,
+      "plocha_mm2": 7636.075,
+      "shodny_reprezentant": "P303",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P304": {
+      "objekty": [
+        "C X− | dolní | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2893.818,
+      "shodny_reprezentant": "P304",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P305": {
+      "objekty": [
+        "C X− | dolní | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        33.6655,
+        113.0,
+        30.0
+      ],
+      "vrcholy": 1544,
+      "plocha_mm2": 9149.003,
+      "shodny_reprezentant": "P305",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P306": {
+      "objekty": [
+        "C X− | dolní | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 6e-06
+    },
+    "P307": {
+      "objekty": [
+        "C X− | dolní | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P308": {
+      "objekty": [
+        "C X− | dolní | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 7e-06
+    },
+    "P309": {
+      "objekty": [
+        "C X− | dolní | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P310": {
+      "objekty": [
+        "C X+ | podkolenní | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        31.58,
+        87.6,
+        16.0
+      ],
+      "vrcholy": 1006,
+      "plocha_mm2": 6668.58,
+      "shodny_reprezentant": "P310",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P311": {
+      "objekty": [
+        "C X+ | podkolenní | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2887.617,
+      "shodny_reprezentant": "P311",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P312": {
+      "objekty": [
+        "C X+ | podkolenní | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        34.0715,
+        107.0,
+        30.0
+      ],
+      "vrcholy": 1548,
+      "plocha_mm2": 8920.404,
+      "shodny_reprezentant": "P312",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P313": {
+      "objekty": [
+        "C X+ | podkolenní | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 4e-06
+    },
+    "P314": {
+      "objekty": [
+        "C X+ | podkolenní | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P315": {
+      "objekty": [
+        "C X+ | podkolenní | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 3e-06
+    },
+    "P316": {
+      "objekty": [
+        "C X+ | podkolenní | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P317": {
+      "objekty": [
+        "C X− | podkolenní | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        31.58,
+        87.6,
+        16.0
+      ],
+      "vrcholy": 1006,
+      "plocha_mm2": 6668.58,
+      "shodny_reprezentant": "P317",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P318": {
+      "objekty": [
+        "C X− | podkolenní | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2887.617,
+      "shodny_reprezentant": "P318",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P319": {
+      "objekty": [
+        "C X− | podkolenní | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        34.0715,
+        107.0,
+        30.0
+      ],
+      "vrcholy": 1548,
+      "plocha_mm2": 8920.404,
+      "shodny_reprezentant": "P319",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P320": {
+      "objekty": [
+        "C X− | podkolenní | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 4e-06
+    },
+    "P321": {
+      "objekty": [
+        "C X− | podkolenní | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P322": {
+      "objekty": [
+        "C X− | podkolenní | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 3e-06
+    },
+    "P323": {
+      "objekty": [
+        "C X− | podkolenní | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P324": {
+      "objekty": [
+        "C X+ | lýtková | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        31.58,
+        82.6,
+        16.0
+      ],
+      "vrcholy": 1006,
+      "plocha_mm2": 6537.403,
+      "shodny_reprezentant": "P324",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P325": {
+      "objekty": [
+        "C X+ | lýtková | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2906.321,
+      "shodny_reprezentant": "P325",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P326": {
+      "objekty": [
+        "C X+ | lýtková | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        34.4754,
+        102.0,
+        30.0
+      ],
+      "vrcholy": 1548,
+      "plocha_mm2": 8732.691,
+      "shodny_reprezentant": "P326",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P327": {
+      "objekty": [
+        "C X+ | lýtková | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 4e-06
+    },
+    "P328": {
+      "objekty": [
+        "C X+ | lýtková | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P329": {
+      "objekty": [
+        "C X+ | lýtková | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 4e-06
+    },
+    "P330": {
+      "objekty": [
+        "C X+ | lýtková | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P331": {
+      "objekty": [
+        "C X− | lýtková | sedlová vidlice se dvěma rameny"
+      ],
+      "obalky_mm": [
+        31.58,
+        82.6,
+        16.0
+      ],
+      "vrcholy": 1006,
+      "plocha_mm2": 6537.534,
+      "shodny_reprezentant": "P331",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P332": {
+      "objekty": [
+        "C X− | lýtková | vnější čelist"
+      ],
+      "obalky_mm": [
+        9.78,
+        48.6,
+        16.0
+      ],
+      "vrcholy": 296,
+      "plocha_mm2": 2905.192,
+      "shodny_reprezentant": "P332",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P333": {
+      "objekty": [
+        "C X− | lýtková | symetrická kazeta s průvlaky"
+      ],
+      "obalky_mm": [
+        34.4754,
+        102.0,
+        30.0
+      ],
+      "vrcholy": 1548,
+      "plocha_mm2": 8732.691,
+      "shodny_reprezentant": "P333",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P334": {
+      "objekty": [
+        "C X− | lýtková | přední M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 4e-06
+    },
+    "P335": {
+      "objekty": [
+        "C X− | lýtková | přední M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P336": {
+      "objekty": [
+        "C X− | lýtková | zadní M4 kazety"
+      ],
+      "obalky_mm": [
+        7.0,
+        7.0,
+        19.73
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 378.696,
+      "shodny_reprezentant": "P285",
+      "odchylka_od_reprezentanta_mm": 4e-06
+    },
+    "P337": {
+      "objekty": [
+        "C X− | lýtková | zadní M4 objímky"
+      ],
+      "obalky_mm": [
+        21.83,
+        7.0,
+        7.0
+      ],
+      "vrcholy": 300,
+      "plocha_mm2": 405.067,
+      "shodny_reprezentant": "P286",
+      "odchylka_od_reprezentanta_mm": 1e-06
+    },
+    "P338": {
+      "objekty": [
+        "B | L | nosič kyčle"
+      ],
+      "obalky_mm": [
+        33.0,
+        132.4339,
+        181.9797
+      ],
+      "vrcholy": 3194,
+      "plocha_mm2": 33752.22,
+      "shodny_reprezentant": "P338",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P339": {
+      "objekty": [
+        "C | L | přímá kotva s vedením"
+      ],
+      "obalky_mm": [
+        18.0,
+        109.3148,
+        48.9918
+      ],
+      "vrcholy": 1139,
+      "plocha_mm2": 9187.515,
+      "shodny_reprezentant": "P339",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P340": {
+      "objekty": [
+        "B | P | nosič kyčle"
+      ],
+      "obalky_mm": [
+        33.0,
+        132.4339,
+        181.9797
+      ],
+      "vrcholy": 3194,
+      "plocha_mm2": 33752.22,
+      "shodny_reprezentant": "P340",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P341": {
+      "objekty": [
+        "C | P | přímá kotva s vedením"
+      ],
+      "obalky_mm": [
+        18.0,
+        109.3148,
+        48.9918
+      ],
+      "vrcholy": 1139,
+      "plocha_mm2": 9187.516,
+      "shodny_reprezentant": "P341",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P342": {
+      "objekty": [
+        "C47 X+ | vyjímatelná měkká stélka"
+      ],
+      "obalky_mm": [
+        92.1867,
+        309.9282,
+        15.7631
+      ],
+      "vrcholy": 9870,
+      "plocha_mm2": 42404.145,
+      "shodny_reprezentant": "P342",
+      "odchylka_od_reprezentanta_mm": 0.0
+    },
+    "P343": {
+      "objekty": [
+        "C47 X− | vyjímatelná měkká stélka"
+      ],
+      "obalky_mm": [
+        92.1867,
+        309.9282,
+        15.7631
+      ],
+      "vrcholy": 9870,
+      "plocha_mm2": 42404.146,
+      "shodny_reprezentant": "P343",
+      "odchylka_od_reprezentanta_mm": 0.0
+    }
+  }
+}

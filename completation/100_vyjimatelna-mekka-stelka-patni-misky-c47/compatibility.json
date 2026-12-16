@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "article_id": "100",
+  "compatible_with": [
+    {
+      "variant": "47-x-plus",
+      "version": "0.1.0",
+      "article_id": "002",
+      "target_variant": "47-prava",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vložení do odpovídající tvarované patní misky EU 47.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/patni-misky-eu47/0.8.0/README.md"
+    },
+    {
+      "variant": "47-x-minus",
+      "version": "0.1.0",
+      "article_id": "002",
+      "target_variant": "47-leva",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Vložení do odpovídající tvarované patní misky EU 47.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/patni-misky-eu47/0.8.0/README.md"
+    }
+  ],
+  "dependencies": []
+}

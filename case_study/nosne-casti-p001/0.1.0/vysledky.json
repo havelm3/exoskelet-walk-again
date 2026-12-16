@@ -1,0 +1,2501 @@
+{
+  "datum": "2026-12-15",
+  "zdroj_sha256": "e370f817e53116ea492c27e4fb1a706fa1a2a0ea156cf5b5f0e9a91ff6a30553",
+  "hlavni_model_sha256": "e75333a885a45a74022a6976522a6e361b3b9f1c76cc518a3c48954f5a842de6",
+  "studie_sha256": "7361a9f49348df5c4258c2ea5e42524b0fe82330978378de0e4abf1ffae4ad11",
+  "konfigurace": {
+    "A": {
+      "varianta": "A",
+      "pocet_poloh": 21,
+      "pocet_novych_paru_pruniku": 0,
+      "nove_pary": [],
+      "pocet_poloh_s_novym_prunikem": 0,
+      "pocet_ztracenych_kontaktu_objimek": 0,
+      "ztracene_kontakty_objimek": [],
+      "min_vule_mm": 0.01001,
+      "nejblizsi_par_a_index_polohy": [
+        0,
+        "FIT X− | A | stehenní nosník mezi oběma klouby",
+        "Kyčel L | lepené sedlo překryvu"
+      ],
+      "max_chyba_konce_mm": 0.0,
+      "max_zmena_vule_objimek_mm": 0.0,
+      "nove_vady_site": false,
+      "samopruniky_jednotlivych_siti": {
+        "stehno X+": 4,
+        "stehno X−": 4,
+        "holen X+": 0,
+        "holen X−": 0
+      },
+      "nejhorsi_excentricita_mm": 33.3117,
+      "prumer_abs_krivosti_deg": 154.2526,
+      "soucet_delek_mm": 1186.5112,
+      "nejvetsi_rozpeti_stanic_mm": 26.7131,
+      "splnuje_relativni_geometricke_podminky": true
+    },
+    "B": {
+      "varianta": "B",
+      "pocet_poloh": 21,
+      "pocet_novych_paru_pruniku": 18,
+      "nove_pary": [
+        [
+          "A | stehenní nosník mezi oběma klouby",
+          "Kyčel P | měkký lem čelní clony"
+        ],
+        [
+          "A | stehenní nosník mezi oběma klouby",
+          "Kyčel P | rotující překryv"
+        ],
+        [
+          "A | stehenní nosník mezi oběma klouby",
+          "X+ | horní | přední svěrný M4"
+        ],
+        [
+          "A | stehenní nosník mezi oběma klouby",
+          "X+ | horní | přímá vidlice s vnitřní čelistí"
+        ],
+        [
+          "FIT X− | A | stehenní nosník mezi oběma klouby",
+          "Kyčel L | měkký lem čelní clony"
+        ],
+        [
+          "FIT X− | A | stehenní nosník mezi oběma klouby",
+          "Kyčel L | rotující překryv"
+        ],
+        [
+          "FIT X− | A | stehenní nosník mezi oběma klouby",
+          "X− | horní | přední svěrný M4"
+        ],
+        [
+          "FIT X− | A | stehenní nosník mezi oběma klouby",
+          "X− | horní | přímá vidlice s vnitřní čelistí"
+        ],
+        [
+          "FIT X− | Holenní spojka | koleno ke kotníku",
+          "Koleno L | měkký lem čelní clony"
+        ],
+        [
+          "FIT X− | Holenní spojka | koleno ke kotníku",
+          "Koleno L | rotující překryv"
+        ],
+        [
+          "FIT X− | Holenní spojka | koleno ke kotníku",
+          "Koleno L | vnitřní clona"
+        ],
+        [
+          "FIT X− | Holenní spojka | koleno ke kotníku",
+          "X− | lýtková | přímá vidlice s vnitřní čelistí"
+        ],
+        [
+          "FIT X− | Holenní spojka | koleno ke kotníku",
+          "X− | podkolenní | přímá vidlice s vnitřní čelistí"
+        ],
+        [
+          "Holenní spojka X+ | koleno ke kotníku",
+          "Koleno P | měkký lem čelní clony"
+        ],
+        [
+          "Holenní spojka X+ | koleno ke kotníku",
+          "Koleno P | rotující překryv"
+        ],
+        [
+          "Holenní spojka X+ | koleno ke kotníku",
+          "Koleno P | vnitřní clona"
+        ],
+        [
+          "Holenní spojka X+ | koleno ke kotníku",
+          "X+ | lýtková | přímá vidlice s vnitřní čelistí"
+        ],
+        [
+          "Holenní spojka X+ | koleno ke kotníku",
+          "X+ | podkolenní | přímá vidlice s vnitřní čelistí"
+        ]
+      ],
+      "pocet_poloh_s_novym_prunikem": 21,
+      "pocet_ztracenych_kontaktu_objimek": 0,
+      "ztracene_kontakty_objimek": [],
+      "min_vule_mm": 0.01001,
+      "nejblizsi_par_a_index_polohy": [
+        0,
+        "B | FIT X− | A | stehenní nosník mezi oběma klouby",
+        "Kyčel L | lepené sedlo překryvu"
+      ],
+      "max_chyba_konce_mm": 0.0,
+      "max_zmena_vule_objimek_mm": 21.955922,
+      "nove_vady_site": false,
+      "samopruniky_jednotlivych_siti": {
+        "stehno X+": 4,
+        "stehno X−": 4,
+        "holen X+": 0,
+        "holen X−": 0
+      },
+      "nejhorsi_excentricita_mm": 29.4941,
+      "prumer_abs_krivosti_deg": 19.37885,
+      "soucet_delek_mm": 1125.011,
+      "nejvetsi_rozpeti_stanic_mm": 4.2989,
+      "splnuje_relativni_geometricke_podminky": false
+    },
+    "C": {
+      "varianta": "C",
+      "pocet_poloh": 21,
+      "pocet_novych_paru_pruniku": 0,
+      "nove_pary": [],
+      "pocet_poloh_s_novym_prunikem": 0,
+      "pocet_ztracenych_kontaktu_objimek": 0,
+      "ztracene_kontakty_objimek": [],
+      "min_vule_mm": 0.01001,
+      "nejblizsi_par_a_index_polohy": [
+        0,
+        "C | FIT X− | A | stehenní nosník mezi oběma klouby",
+        "Kyčel L | lepené sedlo překryvu"
+      ],
+      "max_chyba_konce_mm": 0.0,
+      "max_zmena_vule_objimek_mm": 0.065591,
+      "nove_vady_site": false,
+      "samopruniky_jednotlivych_siti": {
+        "stehno X+": 4,
+        "stehno X−": 4,
+        "holen X+": 0,
+        "holen X−": 0
+      },
+      "nejhorsi_excentricita_mm": 29.4941,
+      "prumer_abs_krivosti_deg": 36.451275,
+      "soucet_delek_mm": 1126.8584,
+      "nejvetsi_rozpeti_stanic_mm": 0.0,
+      "splnuje_relativni_geometricke_podminky": true
+    },
+    "D": {
+      "varianta": "D",
+      "pocet_poloh": 21,
+      "pocet_novych_paru_pruniku": 0,
+      "nove_pary": [],
+      "pocet_poloh_s_novym_prunikem": 0,
+      "pocet_ztracenych_kontaktu_objimek": 0,
+      "ztracene_kontakty_objimek": [],
+      "min_vule_mm": 0.01001,
+      "nejblizsi_par_a_index_polohy": [
+        0,
+        "D | FIT X− | A | stehenní nosník mezi oběma klouby",
+        "Kyčel L | lepené sedlo překryvu"
+      ],
+      "max_chyba_konce_mm": 0.0,
+      "max_zmena_vule_objimek_mm": 0.000917,
+      "nove_vady_site": false,
+      "samopruniky_jednotlivych_siti": {
+        "stehno X+": 4,
+        "stehno X−": 4,
+        "holen X+": 0,
+        "holen X−": 0
+      },
+      "nejhorsi_excentricita_mm": 33.2322,
+      "prumer_abs_krivosti_deg": 120.93445,
+      "soucet_delek_mm": 1175.7121,
+      "nejvetsi_rozpeti_stanic_mm": 26.7132,
+      "splnuje_relativni_geometricke_podminky": true
+    }
+  },
+  "napojeni_nad_kolenem": [
+    {
+      "strana": "X+",
+      "varianta": "B",
+      "z_od_do_mm": [
+        573.2,
+        653.2
+      ],
+      "krok_mm": 2.0,
+      "pocet_rezu": 41,
+      "prah_uhlu_deg": 0.01,
+      "projekce": {
+        "celni_XZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            -0.00147,
+            0.1252
+          ]
+        },
+        "bocni_YZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            -0.00029,
+            1.83136
+          ]
+        }
+      },
+      "max_odchylka_spolecneho_rozhrani_mm": 0.0,
+      "max_rozdil_B_C_do_z_639_2_mm": 0.0
+    },
+    {
+      "strana": "X+",
+      "varianta": "C",
+      "z_od_do_mm": [
+        573.2,
+        653.2
+      ],
+      "krok_mm": 2.0,
+      "pocet_rezu": 41,
+      "prah_uhlu_deg": 0.01,
+      "projekce": {
+        "celni_XZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            0.00811,
+            0.71129
+          ]
+        },
+        "bocni_YZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            -0.00029,
+            1.83136
+          ]
+        }
+      },
+      "max_odchylka_spolecneho_rozhrani_mm": 0.0,
+      "max_rozdil_B_C_do_z_639_2_mm": 0.0
+    },
+    {
+      "strana": "X−",
+      "varianta": "B",
+      "z_od_do_mm": [
+        573.2,
+        653.2
+      ],
+      "krok_mm": 2.0,
+      "pocet_rezu": 41,
+      "prah_uhlu_deg": 0.01,
+      "projekce": {
+        "celni_XZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            -0.00022,
+            0.1256
+          ]
+        },
+        "bocni_YZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            -0.00031,
+            1.83148
+          ]
+        }
+      },
+      "max_odchylka_spolecneho_rozhrani_mm": 0.0,
+      "max_rozdil_B_C_do_z_639_2_mm": 0.0
+    },
+    {
+      "strana": "X−",
+      "varianta": "C",
+      "z_od_do_mm": [
+        573.2,
+        653.2
+      ],
+      "krok_mm": 2.0,
+      "pocet_rezu": 41,
+      "prah_uhlu_deg": 0.01,
+      "projekce": {
+        "celni_XZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            0.00986,
+            0.71107
+          ]
+        },
+        "bocni_YZ": {
+          "zmeny_znamenka_krivosti": 0,
+          "nejvetsi_zpetny_krok_mm": 0.0,
+          "nejmensi_a_nejvetsi_zmena_tecny_deg": [
+            -0.00031,
+            1.83148
+          ]
+        }
+      },
+      "max_odchylka_spolecneho_rozhrani_mm": 0.0,
+      "max_rozdil_B_C_do_z_639_2_mm": 0.0
+    }
+  ],
+  "doporuceni": {
+    "varianta": "C",
+    "kriteria": "Vůči A žádné nové nepovolené kolizní páry, ztracené dotyky objímek ani nové vady sítě. Chyba konce pod 0,01 mm. U převzatých objímek odchylka vůle pod 0,01 mm. U nových C kladná vůle obou tvarových ploch, v součtu menší než otevření dělené objímky 0,44 mm, volný servis, obě oka a štěrbiny, všech 56 sítí a 21 poloh. Poté nejhorší geometrická excentricita, křivost, délka a rozpětí stanic."
+  },
+  "osove_nominaly_a_vylozeni": [
+    {
+      "segment": "stehno",
+      "strana": "X+",
+      "stanice": "horní",
+      "navrzeny_osovy_nominal_mm": 32.0,
+      "aktualni_vzdalenost_os_mm": 32.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 28.5,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 28.5
+    },
+    {
+      "segment": "stehno",
+      "strana": "X+",
+      "stanice": "dolní",
+      "navrzeny_osovy_nominal_mm": 32.0,
+      "aktualni_vzdalenost_os_mm": 32.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 28.951,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 28.951
+    },
+    {
+      "segment": "stehno",
+      "strana": "X−",
+      "stanice": "horní",
+      "navrzeny_osovy_nominal_mm": 32.0,
+      "aktualni_vzdalenost_os_mm": 32.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 28.5,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 28.5
+    },
+    {
+      "segment": "stehno",
+      "strana": "X−",
+      "stanice": "dolní",
+      "navrzeny_osovy_nominal_mm": 32.0,
+      "aktualni_vzdalenost_os_mm": 32.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 28.951,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 28.951
+    },
+    {
+      "segment": "holen",
+      "strana": "X+",
+      "stanice": "podkolenní",
+      "navrzeny_osovy_nominal_mm": 24.0,
+      "aktualni_vzdalenost_os_mm": 24.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 20.5,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 20.5
+    },
+    {
+      "segment": "holen",
+      "strana": "X+",
+      "stanice": "lýtková",
+      "navrzeny_osovy_nominal_mm": 24.0,
+      "aktualni_vzdalenost_os_mm": 24.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 20.729,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 20.7294
+    },
+    {
+      "segment": "holen",
+      "strana": "X−",
+      "stanice": "podkolenní",
+      "navrzeny_osovy_nominal_mm": 24.0,
+      "aktualni_vzdalenost_os_mm": 24.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 20.5,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 20.5
+    },
+    {
+      "segment": "holen",
+      "strana": "X−",
+      "stanice": "lýtková",
+      "navrzeny_osovy_nominal_mm": 24.0,
+      "aktualni_vzdalenost_os_mm": 24.0,
+      "posun_stredu_ok_mm": 0.0,
+      "navrzene_prime_vylozeni_od_povrchu_mm": 20.759,
+      "aktualni_prime_vylozeni_od_povrchu_mm": 20.7592
+    }
+  ],
+  "nominal_overeni": "C má modelované a prověřené úchyty s novými polohami ok. U A, B, D se nadále používají výchozí pozice a případné sjednocení je návrhový cíl.",
+  "uchyty_C": {
+    "pocet_dilu": 56,
+    "kontrola_21_poloh": true,
+    "stanice": [
+      {
+        "strana": "X+",
+        "stanice": "horní",
+        "segment": "stehno",
+        "vylozeni_os_mm": 32.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 28.5,
+        "roztec_ok_mm": 86.0,
+        "odchylka_zrcadleni_kazety_mm": 8e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.1598,
+          0.1602
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              32.0,
+              -43.00000190734863
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.599
+          },
+          {
+            "osa_mistni_mm": [
+              32.0,
+              43.000003814697266
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.599
+          }
+        ]
+      },
+      {
+        "strana": "X−",
+        "stanice": "horní",
+        "segment": "stehno",
+        "vylozeni_os_mm": 32.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 28.5,
+        "roztec_ok_mm": 86.0,
+        "odchylka_zrcadleni_kazety_mm": 8e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.1598,
+          0.1601
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              31.999984741210938,
+              -43.00000190734863
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.599
+          },
+          {
+            "osa_mistni_mm": [
+              31.999984741210938,
+              43.0
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.599
+          }
+        ]
+      },
+      {
+        "strana": "X+",
+        "stanice": "dolní",
+        "segment": "stehno",
+        "vylozeni_os_mm": 32.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 28.951,
+        "roztec_ok_mm": 78.0,
+        "odchylka_zrcadleni_kazety_mm": 8e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.1643,
+          0.1562
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              32.0,
+              -39.00000190734863
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          },
+          {
+            "osa_mistni_mm": [
+              32.0,
+              39.000003814697266
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.599
+          }
+        ]
+      },
+      {
+        "strana": "X−",
+        "stanice": "dolní",
+        "segment": "stehno",
+        "vylozeni_os_mm": 32.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 28.951,
+        "roztec_ok_mm": 78.0,
+        "odchylka_zrcadleni_kazety_mm": 8e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.1642,
+          0.1562
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              32.0,
+              -39.000003814697266
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.599
+          },
+          {
+            "osa_mistni_mm": [
+              32.0,
+              39.0
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              19.9999
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          }
+        ]
+      },
+      {
+        "strana": "X+",
+        "stanice": "podkolenní",
+        "segment": "holen",
+        "vylozeni_os_mm": 24.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 20.5,
+        "roztec_ok_mm": 72.0,
+        "odchylka_zrcadleni_kazety_mm": 8e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.1597,
+          0.1603
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              23.99999237060547,
+              -36.000003814697266
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          },
+          {
+            "osa_mistni_mm": [
+              23.99999237060547,
+              36.0
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          }
+        ]
+      },
+      {
+        "strana": "X−",
+        "stanice": "podkolenní",
+        "segment": "holen",
+        "vylozeni_os_mm": 24.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 20.5,
+        "roztec_ok_mm": 72.0,
+        "odchylka_zrcadleni_kazety_mm": 4e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.1597,
+          0.1603
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              23.99999237060547,
+              -36.000003814697266
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          },
+          {
+            "osa_mistni_mm": [
+              23.99999237060547,
+              36.0
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          }
+        ]
+      },
+      {
+        "strana": "X+",
+        "stanice": "lýtková",
+        "segment": "holen",
+        "vylozeni_os_mm": 24.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 20.7294,
+        "roztec_ok_mm": 67.0,
+        "odchylka_zrcadleni_kazety_mm": 4e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.2195,
+          0.2026
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              24.0,
+              -33.5
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          },
+          {
+            "osa_mistni_mm": [
+              24.0,
+              33.50000286102295
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          }
+        ]
+      },
+      {
+        "strana": "X−",
+        "stanice": "lýtková",
+        "segment": "holen",
+        "vylozeni_os_mm": 24.0,
+        "vylozeni_od_povrchu_po_stred_ok_mm": 20.7592,
+        "roztec_ok_mm": 67.0,
+        "odchylka_zrcadleni_kazety_mm": 8e-06,
+        "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+        "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+          0.193,
+          0.2303
+        ],
+        "dve_vule_vidlice_mm": [
+          0.23,
+          0.23
+        ],
+        "oka": [
+          {
+            "osa_mistni_mm": [
+              24.0,
+              -33.50000190734863
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          },
+          {
+            "osa_mistni_mm": [
+              24.0,
+              33.49999809265137
+            ],
+            "pruvlak_sirka_vyska_mm": [
+              4.0,
+              20.0
+            ],
+            "jazyk_sirka_vyska_mm": [
+              14.0,
+              7.9
+            ],
+            "plocha_jazyka_mm2": 110.6
+          }
+        ]
+      }
+    ],
+    "pocet_servisnich_drah": 24,
+    "servisni_drahy_s_prunikem": 0
+  },
+  "nosniky": [
+    {
+      "varianta": "A",
+      "segment": "stehno",
+      "strana": "X+",
+      "objekt": "A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          219.0,
+          4.0,
+          510.0
+        ],
+        [
+          259.0,
+          32.0,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 330.888,
+        "tetiva_mm": 313.6002,
+        "prodlouzeni_mm": 17.2878,
+        "max_odstup_mm": 27.3599,
+        "rms_odstup_mm": 15.0377,
+        "absolutni_krivost_deg": 160.9762,
+        "max_krivost_na_mm": 0.080303,
+        "min_polomer_mm": 12.4528,
+        "zmeny_znamenka": {
+          "celni_XZ": 5,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 28.1273,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 14.3371,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 43.5048,
+            "zmena_tecny_deg": 34.5756
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.115,
+            "zmena_tecny_deg": 11.0515
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 0.0
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            237.7529,
+            21.3579,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            271.5,
+            31.979799270629883,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 35.3792,
+          "od_povrchu_po_stred_ok_mm": 31.71
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            224.0196,
+            6.5485,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            231.47720336914062,
+            10.962699890136719,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 8.6661,
+          "od_povrchu_po_stred_ok_mm": 5.123
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 22.0226,
+      "rozpeti_stanic_mm": 26.7131,
+      "smerodatna_odchylka_stanic_mm": 13.3565,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4104,
+      "objem_celku_mm3": 179753.047,
+      "objemova_proxy_mm3": 57710.30859375,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 0.0,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "B",
+      "segment": "stehno",
+      "strana": "X+",
+      "objekt": "B | A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          219.0,
+          4.0,
+          510.0
+        ],
+        [
+          259.0,
+          32.0,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 313.615,
+        "tetiva_mm": 313.5314,
+        "prodlouzeni_mm": 0.0836,
+        "max_odstup_mm": 1.1559,
+        "rms_odstup_mm": 0.7266,
+        "absolutni_krivost_deg": 15.8199,
+        "max_krivost_na_mm": 0.0099996,
+        "min_polomer_mm": 100.0036,
+        "zmeny_znamenka": {
+          "celni_XZ": 1,
+          "bocni_YZ": 1
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 29.494,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 21.0073,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 63.4915,
+            "delka_mm": 62.2704,
+            "zmena_tecny_deg": 3.1131
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.2265,
+            "zmena_tecny_deg": 6.0019
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 27.425
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            237.7529,
+            21.3579,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            265.5646057128906,
+            27.385400772094727,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 28.4573,
+          "od_povrchu_po_stred_ok_mm": 24.876
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            224.0196,
+            6.5485,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            256.5639953613281,
+            10.266400337219238,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 32.756,
+          "od_povrchu_po_stred_ok_mm": 29.6872
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 30.6067,
+      "rozpeti_stanic_mm": 4.2987,
+      "smerodatna_odchylka_stanic_mm": 2.1494,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4104,
+      "objem_celku_mm3": 179753.234,
+      "objemova_proxy_mm3": 54697.71484375,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 3.8e-05,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "C",
+      "segment": "stehno",
+      "strana": "X+",
+      "objekt": "C | A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          219.0,
+          4.0,
+          510.0
+        ],
+        [
+          259.0,
+          32.0,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 314.0947,
+        "tetiva_mm": 313.5314,
+        "prodlouzeni_mm": 0.5633,
+        "max_odstup_mm": 5.3116,
+        "rms_odstup_mm": 3.3879,
+        "absolutni_krivost_deg": 35.9843,
+        "max_krivost_na_mm": 0.0089495,
+        "min_polomer_mm": 111.7379,
+        "zmeny_znamenka": {
+          "celni_XZ": 2,
+          "bocni_YZ": 1
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 29.494,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 23.8312,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 63.4915,
+            "delka_mm": 62.2704,
+            "zmena_tecny_deg": 3.1131
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.1814,
+            "zmena_tecny_deg": 5.3136
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 27.425
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            236.5422,
+            27.3854,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            268.5422058105469,
+            27.385400772094727,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 32.0,
+          "od_povrchu_po_stred_ok_mm": 28.5,
+          "puvodni_merici_bod_mm": [
+            237.7529,
+            21.3579,
+            837.6251
+          ],
+          "puvodni_vzdalenost_mm": 31.3737
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            224.5969,
+            10.2664,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            256.5968933105469,
+            10.266400337219238,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 32.0,
+          "od_povrchu_po_stred_ok_mm": 28.951,
+          "puvodni_merici_bod_mm": [
+            224.0196,
+            6.5485,
+            647.025
+          ],
+          "puvodni_vzdalenost_mm": 32.7887
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 32.0,
+      "rozpeti_stanic_mm": 0.0,
+      "smerodatna_odchylka_stanic_mm": 0.0,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4104,
+      "objem_celku_mm3": 179753.125,
+      "objemova_proxy_mm3": 54781.3828125,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 3.8e-05,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "D",
+      "segment": "stehno",
+      "strana": "X+",
+      "objekt": "D | A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          219.0,
+          4.0,
+          510.0
+        ],
+        [
+          259.0,
+          32.0,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 326.1785,
+        "tetiva_mm": 313.6002,
+        "prodlouzeni_mm": 12.5783,
+        "max_odstup_mm": 26.9429,
+        "rms_odstup_mm": 13.2621,
+        "absolutni_krivost_deg": 107.2751,
+        "max_krivost_na_mm": 0.0187676,
+        "min_polomer_mm": 53.2833,
+        "zmeny_znamenka": {
+          "celni_XZ": 2,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 28.1274,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 16.6082,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 62.6251,
+            "delka_mm": 69.2177,
+            "zmena_tecny_deg": 44.8054
+          },
+          {
+            "vyska_mm": 44.3749,
+            "delka_mm": 44.1778,
+            "zmena_tecny_deg": 4.9346
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 8.5447
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            237.7529,
+            21.3579,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            271.5,
+            31.979799270629883,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 35.3792,
+          "od_povrchu_po_stred_ok_mm": 31.71
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            224.0196,
+            6.5485,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            231.47720336914062,
+            10.962699890136719,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 8.666,
+          "od_povrchu_po_stred_ok_mm": 5.123
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 22.0226,
+      "rozpeti_stanic_mm": 26.7132,
+      "smerodatna_odchylka_stanic_mm": 13.3566,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4104,
+      "objem_celku_mm3": 179753.297,
+      "objemova_proxy_mm3": 56888.921875,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 5.8e-05,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "A",
+      "segment": "stehno",
+      "strana": "X−",
+      "objekt": "FIT X− | A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "FIT X− | A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          -211.0,
+          4.0,
+          510.0
+        ],
+        [
+          -251.0,
+          31.9999,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 330.888,
+        "tetiva_mm": 313.6002,
+        "prodlouzeni_mm": 17.2878,
+        "max_odstup_mm": 27.3599,
+        "rms_odstup_mm": 15.0377,
+        "absolutni_krivost_deg": 160.9763,
+        "max_krivost_na_mm": 0.0803029,
+        "min_polomer_mm": 12.4528,
+        "zmeny_znamenka": {
+          "celni_XZ": 5,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 28.1273,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 14.3371,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 43.5048,
+            "zmena_tecny_deg": 34.5756
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.115,
+            "zmena_tecny_deg": 11.0519
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 0.0
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            -229.7529,
+            21.3579,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            -263.5,
+            31.979700088500977,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 35.3792,
+          "od_povrchu_po_stred_ok_mm": 31.71
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            -216.0195,
+            6.5485,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            -223.47720336914062,
+            10.962699890136719,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 8.6661,
+          "od_povrchu_po_stred_ok_mm": 5.1231
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 22.0226,
+      "rozpeti_stanic_mm": 26.7131,
+      "smerodatna_odchylka_stanic_mm": 13.3565,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4099,
+      "objem_celku_mm3": 179753.047,
+      "objemova_proxy_mm3": 57710.1484375,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 0.0,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "B",
+      "segment": "stehno",
+      "strana": "X−",
+      "objekt": "B | FIT X− | A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "FIT X− | A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          -211.0,
+          4.0,
+          510.0
+        ],
+        [
+          -251.0,
+          31.9999,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 313.615,
+        "tetiva_mm": 313.5314,
+        "prodlouzeni_mm": 0.0836,
+        "max_odstup_mm": 1.1559,
+        "rms_odstup_mm": 0.7266,
+        "absolutni_krivost_deg": 15.8191,
+        "max_krivost_na_mm": 0.0099999,
+        "min_polomer_mm": 100.001,
+        "zmeny_znamenka": {
+          "celni_XZ": 1,
+          "bocni_YZ": 1
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 29.4941,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 21.0072,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 63.4915,
+            "delka_mm": 62.2704,
+            "zmena_tecny_deg": 3.1127
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.2265,
+            "zmena_tecny_deg": 6.0022
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 27.425
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            -229.7529,
+            21.3579,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            -257.56451416015625,
+            27.385299682617188,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 28.4572,
+          "od_povrchu_po_stred_ok_mm": 24.876
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            -216.0195,
+            6.5485,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            -248.56390380859375,
+            10.266300201416016,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 32.7561,
+          "od_povrchu_po_stred_ok_mm": 29.6873
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 30.6067,
+      "rozpeti_stanic_mm": 4.2989,
+      "smerodatna_odchylka_stanic_mm": 2.1495,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4099,
+      "objem_celku_mm3": 179753.125,
+      "objemova_proxy_mm3": 54697.5625,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 3.4e-05,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "C",
+      "segment": "stehno",
+      "strana": "X−",
+      "objekt": "C | FIT X− | A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "FIT X− | A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          -211.0,
+          4.0,
+          510.0
+        ],
+        [
+          -251.0,
+          31.9999,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 314.0947,
+        "tetiva_mm": 313.5314,
+        "prodlouzeni_mm": 0.5633,
+        "max_odstup_mm": 5.3116,
+        "rms_odstup_mm": 3.3879,
+        "absolutni_krivost_deg": 35.9846,
+        "max_krivost_na_mm": 0.0089495,
+        "min_polomer_mm": 111.7378,
+        "zmeny_znamenka": {
+          "celni_XZ": 2,
+          "bocni_YZ": 1
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 29.4941,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 23.8312,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 63.4915,
+            "delka_mm": 62.2704,
+            "zmena_tecny_deg": 3.1127
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.1814,
+            "zmena_tecny_deg": 5.3135
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 27.425
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            -228.5421,
+            27.3853,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            -260.5421142578125,
+            27.385299682617188,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 32.0,
+          "od_povrchu_po_stred_ok_mm": 28.5,
+          "puvodni_merici_bod_mm": [
+            -229.7529,
+            21.3579,
+            837.6251
+          ],
+          "puvodni_vzdalenost_mm": 31.3736
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            -216.5968,
+            10.2663,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            -248.5968017578125,
+            10.266300201416016,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 32.0,
+          "od_povrchu_po_stred_ok_mm": 28.951,
+          "puvodni_merici_bod_mm": [
+            -216.0195,
+            6.5485,
+            647.025
+          ],
+          "puvodni_vzdalenost_mm": 32.7888
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 32.0,
+      "rozpeti_stanic_mm": 0.0,
+      "smerodatna_odchylka_stanic_mm": 0.0,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4099,
+      "objem_celku_mm3": 179753.141,
+      "objemova_proxy_mm3": 54781.2265625,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 3.4e-05,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "D",
+      "segment": "stehno",
+      "strana": "X−",
+      "objekt": "D | FIT X− | A | stehenní nosník mezi oběma klouby",
+      "zdrojovy_objekt": "FIT X− | A | stehenní nosník mezi oběma klouby",
+      "klouby_mm": [
+        [
+          -211.0,
+          4.0,
+          510.0
+        ],
+        [
+          -251.0,
+          31.9999,
+          930.0001
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 326.1785,
+        "tetiva_mm": 313.6002,
+        "prodlouzeni_mm": 12.5783,
+        "max_odstup_mm": 26.9429,
+        "rms_odstup_mm": 13.2621,
+        "absolutni_krivost_deg": 107.2736,
+        "max_krivost_na_mm": 0.0187675,
+        "min_polomer_mm": 53.2836,
+        "zmeny_znamenka": {
+          "celni_XZ": 2,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 28.1274,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 16.6082,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 62.6251,
+            "delka_mm": 69.2177,
+            "zmena_tecny_deg": 44.8052
+          },
+          {
+            "vyska_mm": 44.3749,
+            "delka_mm": 44.1778,
+            "zmena_tecny_deg": 4.9337
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 8.5447
+      },
+      "stanice": [
+        {
+          "nazev": "horní",
+          "merici_bod_mm": [
+            -229.7529,
+            21.3579,
+            837.6251
+          ],
+          "stred_nosniku_mm": [
+            -263.5,
+            31.979700088500977,
+            837.6251220703125
+          ],
+          "vzdalenost_mm": 35.3792,
+          "od_povrchu_po_stred_ok_mm": 31.71
+        },
+        {
+          "nazev": "dolní",
+          "merici_bod_mm": [
+            -216.0195,
+            6.5485,
+            647.025
+          ],
+          "stred_nosniku_mm": [
+            -223.47720336914062,
+            10.962699890136719,
+            647.0250244140625
+          ],
+          "vzdalenost_mm": 8.6661,
+          "od_povrchu_po_stred_ok_mm": 5.123
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 22.0226,
+      "rozpeti_stanic_mm": 26.7131,
+      "smerodatna_odchylka_stanic_mm": 13.3565,
+      "rez_z_mm": 733.2,
+      "plocha_rezu_mm2": 174.4099,
+      "objem_celku_mm3": 179753.047,
+      "objemova_proxy_mm3": 56888.76171875,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 5.7e-05,
+      "pevna_sedla_z_mm": [
+        [
+          830.4251,
+          844.8251
+        ],
+        [
+          639.8251,
+          654.225
+        ]
+      ]
+    },
+    {
+      "varianta": "A",
+      "segment": "holen",
+      "strana": "X+",
+      "objekt": "Holenní spojka X+ | koleno ke kotníku",
+      "zdrojovy_objekt": "Holenní spojka X+ | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          208.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          219.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 262.3676,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 13.578,
+        "max_odstup_mm": 27.1088,
+        "rms_odstup_mm": 16.5441,
+        "absolutni_krivost_deg": 147.529,
+        "max_krivost_na_mm": 0.0568775,
+        "min_polomer_mm": 17.5816,
+        "zmeny_znamenka": {
+          "celni_XZ": 5,
+          "bocni_YZ": 6
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 33.3117,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 20.8171,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.094,
+            "zmena_tecny_deg": 11.7366
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 35.4009,
+            "zmena_tecny_deg": 45.3558
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 0.0
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            205.8751,
+            3.5004,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            249.5,
+            4.0,
+            412.625
+          ],
+          "vzdalenost_mm": 43.6278,
+          "od_povrchu_po_stred_ok_mm": 40.1275
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            196.8452,
+            9.5,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            223.87559509277344,
+            0.9345999956130981,
+            299.625
+          ],
+          "vzdalenost_mm": 28.3551,
+          "od_povrchu_po_stred_ok_mm": 24.9804
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 35.9915,
+      "rozpeti_stanic_mm": 15.2727,
+      "smerodatna_odchylka_stanic_mm": 7.6364,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7451,
+      "objem_celku_mm3": 87456.461,
+      "objemova_proxy_mm3": 46372.1953125,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 0.0,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    },
+    {
+      "varianta": "B",
+      "segment": "holen",
+      "strana": "X+",
+      "objekt": "B | Holenní spojka X+ | koleno ke kotníku",
+      "zdrojovy_objekt": "Holenní spojka X+ | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          208.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          219.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 248.8905,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 0.1009,
+        "max_odstup_mm": 0.8606,
+        "rms_odstup_mm": 0.2556,
+        "absolutni_krivost_deg": 22.9383,
+        "max_krivost_na_mm": 0.0108183,
+        "min_polomer_mm": 92.4357,
+        "zmeny_znamenka": {
+          "celni_XZ": 3,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 10.2197,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 5.393,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.1638,
+            "zmena_tecny_deg": 4.7625
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.1409,
+            "zmena_tecny_deg": 5.1546
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 27.1915
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            205.8751,
+            3.5004,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            223.74130249023438,
+            2.750499963760376,
+            412.625
+          ],
+          "vzdalenost_mm": 17.8819,
+          "od_povrchu_po_stred_ok_mm": 14.3788
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            196.8452,
+            9.5,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            215.08770751953125,
+            0.20819999277591705,
+            299.625
+          ],
+          "vzdalenost_mm": 20.4726,
+          "od_povrchu_po_stred_ok_mm": 16.8978
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 19.1773,
+      "rozpeti_stanic_mm": 2.5907,
+      "smerodatna_odchylka_stanic_mm": 1.2953,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7451,
+      "objem_celku_mm3": 87456.461,
+      "objemova_proxy_mm3": 43990.1796875,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 1.7e-05,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    },
+    {
+      "varianta": "C",
+      "segment": "holen",
+      "strana": "X+",
+      "objekt": "C | Holenní spojka X+ | koleno ke kotníku",
+      "zdrojovy_objekt": "Holenní spojka X+ | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          208.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          219.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 249.3345,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 0.5449,
+        "max_odstup_mm": 5.9825,
+        "rms_odstup_mm": 4.2058,
+        "absolutni_krivost_deg": 36.9179,
+        "max_krivost_na_mm": 0.017077,
+        "min_polomer_mm": 58.5582,
+        "zmeny_znamenka": {
+          "celni_XZ": 4,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 11.0876,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 8.5609,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.5495,
+            "zmena_tecny_deg": 8.8594
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.0179,
+            "zmena_tecny_deg": 1.5716
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 22.2548
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            203.6247,
+            2.7505,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            227.62469482421875,
+            2.750499963760376,
+            412.625
+          ],
+          "vzdalenost_mm": 24.0,
+          "od_povrchu_po_stred_ok_mm": 20.5,
+          "puvodni_merici_bod_mm": [
+            205.8751,
+            3.5004,
+            412.625
+          ],
+          "puvodni_vzdalenost_mm": 21.7625
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            196.156,
+            0.2082,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            220.156005859375,
+            0.20819999277591705,
+            299.625
+          ],
+          "vzdalenost_mm": 24.0,
+          "od_povrchu_po_stred_ok_mm": 20.7294,
+          "puvodni_merici_bod_mm": [
+            196.8452,
+            9.5,
+            299.625
+          ],
+          "puvodni_vzdalenost_mm": 25.0944
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 24.0,
+      "rozpeti_stanic_mm": 0.0,
+      "smerodatna_odchylka_stanic_mm": 0.0,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7451,
+      "objem_celku_mm3": 87456.477,
+      "objemova_proxy_mm3": 44068.65625,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 2e-05,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    },
+    {
+      "varianta": "D",
+      "segment": "holen",
+      "strana": "X+",
+      "objekt": "D | Holenní spojka X+ | koleno ke kotníku",
+      "zdrojovy_objekt": "Holenní spojka X+ | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          208.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          219.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 261.6776,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 12.888,
+        "max_odstup_mm": 26.6296,
+        "rms_odstup_mm": 15.6229,
+        "absolutni_krivost_deg": 134.5945,
+        "max_krivost_na_mm": 0.0568776,
+        "min_polomer_mm": 17.5816,
+        "zmeny_znamenka": {
+          "celni_XZ": 7,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 33.2322,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 19.9403,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 72.225,
+            "delka_mm": 73.7961,
+            "zmena_tecny_deg": 18.3427
+          },
+          {
+            "vyska_mm": 48.3749,
+            "delka_mm": 56.1037,
+            "zmena_tecny_deg": 0.0
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 3.5303
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            205.8751,
+            3.5004,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            249.5,
+            4.0,
+            412.625
+          ],
+          "vzdalenost_mm": 43.6278,
+          "od_povrchu_po_stred_ok_mm": 40.1275
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            196.8452,
+            9.5,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            223.87559509277344,
+            0.9345999956130981,
+            299.625
+          ],
+          "vzdalenost_mm": 28.3551,
+          "od_povrchu_po_stred_ok_mm": 24.9804
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 35.9915,
+      "rozpeti_stanic_mm": 15.2727,
+      "smerodatna_odchylka_stanic_mm": 7.6364,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7451,
+      "objem_celku_mm3": 87456.477,
+      "objemova_proxy_mm3": 46250.2421875,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 2e-05,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    },
+    {
+      "varianta": "A",
+      "segment": "holen",
+      "strana": "X−",
+      "objekt": "FIT X− | Holenní spojka | koleno ke kotníku",
+      "zdrojovy_objekt": "FIT X− | Holenní spojka | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          -200.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          -211.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 262.3676,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 13.578,
+        "max_odstup_mm": 27.1088,
+        "rms_odstup_mm": 16.5441,
+        "absolutni_krivost_deg": 147.5289,
+        "max_krivost_na_mm": 0.0568776,
+        "min_polomer_mm": 17.5816,
+        "zmeny_znamenka": {
+          "celni_XZ": 5,
+          "bocni_YZ": 6
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 33.3116,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 20.8171,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.094,
+            "zmena_tecny_deg": 11.7367
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 35.4009,
+            "zmena_tecny_deg": 45.3558
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 0.0
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            -197.8751,
+            3.5004,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            -241.5,
+            4.0,
+            412.625
+          ],
+          "vzdalenost_mm": 43.6278,
+          "od_povrchu_po_stred_ok_mm": 40.1275
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            -188.8452,
+            9.5,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            -215.87559509277344,
+            0.934499979019165,
+            299.625
+          ],
+          "vzdalenost_mm": 28.3551,
+          "od_povrchu_po_stred_ok_mm": 25.0082
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 35.9915,
+      "rozpeti_stanic_mm": 15.2727,
+      "smerodatna_odchylka_stanic_mm": 7.6364,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7446,
+      "objem_celku_mm3": 87431.25,
+      "objemova_proxy_mm3": 46372.06640625,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 0.0,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    },
+    {
+      "varianta": "B",
+      "segment": "holen",
+      "strana": "X−",
+      "objekt": "B | FIT X− | Holenní spojka | koleno ke kotníku",
+      "zdrojovy_objekt": "FIT X− | Holenní spojka | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          -200.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          -211.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 248.8905,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 0.1009,
+        "max_odstup_mm": 0.8606,
+        "rms_odstup_mm": 0.2556,
+        "absolutni_krivost_deg": 22.9381,
+        "max_krivost_na_mm": 0.0108184,
+        "min_polomer_mm": 92.4349,
+        "zmeny_znamenka": {
+          "celni_XZ": 3,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 10.2197,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 5.393,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.1638,
+            "zmena_tecny_deg": 4.7625
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.1409,
+            "zmena_tecny_deg": 5.1548
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 27.1915
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            -197.8751,
+            3.5004,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            -215.74119567871094,
+            2.750499963760376,
+            412.625
+          ],
+          "vzdalenost_mm": 17.8819,
+          "od_povrchu_po_stred_ok_mm": 14.3788
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            -188.8452,
+            9.5,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            -207.08770751953125,
+            0.20819999277591705,
+            299.625
+          ],
+          "vzdalenost_mm": 20.4726,
+          "od_povrchu_po_stred_ok_mm": 16.9255
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 19.1773,
+      "rozpeti_stanic_mm": 2.5907,
+      "smerodatna_odchylka_stanic_mm": 1.2953,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7446,
+      "objem_celku_mm3": 87431.281,
+      "objemova_proxy_mm3": 43990.05859375,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 1.7e-05,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    },
+    {
+      "varianta": "C",
+      "segment": "holen",
+      "strana": "X−",
+      "objekt": "C | FIT X− | Holenní spojka | koleno ke kotníku",
+      "zdrojovy_objekt": "FIT X− | Holenní spojka | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          -200.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          -211.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 249.3345,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 0.5449,
+        "max_odstup_mm": 5.9825,
+        "rms_odstup_mm": 4.2058,
+        "absolutni_krivost_deg": 36.9183,
+        "max_krivost_na_mm": 0.0170773,
+        "min_polomer_mm": 58.5571,
+        "zmeny_znamenka": {
+          "celni_XZ": 4,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 11.0876,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 8.561,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.5495,
+            "zmena_tecny_deg": 8.8594
+          },
+          {
+            "vyska_mm": 32.0,
+            "delka_mm": 32.0179,
+            "zmena_tecny_deg": 1.5716
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 22.2548
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            -195.6247,
+            2.7505,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            -219.62469482421875,
+            2.750499963760376,
+            412.625
+          ],
+          "vzdalenost_mm": 24.0,
+          "od_povrchu_po_stred_ok_mm": 20.5,
+          "puvodni_merici_bod_mm": [
+            -197.8751,
+            3.5004,
+            412.625
+          ],
+          "puvodni_vzdalenost_mm": 21.7625
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            -188.1559,
+            0.2082,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            -212.156005859375,
+            0.20819999277591705,
+            299.625
+          ],
+          "vzdalenost_mm": 24.0,
+          "od_povrchu_po_stred_ok_mm": 20.7592,
+          "puvodni_merici_bod_mm": [
+            -188.8452,
+            9.5,
+            299.625
+          ],
+          "puvodni_vzdalenost_mm": 25.0944
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 24.0,
+      "rozpeti_stanic_mm": 0.0,
+      "smerodatna_odchylka_stanic_mm": 0.0,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7446,
+      "objem_celku_mm3": 87431.273,
+      "objemova_proxy_mm3": 44068.53515625,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 1.4e-05,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    },
+    {
+      "varianta": "D",
+      "segment": "holen",
+      "strana": "X−",
+      "objekt": "D | FIT X− | Holenní spojka | koleno ke kotníku",
+      "zdrojovy_objekt": "FIT X− | Holenní spojka | koleno ke kotníku",
+      "klouby_mm": [
+        [
+          -200.9997,
+          -5.1834,
+          104.0
+        ],
+        [
+          -211.0,
+          4.0,
+          510.0
+        ]
+      ],
+      "metriky": {
+        "delka_mm": 261.6775,
+        "tetiva_mm": 248.7896,
+        "prodlouzeni_mm": 12.888,
+        "max_odstup_mm": 26.6296,
+        "rms_odstup_mm": 15.6229,
+        "absolutni_krivost_deg": 134.5946,
+        "max_krivost_na_mm": 0.0568776,
+        "min_polomer_mm": 17.5816,
+        "zmeny_znamenka": {
+          "celni_XZ": 7,
+          "bocni_YZ": 3
+        },
+        "proxy_excentricity_vuci_spojnici_stredu_kloubu_mm": 33.2321,
+        "rms_vuci_spojnici_stredu_kloubu_mm": 19.9403,
+        "koncove_prechody": [
+          {
+            "vyska_mm": 72.225,
+            "delka_mm": 73.7961,
+            "zmena_tecny_deg": 18.3429
+          },
+          {
+            "vyska_mm": 48.3749,
+            "delka_mm": 56.1037,
+            "zmena_tecny_deg": 0.0
+          }
+        ],
+        "max_posun_vodorovneho_rezu_mm": 3.5303
+      },
+      "stanice": [
+        {
+          "nazev": "podkolenní",
+          "merici_bod_mm": [
+            -197.8751,
+            3.5004,
+            412.625
+          ],
+          "stred_nosniku_mm": [
+            -241.5,
+            4.0,
+            412.625
+          ],
+          "vzdalenost_mm": 43.6278,
+          "od_povrchu_po_stred_ok_mm": 40.1275
+        },
+        {
+          "nazev": "lýtková",
+          "merici_bod_mm": [
+            -188.8452,
+            9.5,
+            299.625
+          ],
+          "stred_nosniku_mm": [
+            -215.87559509277344,
+            0.934499979019165,
+            299.625
+          ],
+          "vzdalenost_mm": 28.3551,
+          "od_povrchu_po_stred_ok_mm": 25.0082
+        }
+      ],
+      "nominal_osova_vzdalenost_mm": 35.9915,
+      "rozpeti_stanic_mm": 15.2727,
+      "smerodatna_odchylka_stanic_mm": 7.6364,
+      "rez_z_mm": 344.2,
+      "plocha_rezu_mm2": 176.7446,
+      "objem_celku_mm3": 87431.273,
+      "objemova_proxy_mm3": 46250.08984375,
+      "max_odchylka_modelu_od_cilove_krivky_mm": 2e-05,
+      "pevna_sedla_z_mm": [
+        [
+          405.425,
+          419.8251
+        ],
+        [
+          292.425,
+          306.8251
+        ],
+        [
+          220.2,
+          232.2
+        ],
+        [
+          440.2,
+          468.2
+        ]
+      ]
+    }
+  ],
+  "omezeni": "Zkoumaná diskrétní sada A–D v referenční CAD sestavě. Výchozí kontakty mohou být nezamýšlené. Vůle je vzorkovaný horní odhad; 21 poloh není spojitý průběh. Digitální geometrie bez zatížení a bez lidského těla."
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "article_id": "082",
+  "entries": [
+    {
+      "article_id": "082",
+      "variant": "tvar-01",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-01/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy L",
+            "Bedra | žebro pevné kotvy L.001",
+            "Bedra | žebro pevné kotvy L.002",
+            "Bedra | žebro pevné kotvy L.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000178,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy L",
+            "Bedra | žebro pevné kotvy L.001",
+            "Bedra | žebro pevné kotvy L.002",
+            "Bedra | žebro pevné kotvy L.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000178,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy L",
+            "Bedra | žebro pevné kotvy L.001",
+            "Bedra | žebro pevné kotvy L.002",
+            "Bedra | žebro pevné kotvy L.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000178,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "082",
+      "variant": "tvar-02",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-02/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy L.004",
+            "Bedra | žebro pevné kotvy L.005",
+            "Bedra | žebro pevné kotvy L.006",
+            "Bedra | žebro pevné kotvy L.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000147,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy L.004",
+            "Bedra | žebro pevné kotvy L.005",
+            "Bedra | žebro pevné kotvy L.006",
+            "Bedra | žebro pevné kotvy L.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000147,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy L.004",
+            "Bedra | žebro pevné kotvy L.005",
+            "Bedra | žebro pevné kotvy L.006",
+            "Bedra | žebro pevné kotvy L.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000147,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "082",
+      "variant": "tvar-03",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-03/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy P",
+            "Bedra | žebro pevné kotvy P.001",
+            "Bedra | žebro pevné kotvy P.002",
+            "Bedra | žebro pevné kotvy P.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000161,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy P",
+            "Bedra | žebro pevné kotvy P.001",
+            "Bedra | žebro pevné kotvy P.002",
+            "Bedra | žebro pevné kotvy P.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000161,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy P",
+            "Bedra | žebro pevné kotvy P.001",
+            "Bedra | žebro pevné kotvy P.002",
+            "Bedra | žebro pevné kotvy P.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000161,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "082",
+      "variant": "tvar-04",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-04/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy P.004",
+            "Bedra | žebro pevné kotvy P.005",
+            "Bedra | žebro pevné kotvy P.006",
+            "Bedra | žebro pevné kotvy P.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000136,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy P.004",
+            "Bedra | žebro pevné kotvy P.005",
+            "Bedra | žebro pevné kotvy P.006",
+            "Bedra | žebro pevné kotvy P.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000136,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy P.004",
+            "Bedra | žebro pevné kotvy P.005",
+            "Bedra | žebro pevné kotvy P.006",
+            "Bedra | žebro pevné kotvy P.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000136,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    }
+  ]
+}

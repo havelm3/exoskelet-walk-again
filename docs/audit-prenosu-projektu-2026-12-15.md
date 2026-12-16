@@ -61,6 +61,8 @@ První kontrola před doplněním tehdejšího `cast_study/` našla 588 výskyt�
 
 `.gitattributes` požaduje Git LFS pro `*.blend`, `*.stl`, `*.glb` a `*.zip`, ale `git lfs fsck` našel v aktuální historii 307 objektů, které měly být LFS ukazatele a byly commitnuté jako běžné Git objekty. Pracovní soubory jsou dostupné, nejde tedy o chybějící obsah v checkoutu, ale nová historie neplní deklarovaný způsob uložení a repozitář bude zbytečně velký. Náprava přepisuje historii a má se dělat až po samostatném rozhodnutí a záloze.
 
+Dne 15. 12. 2026 bylo všech těchto 307 souborů v aktuální revizi (304 souborů `.blend` a 3 soubory `.stl`) znovu zařazeno přes aktivní Git LFS filtry. Nový commit proto ukládá jejich LFS ukazatele místo plných binárních objektů. Tato změna napravuje uložení od nové revize dále, ale neodstraňuje plné binární objekty ze starších commitů; úplné zmenšení repozitáře by stále vyžadovalo samostatně schválený přepis historie.
+
 ### Přenesené studie jsou ve větvi
 
 Adresář byl pod původním názvem `cast_study/` dne 15. 12. 2026 přidán do větve `design-and-parts` v commitu `f2fe4cd` spolu s auditní poznámkou a pravidly LF. Následně byl přejmenován na `case_study/` a přejmenování včetně aktualizace odkazů bylo uloženo v samostatném navazujícím commitu. Vzdálené odeslání commitů nebylo v rámci tohoto auditu ověřeno. `trenink/` zůstává vyřazený záměrně.

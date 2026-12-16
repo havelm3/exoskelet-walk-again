@@ -64,3 +64,7 @@ php ../../bin/overit-kompatibilitu.php
 ```
 
 Přepínač `--example` ověří formát ukázkového souboru z libovolného adresáře.
+
+### Vyřazení provedení z konkrétního produktu
+
+Od 16. 12. 2026 soubor `status-p001.json` u dotčené rodiny vymezuje označení **DEPRECATED** přesným artiklem, variantou, revizí, produktem a datem rozhodnutí. Obsahuje důvod, vydanou náhradu a geometrický důkaz na archivním kusu. Stav patří jen vypsaným provedením a instalaci P001. Ostatní instalace dál používají vlastní kusovník. [Seznam všech takových rozhodnutí](audit-p001/nahrady.json).

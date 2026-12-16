@@ -1,0 +1,747 @@
+{
+  "datum": "2026-12-15",
+  "zdroj_studie_sha256": "7361a9f49348df5c4258c2ea5e42524b0fe82330978378de0e4abf1ffae4ad11",
+  "stanice": [
+    {
+      "strana": "X+",
+      "stanice": "horní",
+      "segment": "stehno",
+      "vylozeni_os_mm": 32.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 28.5,
+      "roztec_ok_mm": 86.0,
+      "odchylka_zrcadleni_kazety_mm": 8e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.1598,
+        0.1602
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            32.0,
+            -43.00000190734863
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.599
+        },
+        {
+          "osa_mistni_mm": [
+            32.0,
+            43.000003814697266
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.599
+        }
+      ]
+    },
+    {
+      "strana": "X−",
+      "stanice": "horní",
+      "segment": "stehno",
+      "vylozeni_os_mm": 32.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 28.5,
+      "roztec_ok_mm": 86.0,
+      "odchylka_zrcadleni_kazety_mm": 8e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.1598,
+        0.1601
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            31.999984741210938,
+            -43.00000190734863
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.599
+        },
+        {
+          "osa_mistni_mm": [
+            31.999984741210938,
+            43.0
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.599
+        }
+      ]
+    },
+    {
+      "strana": "X+",
+      "stanice": "dolní",
+      "segment": "stehno",
+      "vylozeni_os_mm": 32.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 28.951,
+      "roztec_ok_mm": 78.0,
+      "odchylka_zrcadleni_kazety_mm": 8e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.1643,
+        0.1562
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            32.0,
+            -39.00000190734863
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        },
+        {
+          "osa_mistni_mm": [
+            32.0,
+            39.000003814697266
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.599
+        }
+      ]
+    },
+    {
+      "strana": "X−",
+      "stanice": "dolní",
+      "segment": "stehno",
+      "vylozeni_os_mm": 32.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 28.951,
+      "roztec_ok_mm": 78.0,
+      "odchylka_zrcadleni_kazety_mm": 8e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.1642,
+        0.1562
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            32.0,
+            -39.000003814697266
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.599
+        },
+        {
+          "osa_mistni_mm": [
+            32.0,
+            39.0
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            19.9999
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        }
+      ]
+    },
+    {
+      "strana": "X+",
+      "stanice": "podkolenní",
+      "segment": "holen",
+      "vylozeni_os_mm": 24.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 20.5,
+      "roztec_ok_mm": 72.0,
+      "odchylka_zrcadleni_kazety_mm": 8e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.1597,
+        0.1603
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            23.99999237060547,
+            -36.000003814697266
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        },
+        {
+          "osa_mistni_mm": [
+            23.99999237060547,
+            36.0
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        }
+      ]
+    },
+    {
+      "strana": "X−",
+      "stanice": "podkolenní",
+      "segment": "holen",
+      "vylozeni_os_mm": 24.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 20.5,
+      "roztec_ok_mm": 72.0,
+      "odchylka_zrcadleni_kazety_mm": 4e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.1597,
+        0.1603
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            23.99999237060547,
+            -36.000003814697266
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        },
+        {
+          "osa_mistni_mm": [
+            23.99999237060547,
+            36.0
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        }
+      ]
+    },
+    {
+      "strana": "X+",
+      "stanice": "lýtková",
+      "segment": "holen",
+      "vylozeni_os_mm": 24.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 20.7294,
+      "roztec_ok_mm": 67.0,
+      "odchylka_zrcadleni_kazety_mm": 4e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.2195,
+        0.2026
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            24.0,
+            -33.5
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        },
+        {
+          "osa_mistni_mm": [
+            24.0,
+            33.50000286102295
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        }
+      ]
+    },
+    {
+      "strana": "X−",
+      "stanice": "lýtková",
+      "segment": "holen",
+      "vylozeni_os_mm": 24.0,
+      "vylozeni_od_povrchu_po_stred_ok_mm": 20.7592,
+      "roztec_ok_mm": 67.0,
+      "odchylka_zrcadleni_kazety_mm": 8e-06,
+      "excentricita_stredove_roviny_kazeta_vidlice_mm": 0.0,
+      "stranove_vule_tvaroveho_sedla_na_ose_mm": [
+        0.193,
+        0.2303
+      ],
+      "dve_vule_vidlice_mm": [
+        0.23,
+        0.23
+      ],
+      "oka": [
+        {
+          "osa_mistni_mm": [
+            24.0,
+            -33.50000190734863
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        },
+        {
+          "osa_mistni_mm": [
+            24.0,
+            33.49999809265137
+          ],
+          "pruvlak_sirka_vyska_mm": [
+            4.0,
+            20.0
+          ],
+          "jazyk_sirka_vyska_mm": [
+            14.0,
+            7.9
+          ],
+          "plocha_jazyka_mm2": 110.6
+        }
+      ]
+    }
+  ],
+  "demontaz": [
+    {
+      "objekt": "C X+ | horní | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | horní | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | horní | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | horní | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | horní | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | horní | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | dolní | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | dolní | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | dolní | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | dolní | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | dolní | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | dolní | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | podkolenní | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | podkolenní | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | podkolenní | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | podkolenní | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | podkolenní | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | podkolenní | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | lýtková | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | lýtková | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X+ | lýtková | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | lýtková | přední M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | lýtková | zadní M4 kazety",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    },
+    {
+      "objekt": "C X− | lýtková | symetrická kazeta s průvlaky",
+      "zdvih_mm": 24,
+      "krok_mm": 1,
+      "pruniky": {}
+    }
+  ],
+  "pristup_k_M4": [
+    {
+      "sroub": "C X+ | horní | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | horní | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | horní | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | horní | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | horní | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | horní | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | horní | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | horní | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | dolní | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | dolní | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | dolní | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | dolní | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | dolní | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | dolní | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | dolní | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | dolní | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | podkolenní | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | podkolenní | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | podkolenní | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | podkolenní | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | podkolenní | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | podkolenní | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | podkolenní | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | podkolenní | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | lýtková | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | lýtková | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | lýtková | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X+ | lýtková | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | lýtková | přední M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | lýtková | přední M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | lýtková | zadní M4 kazety",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    },
+    {
+      "sroub": "C X− | lýtková | zadní M4 objímky",
+      "draha_nastroje_mm": 40,
+      "prumer_sondy_mm": 3,
+      "prekazky": []
+    }
+  ],
+  "omezeni": "Geometrická kontrola nezatížených povrchů. Kolize všech nových dílů v 21 pózách jsou v kontrola.json."
+}

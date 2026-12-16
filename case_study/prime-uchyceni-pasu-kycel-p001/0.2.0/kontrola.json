@@ -1,0 +1,1951 @@
+{
+  "datum": "2026-12-15",
+  "zdroj_010_sha256": "05da1dc374b93cdf146ff054f9ec1c4684904f99e1295378c5a8b5ed0a7b49c6",
+  "studie_sha256": "8baa81cdfb49944933a7cdbe49a2a614891b54709969aa87adbb64973c704279",
+  "pocet_puvodnich_shodnych_siti": 566,
+  "metoda_shody": "SHA lokálních vrcholů, hran, smyček, ploch, materiálových indexů, shoda materiálových slotů, názvu a rodiče. Matice ve stoji s tolerancí 1e-7.",
+  "shodne_puvodni_pomocne_objekty": [
+    "P001 | ruční poloha pasivních kloubů",
+    "Studie | přímá kotva bederního pásu",
+    "X+ | osa Koleno",
+    "X+ | osa Kotník",
+    "X+ | osa Kyčel",
+    "X− | osa Koleno",
+    "X− | osa Kotník",
+    "X− | osa Kyčel"
+  ],
+  "nove_pomocne_objekty": [],
+  "viditelnost": {
+    "A": {
+      "aktivni_site": 562,
+      "aktivni_variantni": [
+        "A | napojení na tuhou pánevní výztuhu",
+        "Bedra | dělené sedlo L 1",
+        "Bedra | dělené sedlo L 2",
+        "Bedra | dělené sedlo P 1",
+        "Bedra | dělené sedlo P 2",
+        "Bedra | hlava sedla L",
+        "Bedra | hlava sedla L.001",
+        "Bedra | hlava sedla P",
+        "Bedra | hlava sedla P.001",
+        "Bedra | matice sedla L",
+        "Bedra | matice sedla L.001",
+        "Bedra | matice sedla P",
+        "Bedra | matice sedla P.001",
+        "Bedra | pevná oblouková vodicí deska L",
+        "Bedra | pevná oblouková vodicí deska P",
+        "Bedra | svorník sedla L",
+        "Bedra | svorník sedla L.001",
+        "Bedra | svorník sedla P",
+        "Bedra | svorník sedla P.001",
+        "Bedra | žebro pevné kotvy L",
+        "Bedra | žebro pevné kotvy L.001",
+        "Bedra | žebro pevné kotvy L.002",
+        "Bedra | žebro pevné kotvy L.003",
+        "Bedra | žebro pevné kotvy L.004",
+        "Bedra | žebro pevné kotvy L.005",
+        "Bedra | žebro pevné kotvy L.006",
+        "Bedra | žebro pevné kotvy L.007",
+        "Bedra | žebro pevné kotvy P",
+        "Bedra | žebro pevné kotvy P.001",
+        "Bedra | žebro pevné kotvy P.002",
+        "Bedra | žebro pevné kotvy P.003",
+        "Bedra | žebro pevné kotvy P.004",
+        "Bedra | žebro pevné kotvy P.005",
+        "Bedra | žebro pevné kotvy P.006",
+        "Bedra | žebro pevné kotvy P.007",
+        "FIT X+ | závitová příložka",
+        "FIT X− | A | napojení na tuhou pánevní výztuhu",
+        "FIT X− | závitová příložka"
+      ]
+    },
+    "B": {
+      "aktivni_site": 528,
+      "aktivni_variantni": [
+        "B | L | nosič kyčle",
+        "B | L | přímá kotva s vedením",
+        "B | P | nosič kyčle",
+        "B | P | přímá kotva s vedením"
+      ]
+    },
+    "C": {
+      "aktivni_site": 528,
+      "aktivni_variantni": [
+        "B | L | nosič kyčle",
+        "B | P | nosič kyčle",
+        "C | L | přímá kotva s vedením",
+        "C | P | přímá kotva s vedením"
+      ]
+    }
+  },
+  "topologie_C": {
+    "C | L | přímá kotva s vedením": {
+      "komponenty": 1,
+      "nemanifold_hrany": 0,
+      "samopruniky": 0
+    },
+    "C | P | přímá kotva s vedením": {
+      "komponenty": 1,
+      "nemanifold_hrany": 0,
+      "samopruniky": 0
+    }
+  },
+  "porovnani_mustku": {
+    "C | L | přímá kotva s vedením": [
+      {
+        "z": "B | L | přímá kotva s vedením",
+        "na": "C | L | přímá kotva s vedením",
+        "oblasti": {
+          "vne_desky_abs_X_minus4_nad248_001": {
+            "vzorku": 3245,
+            "souhlasne_vzorky_do_1e_9_mm": 3245,
+            "cele_trojuhelniky_v_oblasti": 1022,
+            "shodne_trojice_vrcholu": 1022,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              252.50001,
+              19.5,
+              1038.89767
+            ]
+          },
+          "stredni_sektor_do_7_deg": {
+            "vzorku": 4152,
+            "souhlasne_vzorky_do_1e_9_mm": 4152,
+            "cele_trojuhelniky_v_oblasti": 1315,
+            "shodne_trojice_vrcholu": 1315,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              246.99999,
+              16.74303,
+              1059.49867
+            ]
+          }
+        }
+      },
+      {
+        "z": "C | L | přímá kotva s vedením",
+        "na": "B | L | přímá kotva s vedením",
+        "oblasti": {
+          "vne_desky_abs_X_minus4_nad248_001": {
+            "vzorku": 3245,
+            "souhlasne_vzorky_do_1e_9_mm": 3245,
+            "cele_trojuhelniky_v_oblasti": 1022,
+            "shodne_trojice_vrcholu": 1022,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              252.50001,
+              19.5,
+              1038.89767
+            ]
+          },
+          "stredni_sektor_do_7_deg": {
+            "vzorku": 4152,
+            "souhlasne_vzorky_do_1e_9_mm": 4152,
+            "cele_trojuhelniky_v_oblasti": 1315,
+            "shodne_trojice_vrcholu": 1315,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              246.99999,
+              16.74303,
+              1059.49867
+            ]
+          }
+        }
+      }
+    ],
+    "C | P | přímá kotva s vedením": [
+      {
+        "z": "B | P | přímá kotva s vedením",
+        "na": "C | P | přímá kotva s vedením",
+        "oblasti": {
+          "vne_desky_abs_X_minus4_nad248_001": {
+            "vzorku": 3243,
+            "souhlasne_vzorky_do_1e_9_mm": 3243,
+            "cele_trojuhelniky_v_oblasti": 1022,
+            "shodne_trojice_vrcholu": 1022,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              -257.0,
+              18.0,
+              1026.39997
+            ]
+          },
+          "stredni_sektor_do_7_deg": {
+            "vzorku": 4152,
+            "souhlasne_vzorky_do_1e_9_mm": 4152,
+            "cele_trojuhelniky_v_oblasti": 1311,
+            "shodne_trojice_vrcholu": 1311,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              -257.0,
+              18.20166,
+              1042.51057
+            ]
+          }
+        }
+      },
+      {
+        "z": "C | P | přímá kotva s vedením",
+        "na": "B | P | přímá kotva s vedením",
+        "oblasti": {
+          "vne_desky_abs_X_minus4_nad248_001": {
+            "vzorku": 3243,
+            "souhlasne_vzorky_do_1e_9_mm": 3243,
+            "cele_trojuhelniky_v_oblasti": 1022,
+            "shodne_trojice_vrcholu": 1022,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              -257.0,
+              18.0,
+              1026.39997
+            ]
+          },
+          "stredni_sektor_do_7_deg": {
+            "vzorku": 4152,
+            "souhlasne_vzorky_do_1e_9_mm": 4152,
+            "cele_trojuhelniky_v_oblasti": 1311,
+            "shodne_trojice_vrcholu": 1311,
+            "max_odchylka_mm": 0.0,
+            "kriticky_bod_mm": [
+              -257.0,
+              18.20166,
+              1042.51057
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "dosednuti_C": {
+    "L": {
+      "rovina_X_mm": 265.0,
+      "pary_trojuhelniku": 349,
+      "pary_zasahujici_pod_Z1044_4": 349,
+      "konzervativni_max_odchylka_pruniku_od_roviny_mm": 0.000164,
+      "tolerance_orezani_trojuhelniku_mm": 0.00015,
+      "pary_bez_svedka_na_orezanem_povrchu": 0,
+      "pouze_v_montazni_rovine": true,
+      "mereni_mezery_Y_Z_mm": [
+        [
+          22.0,
+          1026.0,
+          0.0
+        ],
+        [
+          22.0,
+          1034.0,
+          0.0
+        ],
+        [
+          22.0,
+          1042.0,
+          0.0
+        ],
+        [
+          32.0,
+          1026.0,
+          0.0
+        ],
+        [
+          32.0,
+          1034.0,
+          0.0
+        ],
+        [
+          32.0,
+          1042.0,
+          0.0
+        ],
+        [
+          42.0,
+          1026.0,
+          0.0
+        ],
+        [
+          42.0,
+          1034.0,
+          0.0
+        ],
+        [
+          42.0,
+          1042.0,
+          0.0
+        ]
+      ]
+    },
+    "P": {
+      "rovina_X_mm": -257.0,
+      "pary_trojuhelniku": 343,
+      "pary_zasahujici_pod_Z1044_4": 343,
+      "konzervativni_max_odchylka_pruniku_od_roviny_mm": 0.000151,
+      "tolerance_orezani_trojuhelniku_mm": 0.00015,
+      "pary_bez_svedka_na_orezanem_povrchu": 0,
+      "pouze_v_montazni_rovine": true,
+      "mereni_mezery_Y_Z_mm": [
+        [
+          22.0,
+          1026.0,
+          -0.0
+        ],
+        [
+          22.0,
+          1034.0,
+          -0.0
+        ],
+        [
+          22.0,
+          1042.0,
+          -0.0
+        ],
+        [
+          32.0,
+          1026.0,
+          -0.0
+        ],
+        [
+          32.0,
+          1034.0,
+          -0.0
+        ],
+        [
+          32.0,
+          1042.0,
+          -0.0
+        ],
+        [
+          42.0,
+          1026.0,
+          -0.0
+        ],
+        [
+          42.0,
+          1034.0,
+          -0.0
+        ],
+        [
+          42.0,
+          1042.0,
+          -0.0
+        ]
+      ]
+    }
+  },
+  "servis_C": {
+    "L": {
+      "M4": [
+        {
+          "drik": "FIT X+ | M4 dřík 25-923",
+          "hlava": "FIT X+ | M4 hlava 25-923",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        },
+        {
+          "drik": "FIT X+ | M4 dřík 25-933",
+          "hlava": "FIT X+ | M4 hlava 25-933",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        },
+        {
+          "drik": "FIT X+ | M4 dřík 39-923",
+          "hlava": "FIT X+ | M4 hlava 39-923",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        },
+        {
+          "drik": "FIT X+ | M4 dřík 39-933",
+          "hlava": "FIT X+ | M4 hlava 39-933",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        }
+      ],
+      "rozborka_voziku": [
+        {
+          "smer_cepu": "ven",
+          "uplna_demontaz": true,
+          "kroky": [
+            {
+              "objekt": "Bedra | čep kladky L",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    16.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | čep kladky L.001",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    16.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | pohyblivá příložka L vnější",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    3.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    20.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 2
+            },
+            {
+              "objekt": "Bedra | nosná kladka L",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    18.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | nosná kladka L.001",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    18.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "C | L | přímá kotva s vedením",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -0.05,
+                    -0.0,
+                    -0.0
+                  ],
+                  [
+                    0.0,
+                    113.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 18
+            }
+          ]
+        },
+        {
+          "smer_cepu": "dovnitr",
+          "uplna_demontaz": true,
+          "kroky": [
+            {
+              "objekt": "Bedra | čep kladky L",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -16.0,
+                    -0.0,
+                    -0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | čep kladky L.001",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -16.0,
+                    -0.0,
+                    -0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | pohyblivá příložka L vnější",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    3.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    20.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 2
+            },
+            {
+              "objekt": "Bedra | nosná kladka L",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    18.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | nosná kladka L.001",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    18.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "C | L | přímá kotva s vedením",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -0.05,
+                    -0.0,
+                    -0.0
+                  ],
+                  [
+                    0.0,
+                    113.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 18
+            }
+          ]
+        }
+      ],
+      "uplna_demontaz": true
+    },
+    "P": {
+      "M4": [
+        {
+          "drik": "FIT X− | M4 dřík 25-923",
+          "hlava": "FIT X− | M4 hlava 25-923",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        },
+        {
+          "drik": "FIT X− | M4 dřík 25-933",
+          "hlava": "FIT X− | M4 hlava 25-933",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        },
+        {
+          "drik": "FIT X− | M4 dřík 39-923",
+          "hlava": "FIT X− | M4 hlava 39-923",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        },
+        {
+          "drik": "FIT X− | M4 dřík 39-933",
+          "hlava": "FIT X− | M4 hlava 39-933",
+          "zdvih_ven_mm": 24,
+          "krok_mm": 1,
+          "pruniky": {},
+          "prekazky_nastroje_3x40_mm": []
+        }
+      ],
+      "rozborka_voziku": [
+        {
+          "smer_cepu": "ven",
+          "uplna_demontaz": true,
+          "kroky": [
+            {
+              "objekt": "Bedra | čep kladky P",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -16.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | čep kladky P.001",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -16.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | pohyblivá příložka P vnější",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -3.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    20.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 2
+            },
+            {
+              "objekt": "Bedra | nosná kladka P",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -18.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "Bedra | nosná kladka P.001",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    -18.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 1
+            },
+            {
+              "objekt": "C | P | přímá kotva s vedením",
+              "volna": true,
+              "draha": {
+                "useky_mm": [
+                  [
+                    0.05,
+                    -0.0,
+                    -0.0
+                  ],
+                  [
+                    0.0,
+                    113.0,
+                    0.0
+                  ]
+                ],
+                "prvni_prunik": null
+              },
+              "pocet_pokusu": 18
+            }
+          ]
+        },
+        {
+          "smer_cepu": "dovnitr",
+          "uplna_demontaz": false,
+          "kroky": [
+            {
+              "objekt": "Bedra | čep kladky P",
+              "volna": false,
+              "pokusy": [
+                {
+                  "useky_mm": [
+                    [
+                      16.0,
+                      -0.0,
+                      -0.0
+                    ]
+                  ],
+                  "prvni_prunik": {
+                    "prekazka": "Bedra | pevná výztuha křídla P",
+                    "poloha_mm": [
+                      16.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "uplna_demontaz": true
+    }
+  },
+  "staticke_kotvy_C": [
+    {
+      "index": 0,
+      "poloha": [
+        [
+          0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0.0,
+          0.0
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 1,
+      "poloha": [
+        [
+          0.5,
+          0.75,
+          0.5233595624294383
+        ],
+        [
+          0.5,
+          0.75,
+          0.5233595624294383
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 2,
+      "poloha": [
+        [
+          5,
+          7.5,
+          4.999999999999999
+        ],
+        [
+          5,
+          7.5,
+          4.999999999999999
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 3,
+      "poloha": [
+        [
+          10,
+          15.0,
+          8.660254037844386
+        ],
+        [
+          10,
+          15.0,
+          8.660254037844386
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 4,
+      "poloha": [
+        [
+          15,
+          22.5,
+          10.0
+        ],
+        [
+          15,
+          22.5,
+          10.0
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 5,
+      "poloha": [
+        [
+          20,
+          30.0,
+          8.660254037844387
+        ],
+        [
+          20,
+          30.0,
+          8.660254037844387
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 6,
+      "poloha": [
+        [
+          25,
+          37.5,
+          4.999999999999999
+        ],
+        [
+          25,
+          37.5,
+          4.999999999999999
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 7,
+      "poloha": [
+        [
+          30,
+          45.0,
+          5.665538897647979e-15
+        ],
+        [
+          30,
+          45.0,
+          5.665538897647979e-15
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 8,
+      "poloha": [
+        [
+          35,
+          52.5,
+          -4.999999999999997
+        ],
+        [
+          35,
+          52.5,
+          -4.999999999999997
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 9,
+      "poloha": [
+        [
+          40,
+          60.0,
+          -8.660254037844386
+        ],
+        [
+          40,
+          60.0,
+          -8.660254037844386
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 10,
+      "poloha": [
+        [
+          45,
+          67.5,
+          -10.0
+        ],
+        [
+          45,
+          67.5,
+          -10.0
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 11,
+      "poloha": [
+        [
+          50,
+          75.0,
+          -8.660254037844386
+        ],
+        [
+          50,
+          75.0,
+          -8.660254037844386
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 12,
+      "poloha": [
+        [
+          55,
+          82.5,
+          -4.9999999999999964
+        ],
+        [
+          55,
+          82.5,
+          -4.9999999999999964
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 13,
+      "poloha": [
+        [
+          59.5,
+          89.25,
+          -0.5233595624294437
+        ],
+        [
+          59.5,
+          89.25,
+          -0.5233595624294437
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 14,
+      "poloha": [
+        [
+          60,
+          90.0,
+          -1.1331077795295958e-14
+        ],
+        [
+          60,
+          90.0,
+          -1.1331077795295958e-14
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 15,
+      "poloha": [
+        [
+          30,
+          45,
+          -10
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 16,
+      "poloha": [
+        [
+          0,
+          0,
+          10
+        ],
+        [
+          30,
+          45,
+          -10
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 17,
+      "poloha": [
+        [
+          60,
+          90,
+          10
+        ],
+        [
+          0,
+          0,
+          -10
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 18,
+      "poloha": [
+        [
+          0,
+          0,
+          -10
+        ],
+        [
+          60,
+          90,
+          10
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 19,
+      "poloha": [
+        [
+          0,
+          0,
+          -10
+        ],
+        [
+          0,
+          0,
+          -10
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    },
+    {
+      "index": 20,
+      "poloha": [
+        [
+          60,
+          90,
+          -10
+        ],
+        [
+          60,
+          90,
+          -10
+        ]
+      ],
+      "pruniky": [
+        [
+          "B | L | nosič kyčle",
+          "C | L | přímá kotva s vedením"
+        ],
+        [
+          "B | P | nosič kyčle",
+          "C | P | přímá kotva s vedením"
+        ]
+      ],
+      "navic_proti_B": [],
+      "chybejici_proti_B": []
+    }
+  ],
+  "staticke_pary_na_polohu": 1053,
+  "pohyb": {
+    "osa_Y_Z_mm": [
+      32,
+      930
+    ],
+    "polomer_pro_delku_mm": 126,
+    "smer": "-Y dopředu, +Y dozadu",
+    "pohyblive_site": [
+      "Bedra | dolní okraj L",
+      "Bedra | horní okraj L",
+      "Bedra | jazyk P",
+      "Bedra | nosná kladka L",
+      "Bedra | nosná kladka L.001",
+      "Bedra | nosná kladka P",
+      "Bedra | nosná kladka P.001",
+      "Bedra | odnímatelné polstrované křídlo L",
+      "Bedra | odnímatelné polstrované křídlo P",
+      "Bedra | okraj průvleku L",
+      "Bedra | okraj průvleku L.001",
+      "Bedra | okraj průvleku P",
+      "Bedra | okraj průvleku P.001",
+      "Bedra | pevná výztuha křídla L",
+      "Bedra | pevná výztuha křídla P",
+      "Bedra | pevné spojení křídla s vozíkem L",
+      "Bedra | pevné spojení křídla s vozíkem P",
+      "Bedra | plocha spoje výstelky L",
+      "Bedra | plocha spoje výstelky L.001",
+      "Bedra | plocha spoje výstelky P",
+      "Bedra | plocha spoje výstelky P.001",
+      "Bedra | pohyblivá příložka L vnitřní",
+      "Bedra | pohyblivá příložka L vnější",
+      "Bedra | pohyblivá příložka P vnitřní",
+      "Bedra | pohyblivá příložka P vnější",
+      "Bedra | přední kotvicí nášivka L",
+      "Bedra | přední kotvicí nášivka P",
+      "Bedra | přední tahový popruh L",
+      "Bedra | přední tahový popruh P",
+      "Bedra | spona L",
+      "Bedra | spona P",
+      "Bedra | stavěcí můstek L",
+      "Bedra | stavěcí můstek L.001",
+      "Bedra | stavěcí můstek P",
+      "Bedra | stavěcí můstek P.001",
+      "Bedra | vratný konec L",
+      "Bedra | vratný konec P",
+      "Bedra | zadní kotvicí nášivka L",
+      "Bedra | zadní kotvicí nášivka P",
+      "Bedra | zadní spojovací popruh L",
+      "Bedra | zadní spojovací popruh P",
+      "Bedra | záda spony L",
+      "Bedra | čelo spony L",
+      "Bedra | čep kladky L",
+      "Bedra | čep kladky L.001",
+      "Bedra | čep kladky P",
+      "Bedra | čep kladky P.001"
+    ],
+    "pocet_poz_nohou": 21,
+    "pocet_statickych_protikusu": 481,
+    "pary_pas_okoli_na_polohu": 22607,
+    "krok_skenu_deg": 0.25,
+    "presnost_puleni_deg": 0.0001,
+    "dopredu": {
+      "uhel_bez_pruniku_deg": -16.3067626953125,
+      "uhel_s_prunikem_deg": -16.30682373046875,
+      "oblouk_mm": 35.8604,
+      "dotykove_pary_ve_21_pozach": [
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P",
+            "C | P | přímá kotva s vedením"
+          ]
+        ]
+      ]
+    },
+    "dozadu": {
+      "uhel_bez_pruniku_deg": 10.87115478515625,
+      "uhel_s_prunikem_deg": 10.8712158203125,
+      "oblouk_mm": 23.9069,
+      "dotykove_pary_ve_21_pozach": [
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ],
+        [
+          [
+            "Bedra | nosná kladka L.001",
+            "C | L | přímá kotva s vedením"
+          ],
+          [
+            "Bedra | nosná kladka P.001",
+            "C | P | přímá kotva s vedením"
+          ]
+        ]
+      ]
+    },
+    "rezerva_deg": 0.5,
+    "bezpecnostni_rezerva_mm_po_oblouku": 1.0996,
+    "zdvih_mezi_dorazy_mm": 59.7674,
+    "podil_drahy_dopredu_procent": 60.00004,
+    "interval_s_rezervou_deg": [
+      -15.8067626953125,
+      10.37115478515625
+    ],
+    "zdvih_s_rezervou_mm": 57.5682,
+    "dostupne_dopredu_dozadu_s_rezervou_mm": [
+      34.7609,
+      22.8074
+    ],
+    "pocet_vzorku_s_rezervou": 107,
+    "vzorky_deg": [
+      -15.8067626953125,
+      -15.5567626953125,
+      -15.3067626953125,
+      -15.0567626953125,
+      -14.8067626953125,
+      -14.5567626953125,
+      -14.3067626953125,
+      -14.0567626953125,
+      -13.8067626953125,
+      -13.5567626953125,
+      -13.3067626953125,
+      -13.0567626953125,
+      -12.8067626953125,
+      -12.5567626953125,
+      -12.3067626953125,
+      -12.0567626953125,
+      -11.8067626953125,
+      -11.5567626953125,
+      -11.3067626953125,
+      -11.0567626953125,
+      -10.8067626953125,
+      -10.5567626953125,
+      -10.3067626953125,
+      -10.0567626953125,
+      -9.8067626953125,
+      -9.5567626953125,
+      -9.3067626953125,
+      -9.0567626953125,
+      -8.8067626953125,
+      -8.5567626953125,
+      -8.3067626953125,
+      -8.0567626953125,
+      -7.8067626953125,
+      -7.5567626953125,
+      -7.3067626953125,
+      -7.0567626953125,
+      -6.8067626953125,
+      -6.5567626953125,
+      -6.3067626953125,
+      -6.0567626953125,
+      -5.8067626953125,
+      -5.5567626953125,
+      -5.3067626953125,
+      -5.0567626953125,
+      -4.8067626953125,
+      -4.5567626953125,
+      -4.3067626953125,
+      -4.0567626953125,
+      -3.8067626953125,
+      -3.5567626953125,
+      -3.3067626953125,
+      -3.0567626953125,
+      -2.8067626953125,
+      -2.5567626953125,
+      -2.3067626953125,
+      -2.0567626953125,
+      -1.8067626953125,
+      -1.5567626953125,
+      -1.3067626953125,
+      -1.0567626953125,
+      -0.8067626953125,
+      -0.5567626953125,
+      -0.3067626953125,
+      -0.0567626953125,
+      0.0,
+      0.1932373046875,
+      0.4432373046875,
+      0.6932373046875,
+      0.9432373046875,
+      1.1932373046875,
+      1.4432373046875,
+      1.6932373046875,
+      1.9432373046875,
+      2.1932373046875,
+      2.4432373046875,
+      2.6932373046875,
+      2.9432373046875,
+      3.1932373046875,
+      3.4432373046875,
+      3.6932373046875,
+      3.9432373046875,
+      4.1932373046875,
+      4.4432373046875,
+      4.6932373046875,
+      4.9432373046875,
+      5.1932373046875,
+      5.4432373046875,
+      5.6932373046875,
+      5.9432373046875,
+      6.1932373046875,
+      6.4432373046875,
+      6.6932373046875,
+      6.9432373046875,
+      7.1932373046875,
+      7.4432373046875,
+      7.6932373046875,
+      7.9432373046875,
+      8.1932373046875,
+      8.4432373046875,
+      8.6932373046875,
+      8.9432373046875,
+      9.1932373046875,
+      9.4432373046875,
+      9.6932373046875,
+      9.9432373046875,
+      10.1932373046875,
+      10.37115478515625
+    ],
+    "pruniky_v_intervalu": []
+  },
+  "omezeni": "Průsečíky triangulovaných tuhých povrchů BVH v diskrétních pózách a úhlech. Společný pohyb 47 sítí nemění jejich vzájemné polohy. Úhel není simulace těla ani deformace textilu. Nepokrývá úplné vnoření bez překřížení povrchů."
+}
