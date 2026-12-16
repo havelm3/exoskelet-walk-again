@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "article_id": "045",
+  "entries": [
+    {
+      "article_id": "045",
+      "variant": "kycel-leva",
+      "version": "0.1.0",
+      "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-leva/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Jednodílná kotva s pracovní drážkou a upravený nosič nahradily původní izolovaný přípoj kyčle a vedení pásu.",
+      "replacement": [
+        {
+          "article_id": "045",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "FIT X− | A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "FIT X− | A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "045",
+      "variant": "kycel-prava",
+      "version": "0.1.0",
+      "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-prava/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Jednodílná kotva s pracovní drážkou a upravený nosič nahradily původní izolovaný přípoj kyčle a vedení pásu.",
+      "replacement": [
+        {
+          "article_id": "045",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "D821",
+          "site": [
+            "A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.00016,
+          "metoda": "500 prvních průsečíků v šesti směrech a geometrie výchozí pozice sestavy 005/0.1.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "datum": "2026-12-15",
+  "zdroj": "../0.1.0/studie.blend",
+  "zdroj_sha256": "05da1dc374b93cdf146ff054f9ec1c4684904f99e1295378c5a8b5ed0a7b49c6",
+  "produkt_sha256": "d8216f2ddde53984147b677865bd10b5303dd00d1d4081addadfa6a7f16ebe6a",
+  "hlavni_sha256": "e75333a885a45a74022a6976522a6e361b3b9f1c76cc518a3c48954f5a842de6",
+  "studie_sha256": "8baa81cdfb49944933a7cdbe49a2a614891b54709969aa87adbb64973c704279",
+  "konfigurace": "C",
+  "nove_site": [
+    "C | L | přímá kotva s vedením",
+    "C | P | přímá kotva s vedením"
+  ],
+  "zdrojove_kraje_drazky_deg": [
+    -30.8,
+    8
+  ],
+  "navrzene_kraje_drazky_deg": [
+    -22.1177952,
+    16.6822048
+  ],
+  "navrzene_kraje_materialu_deg": [
+    -25.3177952,
+    19.6822048
+  ],
+  "posun_koncu_deg": 8.682204800000001,
+  "polomer_os_kladek_mm": 126,
+  "nulovy_posun_voziku_mm": 0,
+  "stred_YZ_mm": [
+    32,
+    930
+  ],
+  "cilovy_podil_volneho_chodu_dopredu": 0.6,
+  "prevzaty_prurez_mustku": "0.1.0/geometrie.json",
+  "poznamka": "Přední část materiálu se zkracuje, zadní prodlužuje. Můstek, rastr M4 a středová část desky používají původní geometrii."
+}

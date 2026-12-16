@@ -11,3 +11,8 @@ Katalogové vydání 0.1.0.
 ## Uchycení trupu 006 / 0.2.0
 
 [m4x32](varianty/m4x32/revize/0.2.0/popis.md) · [Sestava 006](../sestava-006-uchyceni-trupu-s08/0.2.0/README.md).
+
+<!-- P001-LIFECYCLE -->
+### Životní cyklus variant P001
+
+[Varianty vyřazené pro aktuální P001, původní použití a náhrady](status-p001.json). Rozhodnutí 16. 12. 2026.

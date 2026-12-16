@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "article_id": "099",
+  "compatible_with": [
+    {
+      "variant": "p001-c-x-plus",
+      "version": "0.1.0",
+      "article_id": "045",
+      "target_variant": "p001-c-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Dosednutí přímé kotvy do čela nad kyčelním ložiskem.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/prime-uchyceni-pasu-kycel-p001/0.2.0/README.md"
+    },
+    {
+      "variant": "p001-c-x-plus",
+      "version": "0.1.0",
+      "article_id": "047",
+      "target_variant": null,
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Čtveřice M4 pro patku přímé kotvy.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/prime-uchyceni-pasu-kycel-p001/0.2.0/README.md"
+    },
+    {
+      "variant": "p001-c-x-plus",
+      "version": "0.1.0",
+      "article_id": "084",
+      "target_variant": null,
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Kladky původního vozíku v upravené vodicí drážce.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/prime-uchyceni-pasu-kycel-p001/0.2.0/README.md"
+    },
+    {
+      "variant": "p001-c-x-minus",
+      "version": "0.1.0",
+      "article_id": "045",
+      "target_variant": "p001-c-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Dosednutí přímé kotvy do čela nad kyčelním ložiskem.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/prime-uchyceni-pasu-kycel-p001/0.2.0/README.md"
+    },
+    {
+      "variant": "p001-c-x-minus",
+      "version": "0.1.0",
+      "article_id": "047",
+      "target_variant": null,
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Čtveřice M4 pro patku přímé kotvy.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/prime-uchyceni-pasu-kycel-p001/0.2.0/README.md"
+    },
+    {
+      "variant": "p001-c-x-minus",
+      "version": "0.1.0",
+      "article_id": "084",
+      "target_variant": null,
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Kladky původního vozíku v upravené vodicí drážce.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/prime-uchyceni-pasu-kycel-p001/0.2.0/README.md"
+    }
+  ],
+  "dependencies": []
+}

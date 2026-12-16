@@ -1,0 +1,1730 @@
+{
+  "datum": "2026-12-16",
+  "deprecated": [
+    {
+      "article_id": "013",
+      "variant": "leva",
+      "version": "0.1.0",
+      "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/leva/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Převzaté nosníky a stanice varianty C mají jiné tvarové napojení.",
+      "replacement": [
+        {
+          "article_id": "013",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | Holenní spojka | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.9e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "FIT X− | Holenní spojka | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.9e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "013",
+      "variant": "prava",
+      "version": "0.1.0",
+      "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/prava/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Převzaté nosníky a stanice varianty C mají jiné tvarové napojení.",
+      "replacement": [
+        {
+          "article_id": "013",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Holenní spojka X+ | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Holenní spojka X+ | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "020",
+      "variant": "lytkova-leva",
+      "version": "0.1.0",
+      "model": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-leva/archiv/0.1.0/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice.",
+      "replacement": [
+        {
+          "article_id": "098",
+          "variant": "lytkova-x-minus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | lýtková | hladká přítlačná destička"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "020",
+      "variant": "lytkova-prava",
+      "version": "0.1.0",
+      "model": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/lytkova-prava/archiv/0.1.0/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice.",
+      "replacement": [
+        {
+          "article_id": "098",
+          "variant": "lytkova-x-plus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | hladká přítlačná destička"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.1e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "020",
+      "variant": "podkolenni-leva",
+      "version": "0.1.0",
+      "model": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-leva/archiv/0.1.0/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice.",
+      "replacement": [
+        {
+          "article_id": "098",
+          "variant": "podkolenni-x-minus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | podkolenní | hladká přítlačná destička"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 4.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "020",
+      "variant": "podkolenni-prava",
+      "version": "0.1.0",
+      "model": "completation/020_hladka-vnitrni-pritlacna-desticka/varianty/podkolenni-prava/archiv/0.1.0/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice.",
+      "replacement": [
+        {
+          "article_id": "098",
+          "variant": "podkolenni-x-plus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | hladká přítlačná destička"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "022",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "model": "completation/022_sroub-pritlacnych-desticek-m2/archiv/0.1.0/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice.",
+      "replacement": [
+        {
+          "article_id": "098",
+          "variant": "lytkova-x-minus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "098",
+          "variant": "lytkova-x-plus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "098",
+          "variant": "podkolenni-x-minus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "098",
+          "variant": "podkolenni-x-plus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -56 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 7.1e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -39 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 7.3e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -56 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.1e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.1e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -39 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.3e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | podkolenní | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.004816,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | podkolenní | šroub M2 -39 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.001741,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | podkolenní | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.003259,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | lýtková | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.003199,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | lýtková | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.002091,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "045",
+      "variant": "kycel-leva",
+      "version": "0.1.0",
+      "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-leva/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Jednodílná kotva s pracovní drážkou a upravený nosič nahradily původní izolovaný přípoj kyčle a vedení pásu.",
+      "replacement": [
+        {
+          "article_id": "045",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "FIT X− | A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "FIT X− | A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "045",
+      "variant": "kycel-prava",
+      "version": "0.1.0",
+      "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/kycel-prava/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Jednodílná kotva s pracovní drážkou a upravený nosič nahradily původní izolovaný přípoj kyčle a vedení pásu.",
+      "replacement": [
+        {
+          "article_id": "045",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "D821",
+          "site": [
+            "A | napojení na tuhou pánevní výztuhu"
+          ],
+          "nahradni_modely": [
+            "completation/045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.00016,
+          "metoda": "500 prvních průsečíků v šesti směrech a geometrie výchozí pozice sestavy 005/0.1.0"
+        }
+      ]
+    },
+    {
+      "article_id": "046",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "model": "completation/046_zavitova-prilozka-panevniho-pripoje/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Jednodílná kotva s pracovní drážkou a upravený nosič nahradily původní izolovaný přípoj kyčle a vedení pásu.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X+ | závitová příložka"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 9.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "FIT X+ | závitová příložka"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 9.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "FIT X+ | závitová příložka"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 9.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "078",
+      "variant": "tvar-01",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-01/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo L 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo L 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo L 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "078",
+      "variant": "tvar-02",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-02/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo L 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000137,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo L 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000137,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo L 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000137,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "078",
+      "variant": "tvar-03",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-03/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo P 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo P 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo P 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "078",
+      "variant": "tvar-04",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-04/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo P 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000139,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo P 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000139,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo P 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000139,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "079",
+      "variant": "tvar-01",
+      "version": "0.1.0",
+      "model": "completation/079_sroub-sedla-bederniho-pasu/varianty/tvar-01/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla L",
+            "Bedra | hlava sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla P",
+            "Bedra | hlava sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla L",
+            "Bedra | hlava sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla P",
+            "Bedra | hlava sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla L",
+            "Bedra | hlava sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla P",
+            "Bedra | hlava sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "079",
+      "variant": "tvar-02",
+      "version": "0.1.0",
+      "model": "completation/079_sroub-sedla-bederniho-pasu/varianty/tvar-02/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla L.001",
+            "Bedra | hlava sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.4e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla L.001",
+            "Bedra | hlava sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.4e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla L.001",
+            "Bedra | hlava sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.4e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "079",
+      "variant": "tvar-03",
+      "version": "0.1.0",
+      "model": "completation/079_sroub-sedla-bederniho-pasu/varianty/tvar-03/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla P.001",
+            "Bedra | hlava sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.2e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla P.001",
+            "Bedra | hlava sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.2e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla P.001",
+            "Bedra | hlava sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.2e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "080",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "model": "completation/080_matice-sedla-bederniho-pasu/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | matice sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | matice sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.8e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | matice sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | matice sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | matice sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | matice sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.8e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | matice sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | matice sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | matice sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | matice sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.8e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | matice sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | matice sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "082",
+      "variant": "tvar-01",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-01/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy L",
+            "Bedra | žebro pevné kotvy L.001",
+            "Bedra | žebro pevné kotvy L.002",
+            "Bedra | žebro pevné kotvy L.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000178,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy L",
+            "Bedra | žebro pevné kotvy L.001",
+            "Bedra | žebro pevné kotvy L.002",
+            "Bedra | žebro pevné kotvy L.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000178,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy L",
+            "Bedra | žebro pevné kotvy L.001",
+            "Bedra | žebro pevné kotvy L.002",
+            "Bedra | žebro pevné kotvy L.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000178,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "082",
+      "variant": "tvar-02",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-02/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy L.004",
+            "Bedra | žebro pevné kotvy L.005",
+            "Bedra | žebro pevné kotvy L.006",
+            "Bedra | žebro pevné kotvy L.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000147,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy L.004",
+            "Bedra | žebro pevné kotvy L.005",
+            "Bedra | žebro pevné kotvy L.006",
+            "Bedra | žebro pevné kotvy L.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000147,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy L.004",
+            "Bedra | žebro pevné kotvy L.005",
+            "Bedra | žebro pevné kotvy L.006",
+            "Bedra | žebro pevné kotvy L.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000147,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "082",
+      "variant": "tvar-03",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-03/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy P",
+            "Bedra | žebro pevné kotvy P.001",
+            "Bedra | žebro pevné kotvy P.002",
+            "Bedra | žebro pevné kotvy P.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000161,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy P",
+            "Bedra | žebro pevné kotvy P.001",
+            "Bedra | žebro pevné kotvy P.002",
+            "Bedra | žebro pevné kotvy P.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000161,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy P",
+            "Bedra | žebro pevné kotvy P.001",
+            "Bedra | žebro pevné kotvy P.002",
+            "Bedra | žebro pevné kotvy P.003"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000161,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "082",
+      "variant": "tvar-04",
+      "version": "0.1.0",
+      "model": "completation/082_ohnuta-vzpera-bederniho-vedeni/varianty/tvar-04/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | žebro pevné kotvy P.004",
+            "Bedra | žebro pevné kotvy P.005",
+            "Bedra | žebro pevné kotvy P.006",
+            "Bedra | žebro pevné kotvy P.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000136,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | žebro pevné kotvy P.004",
+            "Bedra | žebro pevné kotvy P.005",
+            "Bedra | žebro pevné kotvy P.006",
+            "Bedra | žebro pevné kotvy P.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000136,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | žebro pevné kotvy P.004",
+            "Bedra | žebro pevné kotvy P.005",
+            "Bedra | žebro pevné kotvy P.006",
+            "Bedra | žebro pevné kotvy P.007"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000136,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    }
+  ],
+  "zmeny_bez_dolozene_katalogove_shody": {
+    "X+ | dolní | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | dolní | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | dolní | přední svěrný M4": {
+      "nahrada": [
+        "C X+ | dolní | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | dolní | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X+ | dolní | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | dolní | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X+ | dolní | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | dolní | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X+ | dolní | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | dolní | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | dolní | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | dolní | zadní svěrný M4": {
+      "nahrada": [
+        "C X+ | dolní | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | horní | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | horní | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | horní | přední svěrný M4": {
+      "nahrada": [
+        "C X+ | horní | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | horní | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X+ | horní | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | horní | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X+ | horní | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | horní | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X+ | horní | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | horní | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | horní | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | horní | zadní svěrný M4": {
+      "nahrada": [
+        "C X+ | horní | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | lýtková | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | lýtková | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | lýtková | přední svěrný M4": {
+      "nahrada": [
+        "C X+ | lýtková | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | lýtková | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X+ | lýtková | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | lýtková | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X+ | lýtková | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | lýtková | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X+ | lýtková | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | lýtková | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | lýtková | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | lýtková | zadní svěrný M4": {
+      "nahrada": [
+        "C X+ | lýtková | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | podkolenní | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | podkolenní | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | podkolenní | přední svěrný M4": {
+      "nahrada": [
+        "C X+ | podkolenní | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | podkolenní | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X+ | podkolenní | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | podkolenní | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X+ | podkolenní | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | podkolenní | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X+ | podkolenní | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | podkolenní | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X+ | podkolenní | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X+ | podkolenní | zadní svěrný M4": {
+      "nahrada": [
+        "C X+ | podkolenní | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | dolní | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X− | dolní | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | dolní | přední svěrný M4": {
+      "nahrada": [
+        "C X− | dolní | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | dolní | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X− | dolní | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | dolní | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X− | dolní | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | dolní | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X− | dolní | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | dolní | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X− | dolní | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | dolní | zadní svěrný M4": {
+      "nahrada": [
+        "C X− | dolní | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | horní | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X− | horní | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | horní | přední svěrný M4": {
+      "nahrada": [
+        "C X− | horní | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | horní | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X− | horní | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | horní | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X− | horní | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | horní | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X− | horní | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | horní | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X− | horní | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | horní | zadní svěrný M4": {
+      "nahrada": [
+        "C X− | horní | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | lýtková | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X− | lýtková | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | lýtková | přední svěrný M4": {
+      "nahrada": [
+        "C X− | lýtková | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | lýtková | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X− | lýtková | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | lýtková | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X− | lýtková | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | lýtková | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X− | lýtková | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | lýtková | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X− | lýtková | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | lýtková | zadní svěrný M4": {
+      "nahrada": [
+        "C X− | lýtková | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | podkolenní | přední přípoj kazety M4": {
+      "nahrada": [
+        "C X− | podkolenní | přední M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | podkolenní | přední svěrný M4": {
+      "nahrada": [
+        "C X− | podkolenní | přední M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | podkolenní | přímá vidlice s vnitřní čelistí": {
+      "nahrada": [
+        "C X− | podkolenní | sedlová vidlice se dvěma rameny"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | podkolenní | tuhá nosná součástka se dvěma oky": {
+      "nahrada": [
+        "C X− | podkolenní | symetrická kazeta s průvlaky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | podkolenní | zdvižená vnější čelist": {
+      "nahrada": [
+        "C X− | podkolenní | vnější čelist"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | podkolenní | zadní přípoj kazety M4": {
+      "nahrada": [
+        "C X− | podkolenní | zadní M4 kazety"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "X− | podkolenní | zadní svěrný M4": {
+      "nahrada": [
+        "C X− | podkolenní | zadní M4 objímky"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "A | stehenní nosník mezi oběma klouby": {
+      "nahrada": [
+        "C | A | stehenní nosník mezi oběma klouby"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "FIT X− | A | stehenní nosník mezi oběma klouby": {
+      "nahrada": [
+        "C | FIT X− | A | stehenní nosník mezi oběma klouby"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "Bedra | pevná oblouková vodicí deska L": {
+      "nahrada": [
+        "C | L | přímá kotva s vedením"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "FIT X− | závitová příložka": {
+      "nahrada": [
+        "C | P | přímá kotva s vedením"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    },
+    "Bedra | pevná oblouková vodicí deska P": {
+      "nahrada": [
+        "C | P | přímá kotva s vedením"
+      ],
+      "stav": "Zástavbová změna pro P001; toto konkrétní staré provedení nebylo prokázáno jako vydaný katalogový model."
+    }
+  },
+  "odlozene": [
+    "ART018 a ART019: textil a výstelka jsou pro P001 dočasně vyjmuté. Katalogové provedení a použití v jiných konfiguracích zůstávají platné."
+  ]
+}

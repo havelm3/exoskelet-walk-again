@@ -1,6 +1,47 @@
 {
   "schema_version": 1,
   "article_id": "050",
-  "compatible_with": [],
+  "compatible_with": [
+    {
+      "variant": "p001-stred",
+      "version": "0.1.0",
+      "article_id": "049",
+      "target_variant": "tvar-01",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Sestavený protikus podle fyzických pozic P001.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-stred",
+      "version": "0.1.0",
+      "article_id": "051",
+      "target_variant": "tvar-01",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Sestavený protikus podle fyzických pozic P001.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-stred",
+      "version": "0.1.0",
+      "article_id": "052",
+      "target_variant": null,
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Sestavený protikus podle fyzických pozic P001.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-stred",
+      "version": "0.1.0",
+      "article_id": "049",
+      "target_variant": "tvar-02",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Sestavený protikus podle fyzických pozic P001.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    }
+  ],
   "dependencies": []
 }

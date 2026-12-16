@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "article_id": "046",
+  "entries": [
+    {
+      "article_id": "046",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "model": "completation/046_zavitova-prilozka-panevniho-pripoje/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Jednodílná kotva s pracovní drážkou a upravený nosič nahradily původní izolovaný přípoj kyčle a vedení pásu.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X+ | závitová příložka"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 9.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "FIT X+ | závitová příložka"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 9.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "FIT X+ | závitová příložka"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 9.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    }
+  ]
+}

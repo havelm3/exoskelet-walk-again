@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "article_id": "013",
+  "entries": [
+    {
+      "article_id": "013",
+      "variant": "leva",
+      "version": "0.1.0",
+      "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/leva/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Převzaté nosníky a stanice varianty C mají jiné tvarové napojení.",
+      "replacement": [
+        {
+          "article_id": "013",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | Holenní spojka | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.9e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "FIT X− | Holenní spojka | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.9e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "013",
+      "variant": "prava",
+      "version": "0.1.0",
+      "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/prava/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Převzaté nosníky a stanice varianty C mají jiné tvarové napojení.",
+      "replacement": [
+        {
+          "article_id": "013",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Holenní spojka X+ | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Holenní spojka X+ | koleno ke kotníku"
+          ],
+          "nahradni_modely": [
+            "completation/013_holenni-nosnik-s-kolennim-unasecem/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    }
+  ]
+}

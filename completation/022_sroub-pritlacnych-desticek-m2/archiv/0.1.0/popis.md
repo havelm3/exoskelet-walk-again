@@ -14,3 +14,7 @@ Ve zdroji je plný dřík Ø1,88 a hlava Ø3,70, pouze obálka pohonu a závitu.
 
 **Sousední články.** [ART020](../../../020_hladka-vnitrni-pritlacna-desticka/README.md) · [ART021](../../../021_vnejsi-pritlacna-desticka-s-pripojem/README.md).
 
+<!-- P001-LIFECYCLE -->
+### Stav provedení v P001
+
+**DEPRECATED pro P001, 16. 12. 2026.** Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice. Náhrada v této montáži: [ART098 lytkova-x-minus 0.1.0](../../../098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend), [ART098 lytkova-x-plus 0.1.0](../../../098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend), [ART098 podkolenni-x-minus 0.1.0](../../../098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend), [ART098 podkolenni-x-plus 0.1.0](../../../098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend). Starší sestavy dál odkazují na tuto revizi. [Doklad a přesný rozsah](../../status-p001.json).

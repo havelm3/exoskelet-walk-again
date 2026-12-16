@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "article_id": "079",
+  "entries": [
+    {
+      "article_id": "079",
+      "variant": "tvar-01",
+      "version": "0.1.0",
+      "model": "completation/079_sroub-sedla-bederniho-pasu/varianty/tvar-01/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla L",
+            "Bedra | hlava sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla P",
+            "Bedra | hlava sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla L",
+            "Bedra | hlava sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla P",
+            "Bedra | hlava sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla L",
+            "Bedra | hlava sedla L"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla P",
+            "Bedra | hlava sedla P"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.1e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "079",
+      "variant": "tvar-02",
+      "version": "0.1.0",
+      "model": "completation/079_sroub-sedla-bederniho-pasu/varianty/tvar-02/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla L.001",
+            "Bedra | hlava sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.4e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla L.001",
+            "Bedra | hlava sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.4e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla L.001",
+            "Bedra | hlava sedla L.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.4e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    },
+    {
+      "article_id": "079",
+      "variant": "tvar-03",
+      "version": "0.1.0",
+      "model": "completation/079_sroub-sedla-bederniho-pasu/varianty/tvar-03/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | svorník sedla P.001",
+            "Bedra | hlava sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.2e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | svorník sedla P.001",
+            "Bedra | hlava sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.2e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | svorník sedla P.001",
+            "Bedra | hlava sedla P.001"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 5.2e-05,
+          "metoda": "geometrie celé fyzické skupiny"
+        }
+      ]
+    }
+  ]
+}

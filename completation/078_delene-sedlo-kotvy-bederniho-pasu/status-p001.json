@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "article_id": "078",
+  "entries": [
+    {
+      "article_id": "078",
+      "variant": "tvar-01",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-01/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo L 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo L 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo L 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.4e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "078",
+      "variant": "tvar-02",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-02/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-plus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo L 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000137,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo L 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000137,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo L 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000137,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "078",
+      "variant": "tvar-03",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-03/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo P 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo P 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo P 1"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    },
+    {
+      "article_id": "078",
+      "variant": "tvar-04",
+      "version": "0.1.0",
+      "model": "completation/078_delene-sedlo-kotvy-bederniho-pasu/varianty/tvar-04/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přímá kotva převzala vedení pásu; zadní sedlo, jeho spojovací materiál a vzpěry v této montáži odpadly.",
+      "replacement": [
+        {
+          "article_id": "099",
+          "variant": "p001-c-x-minus",
+          "version": "0.1.0",
+          "model": "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "Bedra | dělené sedlo P 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000139,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "E370",
+          "site": [
+            "Bedra | dělené sedlo P 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000139,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "D821",
+          "site": [
+            "Bedra | dělené sedlo P 2"
+          ],
+          "nahradni_modely": [
+            "completation/099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.000139,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    }
+  ]
+}

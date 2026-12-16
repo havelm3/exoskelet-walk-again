@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "assembly_id": "008",
+  "assembly": "sestava-008-prime-bederni-kotvy-p001-s08",
+  "version": "0.1.0",
+  "scope": "P001",
+  "total_quantity": 12,
+  "components": [
+    {
+      "article_id": "045",
+      "variant": "p001-c-x-minus",
+      "version": "0.1.0",
+      "name": "Nosný přípoj kyčle k pánvi",
+      "quantity": 1,
+      "left": 0,
+      "right": 1,
+      "center": 0,
+      "model": "../../045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+    },
+    {
+      "article_id": "045",
+      "variant": "p001-c-x-plus",
+      "version": "0.1.0",
+      "name": "Nosný přípoj kyčle k pánvi",
+      "quantity": 1,
+      "left": 1,
+      "right": 0,
+      "center": 0,
+      "model": "../../045_nosny-pripoj-kycle-k-panvi/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+    },
+    {
+      "article_id": "047",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "name": "Šroub přípoje pánevního oblouku M4",
+      "quantity": 8,
+      "left": 4,
+      "right": 4,
+      "center": 0,
+      "model": "../../047_sroub-pripoje-panevniho-oblouku-m4/model.blend"
+    },
+    {
+      "article_id": "099",
+      "variant": "p001-c-x-minus",
+      "version": "0.1.0",
+      "name": "Přímá kyčelní kotva s obloukovým vedením pásu",
+      "quantity": 1,
+      "left": 0,
+      "right": 1,
+      "center": 0,
+      "model": "../../099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-minus/revize/0.1.0/model.blend"
+    },
+    {
+      "article_id": "099",
+      "variant": "p001-c-x-plus",
+      "version": "0.1.0",
+      "name": "Přímá kyčelní kotva s obloukovým vedením pásu",
+      "quantity": 1,
+      "left": 1,
+      "right": 0,
+      "center": 0,
+      "model": "../../099_prima-kycelni-kotva-s-obloukovym-vedenim-pasu/varianty/p001-c-x-plus/revize/0.1.0/model.blend"
+    }
+  ]
+}

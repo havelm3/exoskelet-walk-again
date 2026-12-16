@@ -14,3 +14,7 @@ Hladká strana směřuje k noze. Čtyři šrouby M2 spojují vnější destičku
 
 **Sousední články.** [ART018](../../../../../018_textilni-pas-bercove-manzety/README.md) · [ART021](../../../../../021_vnejsi-pritlacna-desticka-s-pripojem/README.md) · [ART022](../../../../../022_sroub-pritlacnych-desticek-m2/README.md).
 
+<!-- P001-LIFECYCLE -->
+### Stav provedení v P001
+
+**DEPRECATED pro P001, 16. 12. 2026.** Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice. Náhrada v této montáži: [ART098 podkolenni-x-minus 0.1.0](../../../../../098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend). Starší sestavy dál odkazují na tuto revizi. [Doklad a přesný rozsah](../../../../status-p001.json).

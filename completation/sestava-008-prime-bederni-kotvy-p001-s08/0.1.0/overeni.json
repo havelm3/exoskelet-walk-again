@@ -1,0 +1,24 @@
+{
+  "datum": "2026-12-16",
+  "zdroj_sha256": "7cc2d6a091da4118b9c22590763dd6893d1842780ad3b443172733de341f7bdf",
+  "sestava_sha256": "59987efb3ec3e30c654f7ce6e3023ec2a78a9fec012c53a6f1f4ce641d2d0c82",
+  "fyzicke_kusy": 12,
+  "pocet_siti": 20,
+  "unikatni_pozice": [
+    "P093",
+    "P094",
+    "P095",
+    "P096",
+    "P097",
+    "P098",
+    "P099",
+    "P100",
+    "P338",
+    "P339",
+    "P340",
+    "P341"
+  ],
+  "rozpad_pohyblive_site": 18,
+  "nezavisle_otevren_neutral": true,
+  "zdroj": "case_study/prime-uchyceni-pasu-kycel-p001/0.2.0/README.md"
+}

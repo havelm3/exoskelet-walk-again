@@ -1,6 +1,67 @@
 {
   "schema_version": 1,
   "article_id": "086",
-  "compatible_with": [],
+  "compatible_with": [
+    {
+      "variant": "p001-x-plus",
+      "version": "0.1.0",
+      "article_id": "089",
+      "target_variant": "tvar-01",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Sestavený protikus podle fyzických pozic P001.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-x-plus",
+      "version": "0.1.0",
+      "article_id": "088",
+      "target_variant": "p001-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Modelované kontaktní místo na bederním křídle příslušné strany.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-x-plus",
+      "version": "0.1.0",
+      "article_id": "090",
+      "target_variant": "p001-x-plus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Modelované kontaktní místo na bederním křídle příslušné strany.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-x-minus",
+      "version": "0.1.0",
+      "article_id": "089",
+      "target_variant": "tvar-02",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Sestavený protikus podle fyzických pozic P001.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-x-minus",
+      "version": "0.1.0",
+      "article_id": "088",
+      "target_variant": "p001-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Modelované kontaktní místo na bederním křídle příslušné strany.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    },
+    {
+      "variant": "p001-x-minus",
+      "version": "0.1.0",
+      "article_id": "090",
+      "target_variant": "p001-x-minus",
+      "min_version": "0.1.0",
+      "before_version": "0.1.1",
+      "interface": "Modelované kontaktní místo na bederním křídle příslušné strany.",
+      "evidence": "Montáž P001 0.8.0, 16. 12. 2026; completation/audit-p001/mapovani.json, case_study/uchyceni-trupu/0.1.0/pozice.json"
+    }
+  ],
   "dependencies": []
 }

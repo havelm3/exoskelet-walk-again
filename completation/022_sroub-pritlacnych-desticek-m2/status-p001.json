@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "article_id": "022",
+  "entries": [
+    {
+      "article_id": "022",
+      "variant": "spolecna",
+      "version": "0.1.0",
+      "model": "completation/022_sroub-pritlacnych-desticek-m2/archiv/0.1.0/model.blend",
+      "status": "DEPRECATED",
+      "scope": "Osobní konfigurace P001 0.8.0 po schválení varianty C. Platnost jiných sestav se řídí jejich vlastním composerem.",
+      "decision_date": "2026-12-16",
+      "reason": "Přítlačné destičky s M2 nahradila odnímatelná kazeta s průvlaky. Pro původní šroub na ní není přímá montážní pozice.",
+      "replacement": [
+        {
+          "article_id": "098",
+          "variant": "lytkova-x-minus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "098",
+          "variant": "lytkova-x-plus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "098",
+          "variant": "podkolenni-x-minus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+        },
+        {
+          "article_id": "098",
+          "variant": "podkolenni-x-plus",
+          "version": "0.1.0",
+          "model": "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+        }
+      ],
+      "evidence": [
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -56 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 7e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 7.1e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -39 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 7.3e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | podkolenní | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.6e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -56 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.1e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 8.1e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -39 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 3.2e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT bérec | lýtková | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-plus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 6.3e-05,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | podkolenní | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.004816,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | podkolenní | šroub M2 -39 -15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.001741,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | podkolenní | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/podkolenni-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.003259,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | lýtková | šroub M2 -56 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.003199,
+          "metoda": "obousměrná geometrická shoda"
+        },
+        {
+          "archiv": "070",
+          "site": [
+            "FIT X− | bérec | lýtková | šroub M2 -39 15.3"
+          ],
+          "nahradni_modely": [
+            "completation/098_odnimatelna-kazeta-se-dvema-pruvlaky/varianty/lytkova-x-minus/revize/0.1.0/model.blend"
+          ],
+          "odchylka_mm": 0.002091,
+          "metoda": "obousměrná geometrická shoda"
+        }
+      ]
+    }
+  ]
+}
